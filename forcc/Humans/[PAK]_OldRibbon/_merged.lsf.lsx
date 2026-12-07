@@ -1,0 +1,713 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="7" build="2" lslib_meta="v1,bswap_guids" />
+	<region id="MaterialBank">
+		<node id="MaterialBank">
+			<children>
+				<node id="Resource">
+					<attribute id="DiffusionProfileUUID" type="FixedString" value="" />
+					<attribute id="ID" type="FixedString" value="2874e841-a017-4c31-bac6-2c566ceb46a8" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="13" />
+					<attribute id="Name" type="LSString" value="HUM_F_CLT_Shirt_Courtesan_AB" />
+					<attribute id="SourceFile" type="LSString" value="Public/Shared/Assets/Materials/Characters/CHAR_BASE_VT.lsf" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115200960758162" />
+					<children>
+						<node id="ScalarParameters">
+							<attribute id="BaseValue" type="float" value="1" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="False" />
+							<attribute id="GroupName" type="FixedString" value="" />
+							<attribute id="ParameterName" type="FixedString" value="_OpacityFade" />
+							<attribute id="SkinnedForward" type="uint32" value="204" />
+							<attribute id="StaticForward" type="uint32" value="204" />
+							<attribute id="StaticInstancedForward" type="uint32" value="204" />
+							<attribute id="UniformName" type="FixedString" value="_OpacityFade" />
+							<attribute id="Value" type="float" value="1" />
+						</node>
+						<node id="ScalarParameters">
+							<attribute id="BaseValue" type="float" value="0" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="08Dirt&amp;Blood&amp;Sweat" />
+							<attribute id="ParameterName" type="FixedString" value="Dirt" />
+							<attribute id="SkinnedDeferred" type="uint32" value="204" />
+							<attribute id="SkinnedForward" type="uint32" value="220" />
+							<attribute id="StaticBake" type="uint32" value="204" />
+							<attribute id="StaticDeferred" type="uint32" value="204" />
+							<attribute id="StaticForward" type="uint32" value="220" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="204" />
+							<attribute id="StaticInstancedForward" type="uint32" value="220" />
+							<attribute id="UniformName" type="FixedString" value="FloatParameter_Dirt" />
+							<attribute id="Value" type="float" value="0" />
+						</node>
+						<node id="ScalarParameters">
+							<attribute id="BaseValue" type="float" value="1" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="08Dirt&amp;Blood&amp;Sweat" />
+							<attribute id="ParameterName" type="FixedString" value="Armor_Dirt_Sharpness" />
+							<attribute id="SkinnedDeferred" type="uint32" value="220" />
+							<attribute id="SkinnedForward" type="uint32" value="224" />
+							<attribute id="StaticBake" type="uint32" value="220" />
+							<attribute id="StaticDeferred" type="uint32" value="220" />
+							<attribute id="StaticForward" type="uint32" value="224" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="220" />
+							<attribute id="StaticInstancedForward" type="uint32" value="224" />
+							<attribute id="UniformName" type="FixedString" value="FloatParameter_Armor_Dirt_Sharpness" />
+							<attribute id="Value" type="float" value="1" />
+						</node>
+						<node id="ScalarParameters">
+							<attribute id="BaseValue" type="float" value="0" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="08Dirt&amp;Blood&amp;Sweat" />
+							<attribute id="ParameterName" type="FixedString" value="Blood" />
+							<attribute id="SkinnedDeferred" type="uint32" value="224" />
+							<attribute id="SkinnedForward" type="uint32" value="228" />
+							<attribute id="StaticBake" type="uint32" value="224" />
+							<attribute id="StaticDeferred" type="uint32" value="224" />
+							<attribute id="StaticForward" type="uint32" value="228" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="224" />
+							<attribute id="StaticInstancedForward" type="uint32" value="228" />
+							<attribute id="UniformName" type="FixedString" value="FloatParameter_Blood" />
+							<attribute id="Value" type="float" value="0" />
+						</node>
+						<node id="ScalarParameters">
+							<attribute id="BaseValue" type="float" value="0.5" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="" />
+							<attribute id="ParameterName" type="FixedString" value="Reflectance" />
+							<attribute id="SkinnedDeferred" type="uint32" value="228" />
+							<attribute id="SkinnedForward" type="uint32" value="232" />
+							<attribute id="StaticBake" type="uint32" value="228" />
+							<attribute id="StaticDeferred" type="uint32" value="228" />
+							<attribute id="StaticForward" type="uint32" value="232" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="228" />
+							<attribute id="StaticInstancedForward" type="uint32" value="232" />
+							<attribute id="UniformName" type="FixedString" value="FloatParameter_Reflectance" />
+							<attribute id="Value" type="float" value="0.5" />
+						</node>
+						<node id="Texture2DParameters">
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="01 Texture Map" />
+							<attribute id="ID" type="FixedString" value="87f40b16-3101-4873-dab4-9df7a6600f19" />
+							<attribute id="ParameterName" type="FixedString" value="MSKColor" />
+							<attribute id="UniformName" type="FixedString" value="Texture2DParameter_MSKColor_DefaultWrapSampler" />
+							<children>
+								<node id="SkinnedDeferred">
+									<attribute id="DxPsIndex" type="int8" value="4" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="7" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="SkinnedForward">
+									<attribute id="DxPsIndex" type="int8" value="4" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="7" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticBake">
+									<attribute id="DxPsIndex" type="int8" value="4" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="7" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticDeferred">
+									<attribute id="DxPsIndex" type="int8" value="4" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="7" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticForward">
+									<attribute id="DxPsIndex" type="int8" value="4" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="7" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticInstancedDeferred">
+									<attribute id="DxPsIndex" type="int8" value="4" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="7" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticInstancedForward">
+									<attribute id="DxPsIndex" type="int8" value="4" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="7" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+							</children>
+						</node>
+						<node id="Texture2DParameters">
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="" />
+							<attribute id="ID" type="FixedString" value="ae024059-8a8c-3e91-2b98-e6cbd4f808c4" />
+							<attribute id="ParameterName" type="FixedString" value="" />
+							<attribute id="UniformName" type="FixedString" value="Texture2DParameter_ae0240598a8c3e912b98e6cbd4f808c4_DefaultWrapSampler" />
+							<children>
+								<node id="SkinnedDeferred">
+									<attribute id="DxPsIndex" type="int8" value="5" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="8" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="SkinnedForward">
+									<attribute id="DxPsIndex" type="int8" value="5" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="8" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticBake">
+									<attribute id="DxPsIndex" type="int8" value="5" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="8" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticDeferred">
+									<attribute id="DxPsIndex" type="int8" value="5" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="8" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticForward">
+									<attribute id="DxPsIndex" type="int8" value="5" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="8" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticInstancedDeferred">
+									<attribute id="DxPsIndex" type="int8" value="5" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="8" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticInstancedForward">
+									<attribute id="DxPsIndex" type="int8" value="5" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="8" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+							</children>
+						</node>
+						<node id="Texture2DParameters">
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="" />
+							<attribute id="ID" type="FixedString" value="76c52c9b-c06b-5a3d-dcc2-eb3bd4a53d12" />
+							<attribute id="ParameterName" type="FixedString" value="" />
+							<attribute id="UniformName" type="FixedString" value="Texture2DParameter_76c52c9bc06b5a3ddcc2eb3bd4a53d12_DefaultWrapSampler" />
+							<children>
+								<node id="SkinnedDeferred">
+									<attribute id="DxPsIndex" type="int8" value="6" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="9" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="SkinnedForward">
+									<attribute id="DxPsIndex" type="int8" value="6" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="9" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticBake">
+									<attribute id="DxPsIndex" type="int8" value="6" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="9" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticDeferred">
+									<attribute id="DxPsIndex" type="int8" value="6" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="9" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticForward">
+									<attribute id="DxPsIndex" type="int8" value="6" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="9" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticInstancedDeferred">
+									<attribute id="DxPsIndex" type="int8" value="6" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="9" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+								<node id="StaticInstancedForward">
+									<attribute id="DxPsIndex" type="int8" value="6" />
+									<attribute id="DxVsIndex" type="int8" value="-1" />
+									<attribute id="VkBindingIndex" type="int8" value="9" />
+									<attribute id="VkDescriptorSet" type="int8" value="1" />
+								</node>
+							</children>
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.1176471 0.06666667 0.04705882" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="08Dirt&amp;Blood&amp;Sweat" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="DirtColor" />
+							<attribute id="SkinnedDeferred" type="uint32" value="192" />
+							<attribute id="SkinnedForward" type="uint32" value="192" />
+							<attribute id="StaticBake" type="uint32" value="192" />
+							<attribute id="StaticDeferred" type="uint32" value="192" />
+							<attribute id="StaticForward" type="uint32" value="192" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="192" />
+							<attribute id="StaticInstancedForward" type="uint32" value="192" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_DirtColor" />
+							<attribute id="Value" type="fvec3" value="0.1176471 0.06666667 0.04705882" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.1294118 0.007843138 0.003921569" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="08Dirt&amp;Blood&amp;Sweat" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Blood_Color" />
+							<attribute id="SkinnedDeferred" type="uint32" value="208" />
+							<attribute id="SkinnedForward" type="uint32" value="208" />
+							<attribute id="StaticBake" type="uint32" value="208" />
+							<attribute id="StaticDeferred" type="uint32" value="208" />
+							<attribute id="StaticForward" type="uint32" value="208" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="208" />
+							<attribute id="StaticInstancedForward" type="uint32" value="208" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Blood_Color" />
+							<attribute id="Value" type="fvec3" value="0.1294118 0.007843138 0.003921569" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.478 0 0" />
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Cloth_Primary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="0" />
+							<attribute id="SkinnedForward" type="uint32" value="0" />
+							<attribute id="StaticBake" type="uint32" value="0" />
+							<attribute id="StaticDeferred" type="uint32" value="0" />
+							<attribute id="StaticForward" type="uint32" value="0" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="0" />
+							<attribute id="StaticInstancedForward" type="uint32" value="0" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Cloth_Primary" />
+							<attribute id="Value" type="fvec3" value="0.478 0 0" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.478 0 0" />
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Cloth_Secondary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="16" />
+							<attribute id="SkinnedForward" type="uint32" value="16" />
+							<attribute id="StaticBake" type="uint32" value="16" />
+							<attribute id="StaticDeferred" type="uint32" value="16" />
+							<attribute id="StaticForward" type="uint32" value="16" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="16" />
+							<attribute id="StaticInstancedForward" type="uint32" value="16" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Cloth_Secondary" />
+							<attribute id="Value" type="fvec3" value="0.478 0 0" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.478 0 0" />
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Cloth_Tertiary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="32" />
+							<attribute id="SkinnedForward" type="uint32" value="32" />
+							<attribute id="StaticBake" type="uint32" value="32" />
+							<attribute id="StaticDeferred" type="uint32" value="32" />
+							<attribute id="StaticForward" type="uint32" value="32" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="32" />
+							<attribute id="StaticInstancedForward" type="uint32" value="32" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Cloth_Tertiary" />
+							<attribute id="Value" type="fvec3" value="0.478 0 0" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.478 0 0" />
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Accent_Color" />
+							<attribute id="SkinnedDeferred" type="uint32" value="48" />
+							<attribute id="SkinnedForward" type="uint32" value="48" />
+							<attribute id="StaticBake" type="uint32" value="48" />
+							<attribute id="StaticDeferred" type="uint32" value="48" />
+							<attribute id="StaticForward" type="uint32" value="48" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="48" />
+							<attribute id="StaticInstancedForward" type="uint32" value="48" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Accent_Color" />
+							<attribute id="Value" type="fvec3" value="0.478 0 0" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.478 0 0" />
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Leather_Primary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="64" />
+							<attribute id="SkinnedForward" type="uint32" value="64" />
+							<attribute id="StaticBake" type="uint32" value="64" />
+							<attribute id="StaticDeferred" type="uint32" value="64" />
+							<attribute id="StaticForward" type="uint32" value="64" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="64" />
+							<attribute id="StaticInstancedForward" type="uint32" value="64" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Leather_Primary" />
+							<attribute id="Value" type="fvec3" value="0.478 0 0" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.151058 0.0342302 0.02654868" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Leather_Secondary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="80" />
+							<attribute id="SkinnedForward" type="uint32" value="80" />
+							<attribute id="StaticBake" type="uint32" value="80" />
+							<attribute id="StaticDeferred" type="uint32" value="80" />
+							<attribute id="StaticForward" type="uint32" value="80" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="80" />
+							<attribute id="StaticInstancedForward" type="uint32" value="80" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Leather_Secondary" />
+							<attribute id="Value" type="fvec3" value="0.151058 0.0342302 0.02654868" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.478 0 0" />
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Leather_Tertiary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="96" />
+							<attribute id="SkinnedForward" type="uint32" value="96" />
+							<attribute id="StaticBake" type="uint32" value="96" />
+							<attribute id="StaticDeferred" type="uint32" value="96" />
+							<attribute id="StaticForward" type="uint32" value="96" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="96" />
+							<attribute id="StaticInstancedForward" type="uint32" value="96" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Leather_Tertiary" />
+							<attribute id="Value" type="fvec3" value="0.478 0 0" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.478 0 0" />
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Custom_1" />
+							<attribute id="SkinnedDeferred" type="uint32" value="112" />
+							<attribute id="SkinnedForward" type="uint32" value="112" />
+							<attribute id="StaticBake" type="uint32" value="112" />
+							<attribute id="StaticDeferred" type="uint32" value="112" />
+							<attribute id="StaticForward" type="uint32" value="112" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="112" />
+							<attribute id="StaticInstancedForward" type="uint32" value="112" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Custom_1" />
+							<attribute id="Value" type="fvec3" value="0.478 0 0" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.7667436 0.7667436 0.7667436" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Metal_Primary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="128" />
+							<attribute id="SkinnedForward" type="uint32" value="128" />
+							<attribute id="StaticBake" type="uint32" value="128" />
+							<attribute id="StaticDeferred" type="uint32" value="128" />
+							<attribute id="StaticForward" type="uint32" value="128" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="128" />
+							<attribute id="StaticInstancedForward" type="uint32" value="128" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Metal_Primary" />
+							<attribute id="Value" type="fvec3" value="0.7667436 0.7667436 0.7667436" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.6870308 0.6870308 0.6870308" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Metal_Secondary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="144" />
+							<attribute id="SkinnedForward" type="uint32" value="144" />
+							<attribute id="StaticBake" type="uint32" value="144" />
+							<attribute id="StaticDeferred" type="uint32" value="144" />
+							<attribute id="StaticForward" type="uint32" value="144" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="144" />
+							<attribute id="StaticInstancedForward" type="uint32" value="144" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Metal_Secondary" />
+							<attribute id="Value" type="fvec3" value="0.6870308 0.6870308 0.6870308" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.6054843 0.6054843 0.6054843" />
+							<attribute id="Enabled" type="bool" value="False" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Metal_Tertiary" />
+							<attribute id="SkinnedDeferred" type="uint32" value="160" />
+							<attribute id="SkinnedForward" type="uint32" value="160" />
+							<attribute id="StaticBake" type="uint32" value="160" />
+							<attribute id="StaticDeferred" type="uint32" value="160" />
+							<attribute id="StaticForward" type="uint32" value="160" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="160" />
+							<attribute id="StaticInstancedForward" type="uint32" value="160" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Metal_Tertiary" />
+							<attribute id="Value" type="fvec3" value="0.6054843 0.6054843 0.6054843" />
+						</node>
+						<node id="Vector3Parameters">
+							<attribute id="BaseValue" type="fvec3" value="0.478 0 0" />
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="02 Colour" />
+							<attribute id="IsColor" type="bool" value="True" />
+							<attribute id="ParameterName" type="FixedString" value="Custom_2" />
+							<attribute id="SkinnedDeferred" type="uint32" value="176" />
+							<attribute id="SkinnedForward" type="uint32" value="176" />
+							<attribute id="StaticBake" type="uint32" value="176" />
+							<attribute id="StaticDeferred" type="uint32" value="176" />
+							<attribute id="StaticForward" type="uint32" value="176" />
+							<attribute id="StaticInstancedDeferred" type="uint32" value="176" />
+							<attribute id="StaticInstancedForward" type="uint32" value="176" />
+							<attribute id="UniformName" type="FixedString" value="Vector3Parameter_Custom_2" />
+							<attribute id="Value" type="fvec3" value="0.478 0 0" />
+						</node>
+						<node id="VirtualTextureParameters">
+							<attribute id="Enabled" type="bool" value="True" />
+							<attribute id="ExportAsPreset" type="bool" value="True" />
+							<attribute id="GroupName" type="FixedString" value="Texture Map" />
+							<attribute id="ID" type="FixedString" value="086d4ce4-aede-7cce-72e6-a54dba5c7782" />
+							<attribute id="Index" type="int32" value="0" />
+							<attribute id="ParameterName" type="FixedString" value="virtualtexture" />
+							<attribute id="UniformName" type="FixedString" value="_VirtualTexture_0" />
+							<children>
+								<node id="SkinnedDeferred">
+									<children>
+										<node id="Cache0">
+											<attribute id="DxPsIndex" type="int8" value="2" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="5" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache1">
+											<attribute id="DxPsIndex" type="int8" value="1" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="4" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache2">
+											<attribute id="DxPsIndex" type="int8" value="3" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="6" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="TranslationTable">
+											<attribute id="DxPsIndex" type="int8" value="0" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="3" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+									</children>
+								</node>
+								<node id="SkinnedDepth" />
+								<node id="SkinnedDepthShadow" />
+								<node id="SkinnedEmissive" />
+								<node id="SkinnedForward">
+									<children>
+										<node id="Cache0">
+											<attribute id="DxPsIndex" type="int8" value="2" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="5" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache1">
+											<attribute id="DxPsIndex" type="int8" value="1" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="4" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache2">
+											<attribute id="DxPsIndex" type="int8" value="3" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="6" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="TranslationTable">
+											<attribute id="DxPsIndex" type="int8" value="0" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="3" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+									</children>
+								</node>
+								<node id="SkinnedShadow" />
+								<node id="SkinnedVelocity" />
+								<node id="StaticBake">
+									<children>
+										<node id="Cache0">
+											<attribute id="DxPsIndex" type="int8" value="2" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="5" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache1">
+											<attribute id="DxPsIndex" type="int8" value="1" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="4" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache2">
+											<attribute id="DxPsIndex" type="int8" value="3" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="6" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="TranslationTable">
+											<attribute id="DxPsIndex" type="int8" value="0" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="3" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+									</children>
+								</node>
+								<node id="StaticDeferred">
+									<children>
+										<node id="Cache0">
+											<attribute id="DxPsIndex" type="int8" value="2" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="5" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache1">
+											<attribute id="DxPsIndex" type="int8" value="1" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="4" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache2">
+											<attribute id="DxPsIndex" type="int8" value="3" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="6" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="TranslationTable">
+											<attribute id="DxPsIndex" type="int8" value="0" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="3" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+									</children>
+								</node>
+								<node id="StaticDepth" />
+								<node id="StaticDepthShadow" />
+								<node id="StaticEmissive" />
+								<node id="StaticForward">
+									<children>
+										<node id="Cache0">
+											<attribute id="DxPsIndex" type="int8" value="2" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="5" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache1">
+											<attribute id="DxPsIndex" type="int8" value="1" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="4" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache2">
+											<attribute id="DxPsIndex" type="int8" value="3" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="6" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="TranslationTable">
+											<attribute id="DxPsIndex" type="int8" value="0" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="3" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+									</children>
+								</node>
+								<node id="StaticInstancedDeferred">
+									<children>
+										<node id="Cache0">
+											<attribute id="DxPsIndex" type="int8" value="2" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="5" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache1">
+											<attribute id="DxPsIndex" type="int8" value="1" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="4" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache2">
+											<attribute id="DxPsIndex" type="int8" value="3" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="6" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="TranslationTable">
+											<attribute id="DxPsIndex" type="int8" value="0" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="3" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+									</children>
+								</node>
+								<node id="StaticInstancedDepth" />
+								<node id="StaticInstancedDepthShadow" />
+								<node id="StaticInstancedEmissive" />
+								<node id="StaticInstancedForward">
+									<children>
+										<node id="Cache0">
+											<attribute id="DxPsIndex" type="int8" value="2" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="5" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache1">
+											<attribute id="DxPsIndex" type="int8" value="1" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="4" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="Cache2">
+											<attribute id="DxPsIndex" type="int8" value="3" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="6" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+										<node id="TranslationTable">
+											<attribute id="DxPsIndex" type="int8" value="0" />
+											<attribute id="DxVsIndex" type="int8" value="-1" />
+											<attribute id="VkBindingIndex" type="int8" value="3" />
+											<attribute id="VkDescriptorSet" type="int8" value="1" />
+										</node>
+									</children>
+								</node>
+								<node id="StaticInstancedShadow" />
+								<node id="StaticInstancedVelocity" />
+								<node id="StaticShadow" />
+								<node id="StaticVelocity" />
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

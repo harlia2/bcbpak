@@ -1,0 +1,2772 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="200"/>
+    <region id="IconUVList">
+        <node id="root">
+            <children>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_00c7e5aa-2f69-4638-bf3c-987b67f25fd1"/>
+                    <attribute id="U1" type="float" value="0.4944458"/>
+                    <attribute id="U2" type="float" value="0.51263428"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_04cdc00f-5a7a-46e4-b64c-6630c67a6b6a"/>
+                    <attribute id="U1" type="float" value="0.64093018"/>
+                    <attribute id="U2" type="float" value="0.65911865"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_0560e9ad-08aa-4a76-ad4a-e4d86e4d886b"/>
+                    <attribute id="U1" type="float" value="0.51275635"/>
+                    <attribute id="U2" type="float" value="0.53094482"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_080e6a19-baf0-4991-9190-dbed54315305"/>
+                    <attribute id="U1" type="float" value="0.14654541"/>
+                    <attribute id="U2" type="float" value="0.16473389"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_083c4ec0-4f25-4986-b7c4-d19a67cad640"/>
+                    <attribute id="U1" type="float" value="0.65924072"/>
+                    <attribute id="U2" type="float" value="0.6774292"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_08b51811-4aa6-417e-bbe1-a480c168462f"/>
+                    <attribute id="U1" type="float" value="0.51275635"/>
+                    <attribute id="U2" type="float" value="0.53094482"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_0cfab9fa-02e8-4760-84ac-e18fd1ee119a"/>
+                    <attribute id="U1" type="float" value="0.86065674"/>
+                    <attribute id="U2" type="float" value="0.87884521"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_0da271b2-05bb-49a2-b972-e74b91748e6c"/>
+                    <attribute id="U1" type="float" value="0.97052002"/>
+                    <attribute id="U2" type="float" value="0.9887085"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_0dfddad3-1983-41ac-b009-b0e4b4b3a6f9"/>
+                    <attribute id="U1" type="float" value="0.34796143"/>
+                    <attribute id="U2" type="float" value="0.3661499"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_12a44121-ce0f-44da-b98b-33f17bcc48ea"/>
+                    <attribute id="U1" type="float" value="0.054992676"/>
+                    <attribute id="U2" type="float" value="0.073181152"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_12e11841-ed7e-4d99-9a5d-61e633c596e2"/>
+                    <attribute id="U1" type="float" value="0.43951416"/>
+                    <attribute id="U2" type="float" value="0.45770264"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_14a03520-f539-4f36-b288-5ec3d2a4a2d2"/>
+                    <attribute id="U1" type="float" value="0.84234619"/>
+                    <attribute id="U2" type="float" value="0.86053467"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_15be0080-12b3-49a4-816a-8c287053dd87"/>
+                    <attribute id="U1" type="float" value="0.018371582"/>
+                    <attribute id="U2" type="float" value="0.036560059"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_15da6f96-7b7c-4250-8663-3a18b80d7971"/>
+                    <attribute id="U1" type="float" value="0.73248291"/>
+                    <attribute id="U2" type="float" value="0.75067139"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_17ac0a4e-323b-474b-b042-2d618fd4c255"/>
+                    <attribute id="U1" type="float" value="0.89727783"/>
+                    <attribute id="U2" type="float" value="0.91546631"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_1ba61f67-d8eb-4fc9-a80f-c190800d0c05"/>
+                    <attribute id="U1" type="float" value="0.27471924"/>
+                    <attribute id="U2" type="float" value="0.29290771"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_1bf3abd2-ea38-44c2-af35-287ef925a711"/>
+                    <attribute id="U1" type="float" value="0.93389893"/>
+                    <attribute id="U2" type="float" value="0.9520874"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_1c48f355-fc1d-48e7-a20a-a482b09cf607"/>
+                    <attribute id="U1" type="float" value="0.84234619"/>
+                    <attribute id="U2" type="float" value="0.86053467"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_1ebc94cc-42c3-42fa-9312-4e2b6e52fac8"/>
+                    <attribute id="U1" type="float" value="0.62261963"/>
+                    <attribute id="U2" type="float" value="0.64080811"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_20cc197d-19f9-43d4-be5d-71af84f35b10"/>
+                    <attribute id="U1" type="float" value="0.84234619"/>
+                    <attribute id="U2" type="float" value="0.86053467"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_26aded3f-01a4-4201-8a39-81c0dd673e01"/>
+                    <attribute id="U1" type="float" value="0.31134033"/>
+                    <attribute id="U2" type="float" value="0.32952881"/>
+                    <attribute id="V1" type="float" value="6.1035156e-05"/>
+                    <attribute id="V2" type="float" value="0.018249512"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_27e61e1d-7f95-44fb-8985-5c74d2e2e525"/>
+                    <attribute id="U1" type="float" value="0.16485596"/>
+                    <attribute id="U2" type="float" value="0.18304443"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_2848552c-fdee-4c63-bbe5-c2906e07d674"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_29cc2683-12d2-4a07-8ec6-3a6ab5a2212a"/>
+                    <attribute id="U1" type="float" value="0.036682129"/>
+                    <attribute id="U2" type="float" value="0.054870605"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_29dc8be8-6978-4b07-ab72-4df15e75aa4d"/>
+                    <attribute id="U1" type="float" value="0.56768799"/>
+                    <attribute id="U2" type="float" value="0.58587646"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_2a65bc19-ad4a-4c8a-b667-255edc6ae9af"/>
+                    <attribute id="U1" type="float" value="0.45782471"/>
+                    <attribute id="U2" type="float" value="0.47601318"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_2cc8af06-b12b-440e-980e-fb706dd70cb4"/>
+                    <attribute id="U1" type="float" value="0.87896729"/>
+                    <attribute id="U2" type="float" value="0.89715576"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_307e5194-1482-49b7-b7e6-f4f14b803ad2"/>
+                    <attribute id="U1" type="float" value="0.89727783"/>
+                    <attribute id="U2" type="float" value="0.91546631"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_318bfaa3-25d8-4997-9c45-d305223f153f"/>
+                    <attribute id="U1" type="float" value="0.78741455"/>
+                    <attribute id="U2" type="float" value="0.80560303"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_330fcf88-d3cd-4765-945f-b422a6f6eb4a"/>
+                    <attribute id="U1" type="float" value="0.51275635"/>
+                    <attribute id="U2" type="float" value="0.53094482"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_336ab0ff-6232-4a2b-9edb-f5f226a0863e"/>
+                    <attribute id="U1" type="float" value="0.14654541"/>
+                    <attribute id="U2" type="float" value="0.16473389"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_3419f860-a43a-4164-b9df-6c48874c5c50"/>
+                    <attribute id="U1" type="float" value="0.71417236"/>
+                    <attribute id="U2" type="float" value="0.73236084"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_3757f7f5-d2b4-4e17-b27f-b0a4104708f1"/>
+                    <attribute id="U1" type="float" value="0.73248291"/>
+                    <attribute id="U2" type="float" value="0.75067139"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_38b2378e-4c34-44fe-8add-919d8177a86d"/>
+                    <attribute id="U1" type="float" value="0.2197876"/>
+                    <attribute id="U2" type="float" value="0.23797607"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_395015d2-2caa-4781-879c-490bfc31ecea"/>
+                    <attribute id="U1" type="float" value="0.86065674"/>
+                    <attribute id="U2" type="float" value="0.87884521"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_3b637084-7229-49d8-8331-f3d8a96cb3fb"/>
+                    <attribute id="U1" type="float" value="0.38458252"/>
+                    <attribute id="U2" type="float" value="0.402771"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_3ce115dd-df27-45a5-8100-f5a146d6595c"/>
+                    <attribute id="U1" type="float" value="0.95220947"/>
+                    <attribute id="U2" type="float" value="0.97039795"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_3dc7a2e9-03d2-4d57-93a4-de6914988cd1"/>
+                    <attribute id="U1" type="float" value="0.86065674"/>
+                    <attribute id="U2" type="float" value="0.87884521"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_3dca9589-4a92-4ea8-8a13-5ca1f1f0bb2f"/>
+                    <attribute id="U1" type="float" value="0.93389893"/>
+                    <attribute id="U2" type="float" value="0.9520874"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_41442c80-765d-4633-87a4-24df92df716a"/>
+                    <attribute id="U1" type="float" value="0.78741455"/>
+                    <attribute id="U2" type="float" value="0.80560303"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4161f92c-b067-4a91-b39c-18816ef69d43"/>
+                    <attribute id="U1" type="float" value="0.65924072"/>
+                    <attribute id="U2" type="float" value="0.6774292"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_434b2416-c230-4a41-9f8c-8f5edae299cd"/>
+                    <attribute id="U1" type="float" value="0.71417236"/>
+                    <attribute id="U2" type="float" value="0.73236084"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4418e0fa-ad1c-424f-8792-0ae9ddd0b518"/>
+                    <attribute id="U1" type="float" value="0.62261963"/>
+                    <attribute id="U2" type="float" value="0.64080811"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_44360cad-7739-48fe-951f-84493dabe017"/>
+                    <attribute id="U1" type="float" value="0.43951416"/>
+                    <attribute id="U2" type="float" value="0.45770264"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_447f5427-6f04-4e3d-8889-c422ba4c7056"/>
+                    <attribute id="U1" type="float" value="0.65924072"/>
+                    <attribute id="U2" type="float" value="0.6774292"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_45760ec8-c331-4c41-b811-62d0c8ab5847"/>
+                    <attribute id="U1" type="float" value="0.1831665"/>
+                    <attribute id="U2" type="float" value="0.20135498"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4576575c-83b6-48fc-8353-fc8b8b63c634"/>
+                    <attribute id="U1" type="float" value="0.75079346"/>
+                    <attribute id="U2" type="float" value="0.76898193"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_457676bf-0691-4d0b-bbd4-ef804349a9f2"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4582ff71-8cd7-4047-8002-7bbba5c788fa"/>
+                    <attribute id="U1" type="float" value="0.43951416"/>
+                    <attribute id="U2" type="float" value="0.45770264"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_499651a5-a53f-439e-a019-6cbc5351eddf"/>
+                    <attribute id="U1" type="float" value="0.23809814"/>
+                    <attribute id="U2" type="float" value="0.25628662"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4bb29f85-ecd8-4c0d-93d5-bf338a64c2c7"/>
+                    <attribute id="U1" type="float" value="0.32965088"/>
+                    <attribute id="U2" type="float" value="0.34783936"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4c51c156-9e30-4bd3-a870-8a356fe5d205"/>
+                    <attribute id="U1" type="float" value="0.78741455"/>
+                    <attribute id="U2" type="float" value="0.80560303"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4ca9c239-a0dc-4e52-b447-6bae2488e3df"/>
+                    <attribute id="U1" type="float" value="0.71417236"/>
+                    <attribute id="U2" type="float" value="0.73236084"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4cdb4de6-dcc1-4c7d-8920-a071f97779ed"/>
+                    <attribute id="U1" type="float" value="0.073303223"/>
+                    <attribute id="U2" type="float" value="0.091491699"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_4e98078d-634a-40cc-876f-a2e545ae8f27"/>
+                    <attribute id="U1" type="float" value="0.82403564"/>
+                    <attribute id="U2" type="float" value="0.84222412"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_511ad8b0-745c-4108-ac2e-fa4a5d211bf1"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_5157db19-a768-4b03-9239-4fb4660f75f9"/>
+                    <attribute id="U1" type="float" value="0.43951416"/>
+                    <attribute id="U2" type="float" value="0.45770264"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_52fd1715-ade5-4b09-a2fa-cf9d7c8c53cb"/>
+                    <attribute id="U1" type="float" value="0.60430908"/>
+                    <attribute id="U2" type="float" value="0.62249756"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_54714139-8180-481b-bd78-7408c4d54bff"/>
+                    <attribute id="U1" type="float" value="0.20147705"/>
+                    <attribute id="U2" type="float" value="0.21966553"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_564e46bc-18f0-4476-aab8-e3af1760af66"/>
+                    <attribute id="U1" type="float" value="0.69586182"/>
+                    <attribute id="U2" type="float" value="0.71405029"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_5675214a-9eb9-402b-88e8-ff44c241b2ff"/>
+                    <attribute id="U1" type="float" value="0.10992432"/>
+                    <attribute id="U2" type="float" value="0.12811279"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_5bf32e58-d357-4ae0-ab2f-7f69ccbe2cf5"/>
+                    <attribute id="U1" type="float" value="0.64093018"/>
+                    <attribute id="U2" type="float" value="0.65911865"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_5c61f757-29d5-40e1-b11e-d51987cc2ff0"/>
+                    <attribute id="U1" type="float" value="0.62261963"/>
+                    <attribute id="U2" type="float" value="0.64080811"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_5dd3ce5a-02c4-48dd-ad30-8ec1ac54765d"/>
+                    <attribute id="U1" type="float" value="0.40289307"/>
+                    <attribute id="U2" type="float" value="0.42108154"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_5de6ac5f-12a6-40b4-9deb-67cb40bff66f"/>
+                    <attribute id="U1" type="float" value="0.47613525"/>
+                    <attribute id="U2" type="float" value="0.49432373"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_5f075b80-4836-4350-96cd-a8bbe0331e28"/>
+                    <attribute id="U1" type="float" value="0.58599854"/>
+                    <attribute id="U2" type="float" value="0.60418701"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_601fdd9c-e056-42e7-8d45-3f39a9fa1051"/>
+                    <attribute id="U1" type="float" value="0.16485596"/>
+                    <attribute id="U2" type="float" value="0.18304443"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_68253810-06d7-49c8-bf5f-2e27b102a3cd"/>
+                    <attribute id="U1" type="float" value="0.018371582"/>
+                    <attribute id="U2" type="float" value="0.036560059"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_6925c87c-71a9-4272-927c-d436fa82c58d"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_692b28d8-c98d-4080-85db-48631f7d8e66"/>
+                    <attribute id="U1" type="float" value="0.27471924"/>
+                    <attribute id="U2" type="float" value="0.29290771"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_6b201fe6-fb7f-4000-92f5-b33949a4b5c8"/>
+                    <attribute id="U1" type="float" value="0.69586182"/>
+                    <attribute id="U2" type="float" value="0.71405029"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_6bfbc37f-d673-4b1e-a2c7-30236a99342f"/>
+                    <attribute id="U1" type="float" value="0.34796143"/>
+                    <attribute id="U2" type="float" value="0.3661499"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_6cdb5f0d-8c02-4c4b-a591-7b050a26b4f3"/>
+                    <attribute id="U1" type="float" value="0.54937744"/>
+                    <attribute id="U2" type="float" value="0.56756592"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_6d23abef-6b47-410d-9ed5-1290d780fe08"/>
+                    <attribute id="U1" type="float" value="0.56768799"/>
+                    <attribute id="U2" type="float" value="0.58587646"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_6db7b6f9-de5d-4256-bab0-3b9eade50cb0"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_700ab7b7-2102-4bcd-9bfa-f34b79e40576"/>
+                    <attribute id="U1" type="float" value="0.018371582"/>
+                    <attribute id="U2" type="float" value="0.036560059"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_7061587a-7258-4f3f-a6b0-cbb74fd8e865"/>
+                    <attribute id="U1" type="float" value="0.73248291"/>
+                    <attribute id="U2" type="float" value="0.75067139"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_71031140-31fe-49e0-8492-44ec35e5638b"/>
+                    <attribute id="U1" type="float" value="0.54937744"/>
+                    <attribute id="U2" type="float" value="0.56756592"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_7123672f-d46a-44bf-82c8-93d071c380bf"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_7208b96a-81b7-40cf-b40e-ce6531de4b02"/>
+                    <attribute id="U1" type="float" value="0.29302979"/>
+                    <attribute id="U2" type="float" value="0.31121826"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_7531d890-90c8-4b7e-a0b9-88ee1b62e39f"/>
+                    <attribute id="U1" type="float" value="0.67755127"/>
+                    <attribute id="U2" type="float" value="0.69573975"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_79b0085f-6a86-4747-b1c9-83d07ceaf86d"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_7a6bad28-9766-4f62-a7c8-19ff5730f191"/>
+                    <attribute id="U1" type="float" value="0.73248291"/>
+                    <attribute id="U2" type="float" value="0.75067139"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_7d4b45de-cdd1-4a1b-b34e-fe34af9772b4"/>
+                    <attribute id="U1" type="float" value="0.054992676"/>
+                    <attribute id="U2" type="float" value="0.073181152"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_82a21d9b-4c17-42c0-b443-a6f450d7de01"/>
+                    <attribute id="U1" type="float" value="0.47613525"/>
+                    <attribute id="U2" type="float" value="0.49432373"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_830e6ff9-45bf-46db-920d-0933e19a7569"/>
+                    <attribute id="U1" type="float" value="6.1035156e-05"/>
+                    <attribute id="U2" type="float" value="0.018249512"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_831ba450-4433-4d73-b2b7-4674e2d02e59"/>
+                    <attribute id="U1" type="float" value="0.20147705"/>
+                    <attribute id="U2" type="float" value="0.21966553"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_839ad8be-0d42-48bb-bd8d-773285932ce7"/>
+                    <attribute id="U1" type="float" value="0.82403564"/>
+                    <attribute id="U2" type="float" value="0.84222412"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_83ad1f91-67a7-4cc9-8e48-62a3f8e44e51"/>
+                    <attribute id="U1" type="float" value="0.58599854"/>
+                    <attribute id="U2" type="float" value="0.60418701"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_83c07f8a-db7c-4671-bb2e-94461f2bc2a9"/>
+                    <attribute id="U1" type="float" value="0.4944458"/>
+                    <attribute id="U2" type="float" value="0.51263428"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_8435f107-d8e8-4c38-9416-774b8dd1fad9"/>
+                    <attribute id="U1" type="float" value="0.75079346"/>
+                    <attribute id="U2" type="float" value="0.76898193"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_874c59b0-17d1-46ff-a6b2-37dc97b38303"/>
+                    <attribute id="U1" type="float" value="0.1831665"/>
+                    <attribute id="U2" type="float" value="0.20135498"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_8870bb66-bdc5-49d8-b620-e60685f57131"/>
+                    <attribute id="U1" type="float" value="0.45782471"/>
+                    <attribute id="U2" type="float" value="0.47601318"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_89951c97-3db4-4591-9d2e-7c3f774f7377"/>
+                    <attribute id="U1" type="float" value="0.32965088"/>
+                    <attribute id="U2" type="float" value="0.34783936"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_89a54336-134e-4735-917e-29f66e10da80"/>
+                    <attribute id="U1" type="float" value="0.1831665"/>
+                    <attribute id="U2" type="float" value="0.20135498"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_8a56db5d-226e-4d00-881a-e7d96012beb3"/>
+                    <attribute id="U1" type="float" value="0.38458252"/>
+                    <attribute id="U2" type="float" value="0.402771"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_8c8dfa4c-2156-48d0-8a76-0e406ce3f884"/>
+                    <attribute id="U1" type="float" value="0.64093018"/>
+                    <attribute id="U2" type="float" value="0.65911865"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_8d30c9ee-0b58-4599-8129-41e18a02e1e5"/>
+                    <attribute id="U1" type="float" value="0.38458252"/>
+                    <attribute id="U2" type="float" value="0.402771"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_8d41c8a7-ff53-4f29-887f-61cf1fd384ef"/>
+                    <attribute id="U1" type="float" value="0.97052002"/>
+                    <attribute id="U2" type="float" value="0.9887085"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_8f5fb442-304f-4d8e-90e3-07e2d7558fcb"/>
+                    <attribute id="U1" type="float" value="0.4944458"/>
+                    <attribute id="U2" type="float" value="0.51263428"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_90ad090e-5f93-47d5-b4f5-ef88a3343344"/>
+                    <attribute id="U1" type="float" value="0.073303223"/>
+                    <attribute id="U2" type="float" value="0.091491699"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_91295ac0-6ac5-4432-83a5-4e453408ce2f"/>
+                    <attribute id="U1" type="float" value="0.95220947"/>
+                    <attribute id="U2" type="float" value="0.97039795"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_91a29458-d8ba-4c51-9568-e72ce0f85936"/>
+                    <attribute id="U1" type="float" value="0.60430908"/>
+                    <attribute id="U2" type="float" value="0.62249756"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_929f3efd-e269-4e3a-8142-72e510cd2121"/>
+                    <attribute id="U1" type="float" value="0.10992432"/>
+                    <attribute id="U2" type="float" value="0.12811279"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_93571f5c-5049-4d1e-808e-f1301e6bb558"/>
+                    <attribute id="U1" type="float" value="0.75079346"/>
+                    <attribute id="U2" type="float" value="0.76898193"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_95c79b0b-0d29-4f6e-b844-f063eba28606"/>
+                    <attribute id="U1" type="float" value="0.09161377"/>
+                    <attribute id="U2" type="float" value="0.10980225"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_95f03d03-1733-46fe-ac74-6ae0d6a4caf1"/>
+                    <attribute id="U1" type="float" value="0.40289307"/>
+                    <attribute id="U2" type="float" value="0.42108154"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_961e6edf-f7e1-4173-b302-417d80237e33"/>
+                    <attribute id="U1" type="float" value="0.14654541"/>
+                    <attribute id="U2" type="float" value="0.16473389"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_963fb344-681e-4235-b91d-c41b49e03524"/>
+                    <attribute id="U1" type="float" value="0.58599854"/>
+                    <attribute id="U2" type="float" value="0.60418701"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_96412ae6-dad0-4f20-8c85-8fb98235fc95"/>
+                    <attribute id="U1" type="float" value="0.82403564"/>
+                    <attribute id="U2" type="float" value="0.84222412"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_972d144a-e13d-43c5-a630-4f6ab02f0d1e"/>
+                    <attribute id="U1" type="float" value="0.2197876"/>
+                    <attribute id="U2" type="float" value="0.23797607"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_97465cdd-89b4-4d13-a0aa-82db4180fe83"/>
+                    <attribute id="U1" type="float" value="0.64093018"/>
+                    <attribute id="U2" type="float" value="0.65911865"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_97d8bac5-a2ff-41a2-b6bd-4aa132100d72"/>
+                    <attribute id="U1" type="float" value="0.53106689"/>
+                    <attribute id="U2" type="float" value="0.54925537"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_98b12517-fd23-4b5c-9a1e-5d10d4c5cc14"/>
+                    <attribute id="U1" type="float" value="0.42120361"/>
+                    <attribute id="U2" type="float" value="0.43939209"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_9a81b7b9-2a72-45f4-ba40-266af510c393"/>
+                    <attribute id="U1" type="float" value="0.073303223"/>
+                    <attribute id="U2" type="float" value="0.091491699"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_9b18ab2b-a68d-4699-aaf6-a4b10ec3f7b6"/>
+                    <attribute id="U1" type="float" value="0.67755127"/>
+                    <attribute id="U2" type="float" value="0.69573975"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_9e55ad16-7253-4666-8f78-824ba78ab0d9"/>
+                    <attribute id="U1" type="float" value="0.40289307"/>
+                    <attribute id="U2" type="float" value="0.42108154"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_9e5a08c4-49a6-41b9-b1ea-2a8113c7563f"/>
+                    <attribute id="U1" type="float" value="0.036682129"/>
+                    <attribute id="U2" type="float" value="0.054870605"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a08c83f4-f55a-4cf8-ab3a-1ac0563728e8"/>
+                    <attribute id="U1" type="float" value="0.45782471"/>
+                    <attribute id="U2" type="float" value="0.47601318"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a0fbf7cb-953c-4d7b-9034-2b82fb84d871"/>
+                    <attribute id="U1" type="float" value="0.42120361"/>
+                    <attribute id="U2" type="float" value="0.43939209"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a11db069-1dec-4db0-91f3-1edc7bcf5b29"/>
+                    <attribute id="U1" type="float" value="0.31134033"/>
+                    <attribute id="U2" type="float" value="0.32952881"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a156167e-4db6-4598-a5a4-79e6068bf6ef"/>
+                    <attribute id="U1" type="float" value="0.31134033"/>
+                    <attribute id="U2" type="float" value="0.32952881"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a1d6d1a7-3d80-4dd8-a247-4f50d3199f9a"/>
+                    <attribute id="U1" type="float" value="0.12823486"/>
+                    <attribute id="U2" type="float" value="0.14642334"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a254a351-f874-4fe7-8399-7673f9398caa"/>
+                    <attribute id="U1" type="float" value="0.769104"/>
+                    <attribute id="U2" type="float" value="0.78729248"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a26e1d2a-6300-445f-bf43-9f7acc9cf6c1"/>
+                    <attribute id="U1" type="float" value="0.29302979"/>
+                    <attribute id="U2" type="float" value="0.31121826"/>
+                    <attribute id="V1" type="float" value="6.1035156e-05"/>
+                    <attribute id="V2" type="float" value="0.018249512"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a4210be9-462c-40e8-ad32-f072f01c85e1"/>
+                    <attribute id="U1" type="float" value="0.62261963"/>
+                    <attribute id="U2" type="float" value="0.64080811"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a601edaa-8bb2-4562-a6d0-f1244ee108d9"/>
+                    <attribute id="U1" type="float" value="0.69586182"/>
+                    <attribute id="U2" type="float" value="0.71405029"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a830a785-4335-4ce7-abca-ec53e05344ee"/>
+                    <attribute id="U1" type="float" value="0.29302979"/>
+                    <attribute id="U2" type="float" value="0.31121826"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a83205e8-643d-44ff-a672-ca056b63a499"/>
+                    <attribute id="U1" type="float" value="0.97052002"/>
+                    <attribute id="U2" type="float" value="0.9887085"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a8489d8d-84f5-48ad-a74d-60046e599f61"/>
+                    <attribute id="U1" type="float" value="0.47613525"/>
+                    <attribute id="U2" type="float" value="0.49432373"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_a9c6d8ad-e9b7-4360-8952-34b1a7297570"/>
+                    <attribute id="U1" type="float" value="0.53106689"/>
+                    <attribute id="U2" type="float" value="0.54925537"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_aa84d585-b6b5-407f-a47b-019c25167e12"/>
+                    <attribute id="U1" type="float" value="0.87896729"/>
+                    <attribute id="U2" type="float" value="0.89715576"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_abfd701b-5773-4a0f-a982-9274038f46fe"/>
+                    <attribute id="U1" type="float" value="0.54937744"/>
+                    <attribute id="U2" type="float" value="0.56756592"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_aca060c6-1b3b-2910-a645-9c255ba4846e"/>
+                    <attribute id="U1" type="float" value="0.34796143"/>
+                    <attribute id="U2" type="float" value="0.3661499"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_adfaeb5d-b9ed-4d9f-bc92-ca21ab64da48"/>
+                    <attribute id="U1" type="float" value="0.86065674"/>
+                    <attribute id="U2" type="float" value="0.87884521"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ae0053ad-9ef0-40cb-8746-1166618e3090"/>
+                    <attribute id="U1" type="float" value="0.91558838"/>
+                    <attribute id="U2" type="float" value="0.93377686"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_aedc7587-ca50-4a9a-934c-784a81daba0f"/>
+                    <attribute id="U1" type="float" value="0.16485596"/>
+                    <attribute id="U2" type="float" value="0.18304443"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_af18e5bd-1942-480a-bf42-190eba4d20cb"/>
+                    <attribute id="U1" type="float" value="0.93389893"/>
+                    <attribute id="U2" type="float" value="0.9520874"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_b11b7514-4f37-49e3-a91d-800e270bfd82"/>
+                    <attribute id="U1" type="float" value="0.56768799"/>
+                    <attribute id="U2" type="float" value="0.58587646"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_b3590189-e9bb-48a0-8e5c-a608fcd5c9fb"/>
+                    <attribute id="U1" type="float" value="0.60430908"/>
+                    <attribute id="U2" type="float" value="0.62249756"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_b7700f1a-47db-4d99-b083-872ecbf7c681"/>
+                    <attribute id="U1" type="float" value="0.29302979"/>
+                    <attribute id="U2" type="float" value="0.31121826"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_b78844cd-167e-4478-833d-f79e33f65bcd"/>
+                    <attribute id="U1" type="float" value="0.34796143"/>
+                    <attribute id="U2" type="float" value="0.3661499"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ba53ce09-43f2-4b43-89bb-3dd2d2f342e7"/>
+                    <attribute id="U1" type="float" value="0.67755127"/>
+                    <attribute id="U2" type="float" value="0.69573975"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_baa319df-5554-45f9-92b2-2b4a657cccfa"/>
+                    <attribute id="U1" type="float" value="0.42120361"/>
+                    <attribute id="U2" type="float" value="0.43939209"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_bd542536-9c7f-4480-8a94-5ef42383b49b"/>
+                    <attribute id="U1" type="float" value="0.4944458"/>
+                    <attribute id="U2" type="float" value="0.51263428"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_bdbcb99f-0eba-4a82-ba87-6e007f3287f3"/>
+                    <attribute id="U1" type="float" value="0.38458252"/>
+                    <attribute id="U2" type="float" value="0.402771"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_c5aa117e-5773-4eec-a58a-9b5d9bdde393"/>
+                    <attribute id="U1" type="float" value="0.54937744"/>
+                    <attribute id="U2" type="float" value="0.56756592"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_c7260e8b-52fe-4ba4-bb3f-e1cd4a95f0a6"/>
+                    <attribute id="U1" type="float" value="0.71417236"/>
+                    <attribute id="U2" type="float" value="0.73236084"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ca411d6a-0726-48d5-8e68-4c9522143641"/>
+                    <attribute id="U1" type="float" value="0.42120361"/>
+                    <attribute id="U2" type="float" value="0.43939209"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_caa87454-a019-4898-945e-8e04e0fb13ff"/>
+                    <attribute id="U1" type="float" value="6.1035156e-05"/>
+                    <attribute id="U2" type="float" value="0.018249512"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_cb835f7f-d382-4e04-8d3a-61bc8653c056"/>
+                    <attribute id="U1" type="float" value="0.32965088"/>
+                    <attribute id="U2" type="float" value="0.34783936"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_cba4c38d-de82-4d44-aa0e-bdd61387e78a"/>
+                    <attribute id="U1" type="float" value="0.27471924"/>
+                    <attribute id="U2" type="float" value="0.29290771"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_cc11c13e-48e1-4af8-9c6d-21118236a71f"/>
+                    <attribute id="U1" type="float" value="0.23809814"/>
+                    <attribute id="U2" type="float" value="0.25628662"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_cdbb6b93-f576-48ed-b2a4-3b0a721a5b3a"/>
+                    <attribute id="U1" type="float" value="0.75079346"/>
+                    <attribute id="U2" type="float" value="0.76898193"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_cdccf55c-ceb0-4fdb-8fd1-2a85ef34dad0"/>
+                    <attribute id="U1" type="float" value="0.53106689"/>
+                    <attribute id="U2" type="float" value="0.54925537"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ce3e3088-ba30-4e43-9f5c-47b95f6cc4a0"/>
+                    <attribute id="U1" type="float" value="0.89727783"/>
+                    <attribute id="U2" type="float" value="0.91546631"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ce5ad43e-b80c-4c42-b1a5-1863494877c4"/>
+                    <attribute id="U1" type="float" value="0.89727783"/>
+                    <attribute id="U2" type="float" value="0.91546631"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_d1bca46a-073e-4ace-af28-1b519f840403"/>
+                    <attribute id="U1" type="float" value="0.31134033"/>
+                    <attribute id="U2" type="float" value="0.32952881"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_d37461f8-6051-4050-a043-fc18835e49fb"/>
+                    <attribute id="U1" type="float" value="0.10992432"/>
+                    <attribute id="U2" type="float" value="0.12811279"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_d43feeed-39cf-4902-8ebf-489078975a36"/>
+                    <attribute id="U1" type="float" value="0.51275635"/>
+                    <attribute id="U2" type="float" value="0.53094482"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_d7fc2e5e-da84-4dfb-b0c9-634cf031a0d1"/>
+                    <attribute id="U1" type="float" value="6.1035156e-05"/>
+                    <attribute id="U2" type="float" value="0.018249512"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_d8e1c7eb-6b94-4597-838c-5b031b8cf88d"/>
+                    <attribute id="U1" type="float" value="0.09161377"/>
+                    <attribute id="U2" type="float" value="0.10980225"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_d9537530-2c55-4847-a656-6c137f89f3f9"/>
+                    <attribute id="U1" type="float" value="0.91558838"/>
+                    <attribute id="U2" type="float" value="0.93377686"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_da11e484-b9d7-4f9e-a000-c738dfafc3f7"/>
+                    <attribute id="U1" type="float" value="0.40289307"/>
+                    <attribute id="U2" type="float" value="0.42108154"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_dac9d9de-29a4-4063-b5a9-e107b9ba4359"/>
+                    <attribute id="U1" type="float" value="0.12823486"/>
+                    <attribute id="U2" type="float" value="0.14642334"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_db13fb41-4829-413c-a08e-721c6bf853f1"/>
+                    <attribute id="U1" type="float" value="0.12823486"/>
+                    <attribute id="U2" type="float" value="0.14642334"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_dc0e1b5d-9437-4b40-9c70-b9ec8c924736"/>
+                    <attribute id="U1" type="float" value="0.45782471"/>
+                    <attribute id="U2" type="float" value="0.47601318"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_dc3dd434-b037-43b9-ae53-adb52f3a6904"/>
+                    <attribute id="U1" type="float" value="0.036682129"/>
+                    <attribute id="U2" type="float" value="0.054870605"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_dc418c60-16ab-48c5-bec3-baca9ebc8d86"/>
+                    <attribute id="U1" type="float" value="0.47613525"/>
+                    <attribute id="U2" type="float" value="0.49432373"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_dc9ff5aa-d6c1-42db-b483-ca6b5582c788"/>
+                    <attribute id="U1" type="float" value="0.65924072"/>
+                    <attribute id="U2" type="float" value="0.6774292"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_dd198deb-30e8-4b21-8a4b-be0051706e92"/>
+                    <attribute id="U1" type="float" value="0.84234619"/>
+                    <attribute id="U2" type="float" value="0.86053467"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e16e3f62-531a-4f20-86a7-6d56c9abed09"/>
+                    <attribute id="U1" type="float" value="0.87896729"/>
+                    <attribute id="U2" type="float" value="0.89715576"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e2256cb7-a84f-40ff-9764-cc2b17d67076"/>
+                    <attribute id="U1" type="float" value="0.09161377"/>
+                    <attribute id="U2" type="float" value="0.10980225"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e4c279f9-6192-4d6e-836e-046d977acd43"/>
+                    <attribute id="U1" type="float" value="0.91558838"/>
+                    <attribute id="U2" type="float" value="0.93377686"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e4f6de76-7ae2-4413-95e1-a50da42b8f90"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e5c7481a-cd42-40c0-924e-dd553047f8d1"/>
+                    <attribute id="U1" type="float" value="0.87896729"/>
+                    <attribute id="U2" type="float" value="0.89715576"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e6f99879-4f8d-47dc-9ca0-de19df5972af"/>
+                    <attribute id="U1" type="float" value="0.95220947"/>
+                    <attribute id="U2" type="float" value="0.97039795"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e7a840d7-ef60-426e-8022-cea39b300a89"/>
+                    <attribute id="U1" type="float" value="0.20147705"/>
+                    <attribute id="U2" type="float" value="0.21966553"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e81de251-45a8-48a9-9ed7-f0b08a561c3c"/>
+                    <attribute id="U1" type="float" value="0.23809814"/>
+                    <attribute id="U2" type="float" value="0.25628662"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e8ec399b-0995-4a75-ab8e-dd47d0ca7259"/>
+                    <attribute id="U1" type="float" value="0.769104"/>
+                    <attribute id="U2" type="float" value="0.78729248"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_e9c421d7-c84d-4910-97f6-234067abc821"/>
+                    <attribute id="U1" type="float" value="0.69586182"/>
+                    <attribute id="U2" type="float" value="0.71405029"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ea4cf34e-25d1-4a9f-a9e8-6c685d986dab"/>
+                    <attribute id="U1" type="float" value="0.56768799"/>
+                    <attribute id="U2" type="float" value="0.58587646"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ea6beb17-f17a-4b56-9809-28d5112b7811"/>
+                    <attribute id="U1" type="float" value="0.82403564"/>
+                    <attribute id="U2" type="float" value="0.84222412"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ecfab21f-ef41-4dff-b407-9b5995e4b176"/>
+                    <attribute id="U1" type="float" value="0.769104"/>
+                    <attribute id="U2" type="float" value="0.78729248"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ed777048-8f8e-43ca-b107-ff6ad8253ebf"/>
+                    <attribute id="U1" type="float" value="0.60430908"/>
+                    <attribute id="U2" type="float" value="0.62249756"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_edf210bc-955b-4305-a690-5b49fc27b82c"/>
+                    <attribute id="U1" type="float" value="0.25640869"/>
+                    <attribute id="U2" type="float" value="0.27459717"/>
+                    <attribute id="V1" type="float" value="0.10992432"/>
+                    <attribute id="V2" type="float" value="0.12811279"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_ee0e5637-b20b-44ad-900e-666fbecb9a23"/>
+                    <attribute id="U1" type="float" value="0.91558838"/>
+                    <attribute id="U2" type="float" value="0.93377686"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_f3520315-21f8-4b7a-9550-b396ae6caab2"/>
+                    <attribute id="U1" type="float" value="0.58599854"/>
+                    <attribute id="U2" type="float" value="0.60418701"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_f41761c2-ccd6-4307-85d2-7228a79074e4"/>
+                    <attribute id="U1" type="float" value="0.78741455"/>
+                    <attribute id="U2" type="float" value="0.80560303"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_f48e4224-15ff-4ca8-a3cc-108953479b31"/>
+                    <attribute id="U1" type="float" value="0.25640869"/>
+                    <attribute id="U2" type="float" value="0.27459717"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_f57eb7d8-b2df-4626-bb99-a06347994cd9"/>
+                    <attribute id="U1" type="float" value="0.2197876"/>
+                    <attribute id="U2" type="float" value="0.23797607"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_f62e0d08-4947-4371-87e3-fed6d76f7c02"/>
+                    <attribute id="U1" type="float" value="0.53106689"/>
+                    <attribute id="U2" type="float" value="0.54925537"/>
+                    <attribute id="V1" type="float" value="0.09161377"/>
+                    <attribute id="V2" type="float" value="0.10980225"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_f887672f-396a-48d5-a0a8-0596bc5d2961"/>
+                    <attribute id="U1" type="float" value="0.67755127"/>
+                    <attribute id="U2" type="float" value="0.69573975"/>
+                    <attribute id="V1" type="float" value="0.054992676"/>
+                    <attribute id="V2" type="float" value="0.073181152"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_fd291bc3-8857-40d9-a4fe-652d3023d6b8"/>
+                    <attribute id="U1" type="float" value="0.25640869"/>
+                    <attribute id="U2" type="float" value="0.27459717"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Hair_fded604a-d23a-46e2-a5ed-7ed3db37829f"/>
+                    <attribute id="U1" type="float" value="0.054992676"/>
+                    <attribute id="U2" type="float" value="0.073181152"/>
+                    <attribute id="V1" type="float" value="0.073303223"/>
+                    <attribute id="V2" type="float" value="0.091491699"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="0_Horns_844a932b-2a0a-432c-a8bc-512dec25b811"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.25640869"/>
+                    <attribute id="V2" type="float" value="0.27459717"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_00c7e5aa-2f69-4638-bf3c-987b67f25fd1"/>
+                    <attribute id="U1" type="float" value="0.40289307"/>
+                    <attribute id="U2" type="float" value="0.42108154"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_04cdc00f-5a7a-46e4-b64c-6630c67a6b6a"/>
+                    <attribute id="U1" type="float" value="0.54937744"/>
+                    <attribute id="U2" type="float" value="0.56756592"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_080e6a19-baf0-4991-9190-dbed54315305"/>
+                    <attribute id="U1" type="float" value="0.054992676"/>
+                    <attribute id="U2" type="float" value="0.073181152"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_083c4ec0-4f25-4986-b7c4-d19a67cad640"/>
+                    <attribute id="U1" type="float" value="0.60430908"/>
+                    <attribute id="U2" type="float" value="0.62249756"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_08b51811-4aa6-417e-bbe1-a480c168462f"/>
+                    <attribute id="U1" type="float" value="0.45782471"/>
+                    <attribute id="U2" type="float" value="0.47601318"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_0cfab9fa-02e8-4760-84ac-e18fd1ee119a"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_0da271b2-05bb-49a2-b972-e74b91748e6c"/>
+                    <attribute id="U1" type="float" value="0.87896729"/>
+                    <attribute id="U2" type="float" value="0.89715576"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_0dfddad3-1983-41ac-b009-b0e4b4b3a6f9"/>
+                    <attribute id="U1" type="float" value="0.29302979"/>
+                    <attribute id="U2" type="float" value="0.31121826"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_12a44121-ce0f-44da-b98b-33f17bcc48ea"/>
+                    <attribute id="U1" type="float" value="0.97052002"/>
+                    <attribute id="U2" type="float" value="0.9887085"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_12e11841-ed7e-4d99-9a5d-61e633c596e2"/>
+                    <attribute id="U1" type="float" value="0.34796143"/>
+                    <attribute id="U2" type="float" value="0.3661499"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_14a03520-f539-4f36-b288-5ec3d2a4a2d2"/>
+                    <attribute id="U1" type="float" value="0.75079346"/>
+                    <attribute id="U2" type="float" value="0.76898193"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_15be0080-12b3-49a4-816a-8c287053dd87"/>
+                    <attribute id="U1" type="float" value="0.93389893"/>
+                    <attribute id="U2" type="float" value="0.9520874"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_15da6f96-7b7c-4250-8663-3a18b80d7971"/>
+                    <attribute id="U1" type="float" value="0.64093018"/>
+                    <attribute id="U2" type="float" value="0.65911865"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_17ac0a4e-323b-474b-b042-2d618fd4c255"/>
+                    <attribute id="U1" type="float" value="0.82403564"/>
+                    <attribute id="U2" type="float" value="0.84222412"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_1ba61f67-d8eb-4fc9-a80f-c190800d0c05"/>
+                    <attribute id="U1" type="float" value="0.1831665"/>
+                    <attribute id="U2" type="float" value="0.20135498"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_1bf3abd2-ea38-44c2-af35-287ef925a711"/>
+                    <attribute id="U1" type="float" value="0.86065674"/>
+                    <attribute id="U2" type="float" value="0.87884521"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_1c48f355-fc1d-48e7-a20a-a482b09cf607"/>
+                    <attribute id="U1" type="float" value="0.78741455"/>
+                    <attribute id="U2" type="float" value="0.80560303"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_1ebc94cc-42c3-42fa-9312-4e2b6e52fac8"/>
+                    <attribute id="U1" type="float" value="0.56768799"/>
+                    <attribute id="U2" type="float" value="0.58587646"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_20cc197d-19f9-43d4-be5d-71af84f35b10"/>
+                    <attribute id="U1" type="float" value="0.75079346"/>
+                    <attribute id="U2" type="float" value="0.76898193"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_26aded3f-01a4-4201-8a39-81c0dd673e01"/>
+                    <attribute id="U1" type="float" value="0.16485596"/>
+                    <attribute id="U2" type="float" value="0.18304443"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_27e61e1d-7f95-44fb-8985-5c74d2e2e525"/>
+                    <attribute id="U1" type="float" value="0.09161377"/>
+                    <attribute id="U2" type="float" value="0.10980225"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_2848552c-fdee-4c63-bbe5-c2906e07d674"/>
+                    <attribute id="U1" type="float" value="0.31134033"/>
+                    <attribute id="U2" type="float" value="0.32952881"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_29cc2683-12d2-4a07-8ec6-3a6ab5a2212a"/>
+                    <attribute id="U1" type="float" value="0.95220947"/>
+                    <attribute id="U2" type="float" value="0.97039795"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_29dc8be8-6978-4b07-ab72-4df15e75aa4d"/>
+                    <attribute id="U1" type="float" value="0.47613525"/>
+                    <attribute id="U2" type="float" value="0.49432373"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_2a65bc19-ad4a-4c8a-b667-255edc6ae9af"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_2cc8af06-b12b-440e-980e-fb706dd70cb4"/>
+                    <attribute id="U1" type="float" value="0.78741455"/>
+                    <attribute id="U2" type="float" value="0.80560303"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_307e5194-1482-49b7-b7e6-f4f14b803ad2"/>
+                    <attribute id="U1" type="float" value="0.84234619"/>
+                    <attribute id="U2" type="float" value="0.86053467"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_318bfaa3-25d8-4997-9c45-d305223f153f"/>
+                    <attribute id="U1" type="float" value="0.69586182"/>
+                    <attribute id="U2" type="float" value="0.71405029"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_330fcf88-d3cd-4765-945f-b422a6f6eb4a"/>
+                    <attribute id="U1" type="float" value="0.42120361"/>
+                    <attribute id="U2" type="float" value="0.43939209"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_336ab0ff-6232-4a2b-9edb-f5f226a0863e"/>
+                    <attribute id="U1" type="float" value="0.054992676"/>
+                    <attribute id="U2" type="float" value="0.073181152"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_3419f860-a43a-4164-b9df-6c48874c5c50"/>
+                    <attribute id="U1" type="float" value="0.65924072"/>
+                    <attribute id="U2" type="float" value="0.6774292"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_3757f7f5-d2b4-4e17-b27f-b0a4104708f1"/>
+                    <attribute id="U1" type="float" value="0.64093018"/>
+                    <attribute id="U2" type="float" value="0.65911865"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_38b2378e-4c34-44fe-8add-919d8177a86d"/>
+                    <attribute id="U1" type="float" value="0.12823486"/>
+                    <attribute id="U2" type="float" value="0.14642334"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_395015d2-2caa-4781-879c-490bfc31ecea"/>
+                    <attribute id="U1" type="float" value="0.78741455"/>
+                    <attribute id="U2" type="float" value="0.80560303"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_3b637084-7229-49d8-8331-f3d8a96cb3fb"/>
+                    <attribute id="U1" type="float" value="0.32965088"/>
+                    <attribute id="U2" type="float" value="0.34783936"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_3ce115dd-df27-45a5-8100-f5a146d6595c"/>
+                    <attribute id="U1" type="float" value="0.86065674"/>
+                    <attribute id="U2" type="float" value="0.87884521"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_3dc7a2e9-03d2-4d57-93a4-de6914988cd1"/>
+                    <attribute id="U1" type="float" value="0.769104"/>
+                    <attribute id="U2" type="float" value="0.78729248"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_3dca9589-4a92-4ea8-8a13-5ca1f1f0bb2f"/>
+                    <attribute id="U1" type="float" value="0.84234619"/>
+                    <attribute id="U2" type="float" value="0.86053467"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_41442c80-765d-4633-87a4-24df92df716a"/>
+                    <attribute id="U1" type="float" value="0.73248291"/>
+                    <attribute id="U2" type="float" value="0.75067139"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4161f92c-b067-4a91-b39c-18816ef69d43"/>
+                    <attribute id="U1" type="float" value="0.56768799"/>
+                    <attribute id="U2" type="float" value="0.58587646"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_434b2416-c230-4a41-9f8c-8f5edae299cd"/>
+                    <attribute id="U1" type="float" value="0.62261963"/>
+                    <attribute id="U2" type="float" value="0.64080811"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4418e0fa-ad1c-424f-8792-0ae9ddd0b518"/>
+                    <attribute id="U1" type="float" value="0.54937744"/>
+                    <attribute id="U2" type="float" value="0.56756592"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_44360cad-7739-48fe-951f-84493dabe017"/>
+                    <attribute id="U1" type="float" value="0.34796143"/>
+                    <attribute id="U2" type="float" value="0.3661499"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_447f5427-6f04-4e3d-8889-c422ba4c7056"/>
+                    <attribute id="U1" type="float" value="0.56768799"/>
+                    <attribute id="U2" type="float" value="0.58587646"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_45760ec8-c331-4c41-b811-62d0c8ab5847"/>
+                    <attribute id="U1" type="float" value="0.10992432"/>
+                    <attribute id="U2" type="float" value="0.12811279"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4576575c-83b6-48fc-8353-fc8b8b63c634"/>
+                    <attribute id="U1" type="float" value="0.69586182"/>
+                    <attribute id="U2" type="float" value="0.71405029"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_457676bf-0691-4d0b-bbd4-ef804349a9f2"/>
+                    <attribute id="U1" type="float" value="0.73248291"/>
+                    <attribute id="U2" type="float" value="0.75067139"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4582ff71-8cd7-4047-8002-7bbba5c788fa"/>
+                    <attribute id="U1" type="float" value="0.34796143"/>
+                    <attribute id="U2" type="float" value="0.3661499"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_499651a5-a53f-439e-a019-6cbc5351eddf"/>
+                    <attribute id="U1" type="float" value="0.14654541"/>
+                    <attribute id="U2" type="float" value="0.16473389"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4bb29f85-ecd8-4c0d-93d5-bf338a64c2c7"/>
+                    <attribute id="U1" type="float" value="0.23809814"/>
+                    <attribute id="U2" type="float" value="0.25628662"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4c51c156-9e30-4bd3-a870-8a356fe5d205"/>
+                    <attribute id="U1" type="float" value="0.71417236"/>
+                    <attribute id="U2" type="float" value="0.73236084"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4ca9c239-a0dc-4e52-b447-6bae2488e3df"/>
+                    <attribute id="U1" type="float" value="0.62261963"/>
+                    <attribute id="U2" type="float" value="0.64080811"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4cdb4de6-dcc1-4c7d-8920-a071f97779ed"/>
+                    <attribute id="U1" type="float" value="0.97052002"/>
+                    <attribute id="U2" type="float" value="0.9887085"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_4e98078d-634a-40cc-876f-a2e545ae8f27"/>
+                    <attribute id="U1" type="float" value="0.73248291"/>
+                    <attribute id="U2" type="float" value="0.75067139"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_511ad8b0-745c-4108-ac2e-fa4a5d211bf1"/>
+                    <attribute id="U1" type="float" value="0.27471924"/>
+                    <attribute id="U2" type="float" value="0.29290771"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_5157db19-a768-4b03-9239-4fb4660f75f9"/>
+                    <attribute id="U1" type="float" value="0.38458252"/>
+                    <attribute id="U2" type="float" value="0.402771"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_52fd1715-ade5-4b09-a2fa-cf9d7c8c53cb"/>
+                    <attribute id="U1" type="float" value="0.53106689"/>
+                    <attribute id="U2" type="float" value="0.54925537"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_54714139-8180-481b-bd78-7408c4d54bff"/>
+                    <attribute id="U1" type="float" value="0.10992432"/>
+                    <attribute id="U2" type="float" value="0.12811279"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_564e46bc-18f0-4476-aab8-e3af1760af66"/>
+                    <attribute id="U1" type="float" value="0.64093018"/>
+                    <attribute id="U2" type="float" value="0.65911865"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_5675214a-9eb9-402b-88e8-ff44c241b2ff"/>
+                    <attribute id="U1" type="float" value="0.036682129"/>
+                    <attribute id="U2" type="float" value="0.054870605"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_5bf32e58-d357-4ae0-ab2f-7f69ccbe2cf5"/>
+                    <attribute id="U1" type="float" value="0.54937744"/>
+                    <attribute id="U2" type="float" value="0.56756592"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_5c61f757-29d5-40e1-b11e-d51987cc2ff0"/>
+                    <attribute id="U1" type="float" value="0.53106689"/>
+                    <attribute id="U2" type="float" value="0.54925537"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_5dd3ce5a-02c4-48dd-ad30-8ec1ac54765d"/>
+                    <attribute id="U1" type="float" value="0.31134033"/>
+                    <attribute id="U2" type="float" value="0.32952881"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_5de6ac5f-12a6-40b4-9deb-67cb40bff66f"/>
+                    <attribute id="U1" type="float" value="0.42120361"/>
+                    <attribute id="U2" type="float" value="0.43939209"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_5f075b80-4836-4350-96cd-a8bbe0331e28"/>
+                    <attribute id="U1" type="float" value="0.4944458"/>
+                    <attribute id="U2" type="float" value="0.51263428"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_601fdd9c-e056-42e7-8d45-3f39a9fa1051"/>
+                    <attribute id="U1" type="float" value="0.073303223"/>
+                    <attribute id="U2" type="float" value="0.091491699"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_68253810-06d7-49c8-bf5f-2e27b102a3cd"/>
+                    <attribute id="U1" type="float" value="0.91558838"/>
+                    <attribute id="U2" type="float" value="0.93377686"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_6925c87c-71a9-4272-927c-d436fa82c58d"/>
+                    <attribute id="U1" type="float" value="0.71417236"/>
+                    <attribute id="U2" type="float" value="0.73236084"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_692b28d8-c98d-4080-85db-48631f7d8e66"/>
+                    <attribute id="U1" type="float" value="0.1831665"/>
+                    <attribute id="U2" type="float" value="0.20135498"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_6b201fe6-fb7f-4000-92f5-b33949a4b5c8"/>
+                    <attribute id="U1" type="float" value="0.62261963"/>
+                    <attribute id="U2" type="float" value="0.64080811"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_6bfbc37f-d673-4b1e-a2c7-30236a99342f"/>
+                    <attribute id="U1" type="float" value="0.25640869"/>
+                    <attribute id="U2" type="float" value="0.27459717"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_6cdb5f0d-8c02-4c4b-a591-7b050a26b4f3"/>
+                    <attribute id="U1" type="float" value="0.45782471"/>
+                    <attribute id="U2" type="float" value="0.47601318"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_6d23abef-6b47-410d-9ed5-1290d780fe08"/>
+                    <attribute id="U1" type="float" value="0.47613525"/>
+                    <attribute id="U2" type="float" value="0.49432373"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_6db7b6f9-de5d-4256-bab0-3b9eade50cb0"/>
+                    <attribute id="U1" type="float" value="0.75079346"/>
+                    <attribute id="U2" type="float" value="0.76898193"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_700ab7b7-2102-4bcd-9bfa-f34b79e40576"/>
+                    <attribute id="U1" type="float" value="0.91558838"/>
+                    <attribute id="U2" type="float" value="0.93377686"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_7061587a-7258-4f3f-a6b0-cbb74fd8e865"/>
+                    <attribute id="U1" type="float" value="0.67755127"/>
+                    <attribute id="U2" type="float" value="0.69573975"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_71031140-31fe-49e0-8492-44ec35e5638b"/>
+                    <attribute id="U1" type="float" value="0.45782471"/>
+                    <attribute id="U2" type="float" value="0.47601318"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_7123672f-d46a-44bf-82c8-93d071c380bf"/>
+                    <attribute id="U1" type="float" value="0.27471924"/>
+                    <attribute id="U2" type="float" value="0.29290771"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_7208b96a-81b7-40cf-b40e-ce6531de4b02"/>
+                    <attribute id="U1" type="float" value="0.20147705"/>
+                    <attribute id="U2" type="float" value="0.21966553"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_7531d890-90c8-4b7e-a0b9-88ee1b62e39f"/>
+                    <attribute id="U1" type="float" value="0.60430908"/>
+                    <attribute id="U2" type="float" value="0.62249756"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_79b0085f-6a86-4747-b1c9-83d07ceaf86d"/>
+                    <attribute id="U1" type="float" value="0.71417236"/>
+                    <attribute id="U2" type="float" value="0.73236084"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_7a6bad28-9766-4f62-a7c8-19ff5730f191"/>
+                    <attribute id="U1" type="float" value="0.65924072"/>
+                    <attribute id="U2" type="float" value="0.6774292"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_7d4b45de-cdd1-4a1b-b34e-fe34af9772b4"/>
+                    <attribute id="U1" type="float" value="0.95220947"/>
+                    <attribute id="U2" type="float" value="0.97039795"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_82a21d9b-4c17-42c0-b443-a6f450d7de01"/>
+                    <attribute id="U1" type="float" value="0.38458252"/>
+                    <attribute id="U2" type="float" value="0.402771"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_830e6ff9-45bf-46db-920d-0933e19a7569"/>
+                    <attribute id="U1" type="float" value="0.91558838"/>
+                    <attribute id="U2" type="float" value="0.93377686"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_831ba450-4433-4d73-b2b7-4674e2d02e59"/>
+                    <attribute id="U1" type="float" value="0.12823486"/>
+                    <attribute id="U2" type="float" value="0.14642334"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_839ad8be-0d42-48bb-bd8d-773285932ce7"/>
+                    <attribute id="U1" type="float" value="0.75079346"/>
+                    <attribute id="U2" type="float" value="0.76898193"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_83ad1f91-67a7-4cc9-8e48-62a3f8e44e51"/>
+                    <attribute id="U1" type="float" value="0.4944458"/>
+                    <attribute id="U2" type="float" value="0.51263428"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_83c07f8a-db7c-4671-bb2e-94461f2bc2a9"/>
+                    <attribute id="U1" type="float" value="0.40289307"/>
+                    <attribute id="U2" type="float" value="0.42108154"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_8435f107-d8e8-4c38-9416-774b8dd1fad9"/>
+                    <attribute id="U1" type="float" value="0.65924072"/>
+                    <attribute id="U2" type="float" value="0.6774292"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_874c59b0-17d1-46ff-a6b2-37dc97b38303"/>
+                    <attribute id="U1" type="float" value="0.09161377"/>
+                    <attribute id="U2" type="float" value="0.10980225"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_8870bb66-bdc5-49d8-b620-e60685f57131"/>
+                    <attribute id="U1" type="float" value="0.40289307"/>
+                    <attribute id="U2" type="float" value="0.42108154"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_89951c97-3db4-4591-9d2e-7c3f774f7377"/>
+                    <attribute id="U1" type="float" value="0.27471924"/>
+                    <attribute id="U2" type="float" value="0.29290771"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_89a54336-134e-4735-917e-29f66e10da80"/>
+                    <attribute id="U1" type="float" value="0.09161377"/>
+                    <attribute id="U2" type="float" value="0.10980225"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_8a56db5d-226e-4d00-881a-e7d96012beb3"/>
+                    <attribute id="U1" type="float" value="0.29302979"/>
+                    <attribute id="U2" type="float" value="0.31121826"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_8c8dfa4c-2156-48d0-8a76-0e406ce3f884"/>
+                    <attribute id="U1" type="float" value="0.56768799"/>
+                    <attribute id="U2" type="float" value="0.58587646"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_8d30c9ee-0b58-4599-8129-41e18a02e1e5"/>
+                    <attribute id="U1" type="float" value="0.29302979"/>
+                    <attribute id="U2" type="float" value="0.31121826"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_8d41c8a7-ff53-4f29-887f-61cf1fd384ef"/>
+                    <attribute id="U1" type="float" value="0.87896729"/>
+                    <attribute id="U2" type="float" value="0.89715576"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_8f5fb442-304f-4d8e-90e3-07e2d7558fcb"/>
+                    <attribute id="U1" type="float" value="0.40289307"/>
+                    <attribute id="U2" type="float" value="0.42108154"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_90ad090e-5f93-47d5-b4f5-ef88a3343344"/>
+                    <attribute id="U1" type="float" value="0.97052002"/>
+                    <attribute id="U2" type="float" value="0.9887085"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_91295ac0-6ac5-4432-83a5-4e453408ce2f"/>
+                    <attribute id="U1" type="float" value="0.86065674"/>
+                    <attribute id="U2" type="float" value="0.87884521"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_91a29458-d8ba-4c51-9568-e72ce0f85936"/>
+                    <attribute id="U1" type="float" value="0.51275635"/>
+                    <attribute id="U2" type="float" value="0.53094482"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_929f3efd-e269-4e3a-8142-72e510cd2121"/>
+                    <attribute id="U1" type="float" value="0.018371582"/>
+                    <attribute id="U2" type="float" value="0.036560059"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_93571f5c-5049-4d1e-808e-f1301e6bb558"/>
+                    <attribute id="U1" type="float" value="0.65924072"/>
+                    <attribute id="U2" type="float" value="0.6774292"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_95c79b0b-0d29-4f6e-b844-f063eba28606"/>
+                    <attribute id="U1" type="float" value="0.018371582"/>
+                    <attribute id="U2" type="float" value="0.036560059"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_95f03d03-1733-46fe-ac74-6ae0d6a4caf1"/>
+                    <attribute id="U1" type="float" value="0.34796143"/>
+                    <attribute id="U2" type="float" value="0.3661499"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_961e6edf-f7e1-4173-b302-417d80237e33"/>
+                    <attribute id="U1" type="float" value="0.073303223"/>
+                    <attribute id="U2" type="float" value="0.091491699"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_963fb344-681e-4235-b91d-c41b49e03524"/>
+                    <attribute id="U1" type="float" value="0.53106689"/>
+                    <attribute id="U2" type="float" value="0.54925537"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_96412ae6-dad0-4f20-8c85-8fb98235fc95"/>
+                    <attribute id="U1" type="float" value="0.769104"/>
+                    <attribute id="U2" type="float" value="0.78729248"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_972d144a-e13d-43c5-a630-4f6ab02f0d1e"/>
+                    <attribute id="U1" type="float" value="0.14654541"/>
+                    <attribute id="U2" type="float" value="0.16473389"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_97465cdd-89b4-4d13-a0aa-82db4180fe83"/>
+                    <attribute id="U1" type="float" value="0.58599854"/>
+                    <attribute id="U2" type="float" value="0.60418701"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_97d8bac5-a2ff-41a2-b6bd-4aa132100d72"/>
+                    <attribute id="U1" type="float" value="0.43951416"/>
+                    <attribute id="U2" type="float" value="0.45770264"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_98b12517-fd23-4b5c-9a1e-5d10d4c5cc14"/>
+                    <attribute id="U1" type="float" value="0.32965088"/>
+                    <attribute id="U2" type="float" value="0.34783936"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_9a81b7b9-2a72-45f4-ba40-266af510c393"/>
+                    <attribute id="U1" type="float" value="6.1035156e-05"/>
+                    <attribute id="U2" type="float" value="0.018249512"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_9b18ab2b-a68d-4699-aaf6-a4b10ec3f7b6"/>
+                    <attribute id="U1" type="float" value="0.62261963"/>
+                    <attribute id="U2" type="float" value="0.64080811"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_9e55ad16-7253-4666-8f78-824ba78ab0d9"/>
+                    <attribute id="U1" type="float" value="0.31134033"/>
+                    <attribute id="U2" type="float" value="0.32952881"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_9e5a08c4-49a6-41b9-b1ea-2a8113c7563f"/>
+                    <attribute id="U1" type="float" value="0.93389893"/>
+                    <attribute id="U2" type="float" value="0.9520874"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a08c83f4-f55a-4cf8-ab3a-1ac0563728e8"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a0fbf7cb-953c-4d7b-9034-2b82fb84d871"/>
+                    <attribute id="U1" type="float" value="0.32965088"/>
+                    <attribute id="U2" type="float" value="0.34783936"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a11db069-1dec-4db0-91f3-1edc7bcf5b29"/>
+                    <attribute id="U1" type="float" value="0.2197876"/>
+                    <attribute id="U2" type="float" value="0.23797607"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a156167e-4db6-4598-a5a4-79e6068bf6ef"/>
+                    <attribute id="U1" type="float" value="0.2197876"/>
+                    <attribute id="U2" type="float" value="0.23797607"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a1d6d1a7-3d80-4dd8-a247-4f50d3199f9a"/>
+                    <attribute id="U1" type="float" value="0.036682129"/>
+                    <attribute id="U2" type="float" value="0.054870605"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a254a351-f874-4fe7-8399-7673f9398caa"/>
+                    <attribute id="U1" type="float" value="0.71417236"/>
+                    <attribute id="U2" type="float" value="0.73236084"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a26e1d2a-6300-445f-bf43-9f7acc9cf6c1"/>
+                    <attribute id="U1" type="float" value="0.51275635"/>
+                    <attribute id="U2" type="float" value="0.53094482"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a4210be9-462c-40e8-ad32-f072f01c85e1"/>
+                    <attribute id="U1" type="float" value="0.53106689"/>
+                    <attribute id="U2" type="float" value="0.54925537"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a601edaa-8bb2-4562-a6d0-f1244ee108d9"/>
+                    <attribute id="U1" type="float" value="0.60430908"/>
+                    <attribute id="U2" type="float" value="0.62249756"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a830a785-4335-4ce7-abca-ec53e05344ee"/>
+                    <attribute id="U1" type="float" value="0.23809814"/>
+                    <attribute id="U2" type="float" value="0.25628662"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a83205e8-643d-44ff-a672-ca056b63a499"/>
+                    <attribute id="U1" type="float" value="0.89727783"/>
+                    <attribute id="U2" type="float" value="0.91546631"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a8489d8d-84f5-48ad-a74d-60046e599f61"/>
+                    <attribute id="U1" type="float" value="0.38458252"/>
+                    <attribute id="U2" type="float" value="0.402771"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_a9c6d8ad-e9b7-4360-8952-34b1a7297570"/>
+                    <attribute id="U1" type="float" value="0.47613525"/>
+                    <attribute id="U2" type="float" value="0.49432373"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_aa84d585-b6b5-407f-a47b-019c25167e12"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_abfd701b-5773-4a0f-a982-9274038f46fe"/>
+                    <attribute id="U1" type="float" value="0.4944458"/>
+                    <attribute id="U2" type="float" value="0.51263428"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_aca060c6-1b3b-2910-a645-9c255ba4846e"/>
+                    <attribute id="U1" type="float" value="0.25640869"/>
+                    <attribute id="U2" type="float" value="0.27459717"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_acf2ec32-d5a4-4608-8a44-e46dca301b24"/>
+                    <attribute id="U1" type="float" value="0.67755127"/>
+                    <attribute id="U2" type="float" value="0.69573975"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_adfaeb5d-b9ed-4d9f-bc92-ca21ab64da48"/>
+                    <attribute id="U1" type="float" value="0.769104"/>
+                    <attribute id="U2" type="float" value="0.78729248"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ae0053ad-9ef0-40cb-8746-1166618e3090"/>
+                    <attribute id="U1" type="float" value="0.82403564"/>
+                    <attribute id="U2" type="float" value="0.84222412"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_aedc7587-ca50-4a9a-934c-784a81daba0f"/>
+                    <attribute id="U1" type="float" value="0.073303223"/>
+                    <attribute id="U2" type="float" value="0.091491699"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_af18e5bd-1942-480a-bf42-190eba4d20cb"/>
+                    <attribute id="U1" type="float" value="0.84234619"/>
+                    <attribute id="U2" type="float" value="0.86053467"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_b11b7514-4f37-49e3-a91d-800e270bfd82"/>
+                    <attribute id="U1" type="float" value="0.51275635"/>
+                    <attribute id="U2" type="float" value="0.53094482"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_b3590189-e9bb-48a0-8e5c-a608fcd5c9fb"/>
+                    <attribute id="U1" type="float" value="0.51275635"/>
+                    <attribute id="U2" type="float" value="0.53094482"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_b7700f1a-47db-4d99-b083-872ecbf7c681"/>
+                    <attribute id="U1" type="float" value="0.20147705"/>
+                    <attribute id="U2" type="float" value="0.21966553"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_b78844cd-167e-4478-833d-f79e33f65bcd"/>
+                    <attribute id="U1" type="float" value="0.25640869"/>
+                    <attribute id="U2" type="float" value="0.27459717"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ba53ce09-43f2-4b43-89bb-3dd2d2f342e7"/>
+                    <attribute id="U1" type="float" value="0.58599854"/>
+                    <attribute id="U2" type="float" value="0.60418701"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_baa319df-5554-45f9-92b2-2b4a657cccfa"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_bd542536-9c7f-4480-8a94-5ef42383b49b"/>
+                    <attribute id="U1" type="float" value="0.43951416"/>
+                    <attribute id="U2" type="float" value="0.45770264"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_bdbcb99f-0eba-4a82-ba87-6e007f3287f3"/>
+                    <attribute id="U1" type="float" value="0.29302979"/>
+                    <attribute id="U2" type="float" value="0.31121826"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_c5aa117e-5773-4eec-a58a-9b5d9bdde393"/>
+                    <attribute id="U1" type="float" value="0.45782471"/>
+                    <attribute id="U2" type="float" value="0.47601318"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_c7260e8b-52fe-4ba4-bb3f-e1cd4a95f0a6"/>
+                    <attribute id="U1" type="float" value="0.64093018"/>
+                    <attribute id="U2" type="float" value="0.65911865"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ca411d6a-0726-48d5-8e68-4c9522143641"/>
+                    <attribute id="U1" type="float" value="0.32965088"/>
+                    <attribute id="U2" type="float" value="0.34783936"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_caa87454-a019-4898-945e-8e04e0fb13ff"/>
+                    <attribute id="U1" type="float" value="0.89727783"/>
+                    <attribute id="U2" type="float" value="0.91546631"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_cb835f7f-d382-4e04-8d3a-61bc8653c056"/>
+                    <attribute id="U1" type="float" value="0.23809814"/>
+                    <attribute id="U2" type="float" value="0.25628662"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_cba4c38d-de82-4d44-aa0e-bdd61387e78a"/>
+                    <attribute id="U1" type="float" value="0.2197876"/>
+                    <attribute id="U2" type="float" value="0.23797607"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_cc11c13e-48e1-4af8-9c6d-21118236a71f"/>
+                    <attribute id="U1" type="float" value="0.14654541"/>
+                    <attribute id="U2" type="float" value="0.16473389"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_cdbb6b93-f576-48ed-b2a4-3b0a721a5b3a"/>
+                    <attribute id="U1" type="float" value="0.67755127"/>
+                    <attribute id="U2" type="float" value="0.69573975"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_cdccf55c-ceb0-4fdb-8fd1-2a85ef34dad0"/>
+                    <attribute id="U1" type="float" value="0.43951416"/>
+                    <attribute id="U2" type="float" value="0.45770264"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ce3e3088-ba30-4e43-9f5c-47b95f6cc4a0"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ce5ad43e-b80c-4c42-b1a5-1863494877c4"/>
+                    <attribute id="U1" type="float" value="0.8057251"/>
+                    <attribute id="U2" type="float" value="0.82391357"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_d1bca46a-073e-4ace-af28-1b519f840403"/>
+                    <attribute id="U1" type="float" value="0.25640869"/>
+                    <attribute id="U2" type="float" value="0.27459717"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_d37461f8-6051-4050-a043-fc18835e49fb"/>
+                    <attribute id="U1" type="float" value="0.018371582"/>
+                    <attribute id="U2" type="float" value="0.036560059"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_d43feeed-39cf-4902-8ebf-489078975a36"/>
+                    <attribute id="U1" type="float" value="0.42120361"/>
+                    <attribute id="U2" type="float" value="0.43939209"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_d7fc2e5e-da84-4dfb-b0c9-634cf031a0d1"/>
+                    <attribute id="U1" type="float" value="0.89727783"/>
+                    <attribute id="U2" type="float" value="0.91546631"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_d8e1c7eb-6b94-4597-838c-5b031b8cf88d"/>
+                    <attribute id="U1" type="float" value="6.1035156e-05"/>
+                    <attribute id="U2" type="float" value="0.018249512"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_d9537530-2c55-4847-a656-6c137f89f3f9"/>
+                    <attribute id="U1" type="float" value="0.86065674"/>
+                    <attribute id="U2" type="float" value="0.87884521"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_da11e484-b9d7-4f9e-a000-c738dfafc3f7"/>
+                    <attribute id="U1" type="float" value="0.31134033"/>
+                    <attribute id="U2" type="float" value="0.32952881"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_dac9d9de-29a4-4063-b5a9-e107b9ba4359"/>
+                    <attribute id="U1" type="float" value="0.054992676"/>
+                    <attribute id="U2" type="float" value="0.073181152"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_db13fb41-4829-413c-a08e-721c6bf853f1"/>
+                    <attribute id="U1" type="float" value="0.036682129"/>
+                    <attribute id="U2" type="float" value="0.054870605"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_dc0e1b5d-9437-4b40-9c70-b9ec8c924736"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_dc3dd434-b037-43b9-ae53-adb52f3a6904"/>
+                    <attribute id="U1" type="float" value="0.93389893"/>
+                    <attribute id="U2" type="float" value="0.9520874"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_dc418c60-16ab-48c5-bec3-baca9ebc8d86"/>
+                    <attribute id="U1" type="float" value="0.38458252"/>
+                    <attribute id="U2" type="float" value="0.402771"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_dc9ff5aa-d6c1-42db-b483-ca6b5582c788"/>
+                    <attribute id="U1" type="float" value="0.58599854"/>
+                    <attribute id="U2" type="float" value="0.60418701"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_dd198deb-30e8-4b21-8a4b-be0051706e92"/>
+                    <attribute id="U1" type="float" value="0.769104"/>
+                    <attribute id="U2" type="float" value="0.78729248"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e16e3f62-531a-4f20-86a7-6d56c9abed09"/>
+                    <attribute id="U1" type="float" value="0.78741455"/>
+                    <attribute id="U2" type="float" value="0.80560303"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e2256cb7-a84f-40ff-9764-cc2b17d67076"/>
+                    <attribute id="U1" type="float" value="6.1035156e-05"/>
+                    <attribute id="U2" type="float" value="0.018249512"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e4c279f9-6192-4d6e-836e-046d977acd43"/>
+                    <attribute id="U1" type="float" value="0.84234619"/>
+                    <attribute id="U2" type="float" value="0.86053467"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e4f6de76-7ae2-4413-95e1-a50da42b8f90"/>
+                    <attribute id="U1" type="float" value="0.27471924"/>
+                    <attribute id="U2" type="float" value="0.29290771"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e5c7481a-cd42-40c0-924e-dd553047f8d1"/>
+                    <attribute id="U1" type="float" value="0.82403564"/>
+                    <attribute id="U2" type="float" value="0.84222412"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e6f99879-4f8d-47dc-9ca0-de19df5972af"/>
+                    <attribute id="U1" type="float" value="0.87896729"/>
+                    <attribute id="U2" type="float" value="0.89715576"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e7a840d7-ef60-426e-8022-cea39b300a89"/>
+                    <attribute id="U1" type="float" value="0.10992432"/>
+                    <attribute id="U2" type="float" value="0.12811279"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e81de251-45a8-48a9-9ed7-f0b08a561c3c"/>
+                    <attribute id="U1" type="float" value="0.1831665"/>
+                    <attribute id="U2" type="float" value="0.20135498"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e8ec399b-0995-4a75-ab8e-dd47d0ca7259"/>
+                    <attribute id="U1" type="float" value="0.67755127"/>
+                    <attribute id="U2" type="float" value="0.69573975"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_e9c421d7-c84d-4910-97f6-234067abc821"/>
+                    <attribute id="U1" type="float" value="0.60430908"/>
+                    <attribute id="U2" type="float" value="0.62249756"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ea4cf34e-25d1-4a9f-a9e8-6c685d986dab"/>
+                    <attribute id="U1" type="float" value="0.47613525"/>
+                    <attribute id="U2" type="float" value="0.49432373"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ea6beb17-f17a-4b56-9809-28d5112b7811"/>
+                    <attribute id="U1" type="float" value="0.73248291"/>
+                    <attribute id="U2" type="float" value="0.75067139"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ecfab21f-ef41-4dff-b407-9b5995e4b176"/>
+                    <attribute id="U1" type="float" value="0.69586182"/>
+                    <attribute id="U2" type="float" value="0.71405029"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ed777048-8f8e-43ca-b107-ff6ad8253ebf"/>
+                    <attribute id="U1" type="float" value="0.54937744"/>
+                    <attribute id="U2" type="float" value="0.56756592"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_edf210bc-955b-4305-a690-5b49fc27b82c"/>
+                    <attribute id="U1" type="float" value="0.20147705"/>
+                    <attribute id="U2" type="float" value="0.21966553"/>
+                    <attribute id="V1" type="float" value="0.23809814"/>
+                    <attribute id="V2" type="float" value="0.25628662"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_ee0e5637-b20b-44ad-900e-666fbecb9a23"/>
+                    <attribute id="U1" type="float" value="0.82403564"/>
+                    <attribute id="U2" type="float" value="0.84222412"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_f3520315-21f8-4b7a-9550-b396ae6caab2"/>
+                    <attribute id="U1" type="float" value="0.4944458"/>
+                    <attribute id="U2" type="float" value="0.51263428"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_f41761c2-ccd6-4307-85d2-7228a79074e4"/>
+                    <attribute id="U1" type="float" value="0.69586182"/>
+                    <attribute id="U2" type="float" value="0.71405029"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_f48e4224-15ff-4ca8-a3cc-108953479b31"/>
+                    <attribute id="U1" type="float" value="0.16485596"/>
+                    <attribute id="U2" type="float" value="0.18304443"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_f57eb7d8-b2df-4626-bb99-a06347994cd9"/>
+                    <attribute id="U1" type="float" value="0.12823486"/>
+                    <attribute id="U2" type="float" value="0.14642334"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_f62e0d08-4947-4371-87e3-fed6d76f7c02"/>
+                    <attribute id="U1" type="float" value="0.43951416"/>
+                    <attribute id="U2" type="float" value="0.45770264"/>
+                    <attribute id="V1" type="float" value="0.2197876"/>
+                    <attribute id="V2" type="float" value="0.23797607"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_f887672f-396a-48d5-a0a8-0596bc5d2961"/>
+                    <attribute id="U1" type="float" value="0.58599854"/>
+                    <attribute id="U2" type="float" value="0.60418701"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_fd291bc3-8857-40d9-a4fe-652d3023d6b8"/>
+                    <attribute id="U1" type="float" value="0.16485596"/>
+                    <attribute id="U2" type="float" value="0.18304443"/>
+                    <attribute id="V1" type="float" value="0.20147705"/>
+                    <attribute id="V2" type="float" value="0.21966553"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Hair_fded604a-d23a-46e2-a5ed-7ed3db37829f"/>
+                    <attribute id="U1" type="float" value="0.95220947"/>
+                    <attribute id="U2" type="float" value="0.97039795"/>
+                    <attribute id="V1" type="float" value="0.1831665"/>
+                    <attribute id="V2" type="float" value="0.20135498"/>
+                </node>
+                <node id="IconUV">
+                    <attribute id="MapKey" type="FixedString" value="1_Horns_844a932b-2a0a-432c-a8bc-512dec25b811"/>
+                    <attribute id="U1" type="float" value="0.36627197"/>
+                    <attribute id="U2" type="float" value="0.38446045"/>
+                    <attribute id="V1" type="float" value="0.27471924"/>
+                    <attribute id="V2" type="float" value="0.29290771"/>
+                </node>
+            </children>
+        </node>
+    </region>
+    <region id="TextureAtlasInfo">
+        <node id="root">
+            <children>
+                <node id="TextureAtlasIconSize">
+                    <attribute id="Height" type="int32" value="150"/>
+                    <attribute id="Width" type="int32" value="150"/>
+                </node>
+                <node id="TextureAtlasPath">
+                    <attribute id="Path" type="string" value="Assets/Textures/Icons/TavsHairsalon_CCIcons.dds"/>
+                    <attribute id="UUID" type="FixedString" value="ae309094-070e-4caf-bbd9-25922eb77632"/>
+                </node>
+                <node id="TextureAtlasTextureSize">
+                    <attribute id="Height" type="int32" value="8192"/>
+                    <attribute id="Width" type="int32" value="8192"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

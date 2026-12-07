@@ -1,0 +1,2758 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="8" build="2" lslib_meta="v1,bswap_guids" />
+	<region id="VisualBank">
+		<node id="VisualBank">
+			<children>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="89743c8f-3200-7b19-6aed-8ed0389ab9b0" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="c41c902a-216a-47aa-aba1-99847e7b1bd4" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_RibbonBraid" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2569a8a5-757f-60ed-00e6-b615a0cad3e0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_RibbonBraid.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_RibbonBraid.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="4f8d9a29-c8b8-d048-305c-ca95ae84eacf" />
+							<attribute id="ObjectID" type="FixedString" value="EF_RibbonBraid.EF_RibbonBraid_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_RibbonBraid.EF_RibbonBraid_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="5fe6de59-b755-2206-6bc5-12a2a8ee073c" />
+							<attribute id="ObjectID" type="FixedString" value="EF_RibbonBraid.EF_RibbonBraid_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1090632 1.835495 0.1615875" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1090632 1.531908 -0.09950653" />
+					<attribute id="Center" type="fvec3" value="0 1.683701 0.0310405" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="e11106d6-874f-e8f3-e975-96d240f6afd1" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="ca411d6a-0726-48d5-8e68-4c9522143641" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Mixin" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.2279883" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Mixin.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Mixin.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Mixin.EF_Mixin_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Mixin.EF_Mixin_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="12e11841-ed7e-4d99-9a5d-61e633c596e2" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Pony" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="dc0e1b5d-9437-4b40-9c70-b9ec8c924736" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Pony2" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony2.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony2.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="a8489d8d-84f5-48ad-a74d-60046e599f61" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Pony3" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony3.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony3.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="8f5fb442-304f-4d8e-90e3-07e2d7558fcb" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Pony4" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony4.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony4.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="330fcf88-d3cd-4765-945f-b422a6f6eb4a" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Pony5" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony5.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony5.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="cdccf55c-ceb0-4fdb-8fd1-2a85ef34dad0" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Pony6Simple" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony6Simple.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Pony6Simple.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="c5aa117e-5773-4eec-a58a-9b5d9bdde393" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_GnomeBuns" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeBuns.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeBuns.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_GnomeBuns.EF_GnomeBuns_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_GnomeBuns.EF_GnomeBuns_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="29dc8be8-6978-4b07-ab72-4df15e75aa4d" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_GnomeBuns2" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeBuns2.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeBuns2.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_GnomeBuns2.EF_GnomeBuns2_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_GnomeBuns2.EF_GnomeBuns2_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1175686 1.850346 0.1396094" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1213443 1.597057 -0.1154521" />
+					<attribute id="Center" type="fvec3" value="-0.00188785 1.723701 0.01207862" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="bbd2e001-59ab-087e-e18e-27e7d10b449d" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="f3520315-21f8-4b7a-9550-b396ae6caab2" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Bob" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.2158071" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="349b2ee2-8ce9-c505-1d0f-95a895b5b796" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Bob.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Bob.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855928" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="94b314f7-3549-3723-c81d-4942e63cd7ba" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Bob.EF_Bob_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="b3590189-e9bb-48a0-8e5c-a608fcd5c9fb" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_FancyPony" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_FancyPony.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_FancyPony.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="a4210be9-462c-40e8-ad32-f072f01c85e1" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_ElegantBun" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_ElegantBun.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_ElegantBun.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5efe7240-c28e-3014-4bcf-56e484327010" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="8c44346e-edea-4ff3-90a1-84f5f1047c0a" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_PeterPooshoes" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PeterPooshoes.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PeterPooshoes.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5efe7240-c28e-3014-4bcf-56e484327010" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="85bf4a1c-44c1-4c42-be2e-434930a99ced" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_PeterPooshoes" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PeterPooshoes.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PeterPooshoes.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5efe7240-c28e-3014-4bcf-56e484327010" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="406bab79-25c8-409c-99f8-a3f0495db805" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_PeterPooshoesBang" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PeterPooshoesBang.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PeterPooshoesBang.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="bdf16fe9-fc3a-41bd-a5f1-adb79fe663eb" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_PeterPooshoesSimple" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PeterPooshoesSimple.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PeterPooshoesSimple.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="6d93d69e-f32c-ece7-97b3-4cd3bfee19fe" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="d0bdfabf-b7e0-4d5f-8e11-43100939b509" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Dreads" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="89e0d6e3-276f-1d25-d00f-fce38916dcf8" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Dreads.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Dreads.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="811abc78-2715-7e8a-2539-9966d3174d0f" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="1af0a577-d427-e972-c36a-22eb91aed478" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="86b94054-b544-41ed-b9e0-60b1c1363041" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_WavyNEW" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_WavyNEW.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_WavyNEW.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="bc08d797-0894-4595-8666-d86cf609ad2c" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_WavyNEW_Long" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_WavyNEW_Long.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_WavyNEW_Long.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="4ca9c239-a0dc-4e52-b447-6bae2488e3df" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_MintPony" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MintPony.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MintPony.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="67e7b5ae-811c-d404-f8e3-7ebee80e20c2" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="93571f5c-5049-4d1e-808e-f1301e6bb558" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_HarpyPony" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f19bcf9b-003f-8213-9304-ff55b6013189" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_HarpyPony.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_HarpyPony.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="7ea30bfa-af36-4557-be57-fbdf7b2948c3" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="cb97b794-d508-4915-94f3-6e96f7c753b2" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_HarpyPony" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f19bcf9b-003f-8213-9304-ff55b6013189" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_HarpyPony.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_HarpyPony.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="7ea30bfa-af36-4557-be57-fbdf7b2948c3" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="707c6a57-fb28-448b-9560-13f9108fe99e" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_MintBraids" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2db2a0fe-43c9-ec5c-a7f7-71a3727ca474" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MintBraids.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MintBraids.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="67e7b5ae-811c-d404-f8e3-7ebee80e20c2" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="318bfaa3-25d8-4997-9c45-d305223f153f" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_ShadowGnome" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_ShadowGnome.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_ShadowGnome.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="2ffd146f-fe4e-0fb0-3dd5-54252ac106f9" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="15da6f96-7b7c-4250-8663-3a18b80d7971" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_PixieChicks" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2db2a0fe-43c9-ec5c-a7f7-71a3727ca474" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PixieChicks.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PixieChicks.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="67e7b5ae-811c-d404-f8e3-7ebee80e20c2" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="2ffd146f-fe4e-0fb0-3dd5-54252ac106f9" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="6a7462a2-5d78-49a1-95f1-5e1d9f5d6247" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_PixieChicks" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2db2a0fe-43c9-ec5c-a7f7-71a3727ca474" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PixieChicks.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PixieChicks.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="67e7b5ae-811c-d404-f8e3-7ebee80e20c2" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="79b0085f-6a86-4747-b1c9-83d07ceaf86d" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_MintWolf" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2db2a0fe-43c9-ec5c-a7f7-71a3727ca474" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MintWolf.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MintWolf.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="67e7b5ae-811c-d404-f8e3-7ebee80e20c2" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="4f8d9a29-c8b8-d048-305c-ca95ae84eacf" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="4e98078d-634a-40cc-876f-a2e545ae8f27" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_BraidSimple" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f19bcf9b-003f-8213-9304-ff55b6013189" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_BraidSimple.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_BraidSimple.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="76619f91-e90d-40a4-94c8-054c5ea80ab2" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_MintPony2" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MintPony2.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MintPony2.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="67e7b5ae-811c-d404-f8e3-7ebee80e20c2" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="14a03520-f539-4f36-b288-5ec3d2a4a2d2" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_GnomeCutC" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeCutC.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeCutC.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_GnomeCutC.EF_GnomeCutC_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="bfd0b9b0-b811-49a2-b61a-46696e489cff" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_GnomeCutC" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2db2a0fe-43c9-ec5c-a7f7-71a3727ca474" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeCutC.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeCutC.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_GnomeCutC.EF_GnomeCutC_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1503985 1.85791 0.1650267" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1445695 1.590691 -0.1104654" />
+					<attribute id="Center" type="fvec3" value="0.00291454 1.724301 0.02728065" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="04cc1802-0f68-e81d-c044-a2b4ffba7e7e" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="e16e3f62-531a-4f20-86a7-6d56c9abed09" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_WavyBob" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.2420271" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="22d69882-ba7f-517d-a985-44b378d513c2" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_WavyBob.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_WavyBob.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855928" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="4f8d9a29-c8b8-d048-305c-ca95ae84eacf" />
+							<attribute id="ObjectID" type="FixedString" value="EF_WavyBob.EF_WavyBob_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1503985 1.85791 0.1650267" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1445695 1.590691 -0.1104654" />
+					<attribute id="Center" type="fvec3" value="0.00291454 1.724301 0.02728065" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="844a932b-2a0a-432c-a8bc-512dec25b811" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="SussurFlower" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.2420271" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Horns" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/SussurFlower.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/SussurFlower.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855928" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="93eaf815-c6ec-b4c6-605c-e260ec5e1ab3" />
+							<attribute id="ObjectID" type="FixedString" value="SussurFlower.SussurFlower_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="e0ddd3fe-d9e0-408b-a9a4-3b824433128e" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="3dca9589-4a92-4ea8-8a13-5ca1f1f0bb2f" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Deva" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f19bcf9b-003f-8213-9304-ff55b6013189" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Deva.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Deva.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="67e7b5ae-811c-d404-f8e3-7ebee80e20c2" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="2ffd146f-fe4e-0fb0-3dd5-54252ac106f9" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="8e909e35-9e7d-41a0-88c6-8e8ec9de302b" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_PixieChicksLong" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2db2a0fe-43c9-ec5c-a7f7-71a3727ca474" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PixieChicksLong.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_PixieChicksLong.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="67e7b5ae-811c-d404-f8e3-7ebee80e20c2" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="c1dbb320-d48c-d07d-bb7f-a0244f86f0dd" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="91295ac0-6ac5-4432-83a5-4e453408ce2f" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_FemBraidsBun" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="22d69882-ba7f-517d-a985-44b378d513c2" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_FemBraidsBun.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_FemBraidsBun.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="96f4b1b8-3603-3122-c91d-18fe0628396f" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="8d41c8a7-ff53-4f29-887f-61cf1fd384ef" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_NeatMint" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_NeatMint.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_NeatMint.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d97a26f6-0b2d-5aa1-57e4-208e51b9473b" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="2ffd146f-fe4e-0fb0-3dd5-54252ac106f9" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="d7fc2e5e-da84-4dfb-b0c9-634cf031a0d1" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_LongWaves" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongWaves.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongWaves.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="a65e4247-c4b9-a285-4056-2eb7f757ad0d" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="700ab7b7-2102-4bcd-9bfa-f34b79e40576" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_LongWaves2" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongWaves2.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongWaves2.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="e11106d6-874f-e8f3-e975-96d240f6afd1" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="dc3dd434-b037-43b9-ae53-adb52f3a6904" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_LooseBun" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="4a219871-91f0-2e6d-25b5-eb98f0663fe8" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LooseBun.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LooseBun.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="c9ed1c60-fd63-7589-1aca-d8646721b531" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.14247 1.852859 0.1485664" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1364264 1.489516 -0.1100676" />
+					<attribute id="Center" type="fvec3" value="0.004661068 1.671187 0.01976625" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="e11106d6-874f-e8f3-e975-96d240f6afd1" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="002da793-4150-4b31-99ef-fc1b0eef1b00" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Long" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.2617368" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="42f4be00-5896-4190-ad6c-4240f2785549" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Long.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Long.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855932" />
+					<children>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Long.EF_Long_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.14247 1.852859 0.1485664" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1364264 1.489516 -0.1100676" />
+					<attribute id="Center" type="fvec3" value="0.004661068 1.671187 0.01976625" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="e11106d6-874f-e8f3-e975-96d240f6afd1" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="90ad090e-5f93-47d5-b4f5-ef88a3343344" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Long_Flipped" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.2617368" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="4a219871-91f0-2e6d-25b5-eb98f0663fe8" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Long_Flipped.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Long_Flipped.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855932" />
+					<children>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Long.EF_Long_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="e11106d6-874f-e8f3-e975-96d240f6afd1" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="d8e1c7eb-6b94-4597-838c-5b031b8cf88d" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_BigLowBun" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2569a8a5-757f-60ed-00e6-b615a0cad3e0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_BigLowBun.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_BigLowBun.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="4f8d9a29-c8b8-d048-305c-ca95ae84eacf" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5efe7240-c28e-3014-4bcf-56e484327010" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="929f3efd-e269-4e3a-8142-72e510cd2121" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_LongWaves3" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="17195295-84b6-c517-3ba2-5508a5bc0849" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongWaves3.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongWaves3.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="96f4b1b8-3603-3122-c91d-18fe0628396f" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="a65e4247-c4b9-a285-4056-2eb7f757ad0d" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="a1d6d1a7-3d80-4dd8-a247-4f50d3199f9a" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_GnomePony" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomePony.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomePony.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_GnomeCutC.EF_GnomeCutC_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="323a52ac-f6e0-4813-bd39-ffac6eb48970" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_FancyPony" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="c5b4939a-3137-4d98-91bf-ddf1252c38a0" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_FancyPony.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_FancyPony.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="b16de269-457f-4d0a-8e32-1031e0cf63b5" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_ShadowGnome" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_ShadowGnome.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_ShadowGnome.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1593775 1.855116 0.2271236" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1718437 1.44178 -0.1194502" />
+					<attribute id="Center" type="fvec3" value="-0.006233081 1.648448 0.05383667" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="c1dbb320-d48c-d07d-bb7f-a0244f86f0dd" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="080e6a19-baf0-4991-9190-dbed54315305" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_GnomeCutB" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3164914" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="22d69882-ba7f-517d-a985-44b378d513c2" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeCutB.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeCutB.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="96f4b1b8-3603-3122-c91d-18fe0628396f" />
+							<attribute id="ObjectID" type="FixedString" value="EF_GnomeCutB.EF_GnomeCutB_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="89a54336-134e-4735-917e-29f66e10da80" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_GnomeCutC_PigBangs" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeCutC_PigBangs.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_GnomeCutC_PigBangs.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="e58ede1a-c9ea-41af-a8fa-1b5f74727176" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="eddb47f5-e76c-870d-ed9e-9ce3f5e2b21d" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="8308ddc8-6a89-482e-9208-485ef8f0f0f6" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_MessyGithPony" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f4811694-60df-cad6-e4d2-8b8a916ad689" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MessyGithPony.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_MessyGithPony.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="811abc78-2715-7e8a-2539-9966d3174d0f" />
+							<attribute id="ObjectID" type="FixedString" value="EF_MessyGithPony.EF_MessyGithPony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_MessyGithPony.EF_MessyGithPony_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_MessyGithPony.EF_MessyGithPony.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="bed5fd54-2d26-4e1a-850f-7c5248d8c16d" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Wavy3" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy3.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy3.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="27a96b94-540c-4cf3-ade6-dd8beadaa232" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="17ecf409-fb89-4573-9ce4-27d08f1cd0cd" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Wavy4" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy4.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy4.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="27a96b94-540c-4cf3-ade6-dd8beadaa232" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="f57eb7d8-b2df-4626-bb99-a06347994cd9" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="GnomeFemCutC2Tones" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/GnomeFemCutC2Tones.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/GnomeFemCutC2Tones.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="GnomeFemCutC2Tones.GnomeFemCutC2Tones_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="6f1dd269-3990-4c4c-96bc-10658a104a88" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Wavy5" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="22d69882-ba7f-517d-a985-44b378d513c2" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy5.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy5.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="27a96b94-540c-4cf3-ade6-dd8beadaa232" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="da4ed2ab-1926-979e-d691-e2c555e98ba4" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="499651a5-a53f-439e-a019-6cbc5351eddf" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="MintCurly" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f19bcf9b-003f-8213-9304-ff55b6013189" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/MintCurly.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/MintCurly.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="b84a005a-b668-0fef-eeb5-0535a0ff65ad" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="b84a005a-b668-0fef-eeb5-0535a0ff65ad" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="f2c22283-cdad-2681-4990-247d760b256c" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="9b9c0671-e724-4513-8d18-ce28d3b4d4c0" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Wavy6" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2db2a0fe-43c9-ec5c-a7f7-71a3727ca474" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy6.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy6.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="27a96b94-540c-4cf3-ade6-dd8beadaa232" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="f2c22283-cdad-2681-4990-247d760b256c" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="d436bdd3-24c1-430d-9408-797deed3ef4d" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Wavy7" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="22d69882-ba7f-517d-a985-44b378d513c2" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy7.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy7.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="27a96b94-540c-4cf3-ade6-dd8beadaa232" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="f2c22283-cdad-2681-4990-247d760b256c" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="02531737-461c-4a6a-aa1e-49ad153f9687" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Wavy8" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="22d69882-ba7f-517d-a985-44b378d513c2" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy8.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Wavy8.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="27a96b94-540c-4cf3-ade6-dd8beadaa232" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1696213 1.849337 0.1971109" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.179041 1.372706 -0.1826508" />
+					<attribute id="Center" type="fvec3" value="-0.00470987 1.611022 0.007230043" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="f2c22283-cdad-2681-4990-247d760b256c" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="692b28d8-c98d-4080-85db-48631f7d8e66" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_LongLong" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3510559" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="22d69882-ba7f-517d-a985-44b378d513c2" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongLong.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongLong.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="a65e4247-c4b9-a285-4056-2eb7f757ad0d" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1696213 1.849337 0.1971109" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.179041 1.372706 -0.1826508" />
+					<attribute id="Center" type="fvec3" value="-0.00470987 1.611022 0.007230043" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="f2c22283-cdad-2681-4990-247d760b256c" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="b7700f1a-47db-4d99-b083-872ecbf7c681" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_LongLongShort" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3510559" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="22d69882-ba7f-517d-a985-44b378d513c2" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongLongShort.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_LongLongShort.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="a65e4247-c4b9-a285-4056-2eb7f757ad0d" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Pony.EF_Pony_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.0861106 1.878882 0.2170128" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.0861106 1.237339 -0.09771362" />
+					<attribute id="Center" type="fvec3" value="0 1.558111 0.05964958" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="209d63ad-30fc-b4e9-eba5-ce01e5bae83e" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="a156167e-4db6-4598-a5a4-79e6068bf6ef" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_githponyNEW" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3675223" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f4811694-60df-cad6-e4d2-8b8a916ad689" />
+					<attribute id="SkeletonResource" type="FixedString" value="e5f13ad6-378a-2e3c-cbb5-84c7b9034d3e" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_githponyNEW.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_githponyNEW.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="b84a005a-b668-0fef-eeb5-0535a0ff65ad" />
+							<attribute id="ObjectID" type="FixedString" value="EF_githponyNEW.EF_githponyNEW_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_githponyNEW.EF_githponyNEW_Mesh_LOD1.1" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.14247 1.852859 0.1485664" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1364264 1.489516 -0.1100676" />
+					<attribute id="Center" type="fvec3" value="0.004661068 1.671187 0.01976625" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="e11106d6-874f-e8f3-e975-96d240f6afd1" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="0da271b2-05bb-49a2-b972-e74b91748e6c" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Long_Flipped2" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.2617368" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="7b30f02f-b6b5-4dec-8fe2-ee26a9dccb8a" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Long_Flipped2.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Long_Flipped2.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855932" />
+					<children>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Long.EF_Long_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.14247 1.852859 0.1485664" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.1364264 1.489516 -0.1100676" />
+					<attribute id="Center" type="fvec3" value="0.004661068 1.671187 0.01976625" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="e11106d6-874f-e8f3-e975-96d240f6afd1" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="caa87454-a019-4898-945e-8e04e0fb13ff" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_Long_Flipped3" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.2617368" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="7b30f02f-b6b5-4dec-8fe2-ee26a9dccb8a" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Long_Flipped3.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_Long_Flipped3.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855932" />
+					<children>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_Long.EF_Long_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="7d4b45de-cdd1-4a1b-b34e-fe34af9772b4" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_HarpyPonyRaiderBangs" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f19bcf9b-003f-8213-9304-ff55b6013189" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_HarpyPonyRaiderBangs.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_HarpyPonyRaiderBangs.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="HAIR_HUM_F_Braids_Long_B.HAIR_HUM_F_Braids_Long_B_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="7ea30bfa-af36-4557-be57-fbdf7b2948c3" />
+							<attribute id="ObjectID" type="FixedString" value="EF_HarpyPonyRaiderBangs.EF_HarpyPonyRaiderBangs_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_HarpyPonyRaiderBangs.EF_HarpyPonyRaiderBangs_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="5ae04b87-59ac-4930-8966-57a7f049bab2" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="4cdb4de6-dcc1-4c7d-8920-a071f97779ed" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="EF_BraidedUpDoRaiderBangs" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="f19bcf9b-003f-8213-9304-ff55b6013189" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_BraidedUpDoRaiderBangs.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/EF_BraidedUpDoRaiderBangs.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_BraidedUpDoRaiderBangs.EF_BraidedUpDoRaiderBangs_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="EF_BraidedUpDoRaiderBangs.EF_BraidedUpDoRaiderBangs_Mesh.1" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="89b063ff-7bf3-44a8-7e7d-41b29d0dd469" />
+							<attribute id="ObjectID" type="FixedString" value="EF_BraidedUpDoRaiderBangs.EF_BraidedUpDoRaiderBangs_Mesh.2" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="86c2af56-8ea8-4270-aed8-4b07a7a905be" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1051012 1.845455 0.2768877" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09911316 1.356197 -0.0968016" />
+					<attribute id="Center" type="fvec3" value="0.002993997 1.600826 0.09004302" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="dd1b33fb-3750-7243-685c-e0faaa928fd8" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="e2256cb7-a84f-40ff-9764-cc2b17d67076" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="GnomeBunsRaiderBangs" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.3243147" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="ada89c35-08f9-454e-b646-2d9f8dbbd83e" />
+					<attribute id="SkeletonResource" type="FixedString" value="01aa83cb-4205-d61c-d2ea-59a74aeff61c" />
+					<attribute id="SkeletonSlot" type="FixedString" value="Hair" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/GnomeBunsRaiderBangs.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/EF/GnomeBunsRaiderBangs.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855926" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="0fd5b560-ad7a-d997-08ab-dfb597eccbdc" />
+							<attribute id="ObjectID" type="FixedString" value="GnomeBunsRaiderBangs.GnomeBunsRaiderBangs_Mesh.0" />
+						</node>
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="d2a17b69-bb3d-4940-6c6f-64220bd3d4c6" />
+							<attribute id="ObjectID" type="FixedString" value="GnomeBunsRaiderBangs.GnomeBunsRaiderBangs_Mesh.1" />
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

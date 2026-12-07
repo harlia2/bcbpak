@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="8" build="2" lslib_meta="v1,bswap_guids" />
+	<region id="VisualBank">
+		<node id="VisualBank">
+			<children>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1009231 1.858795 0.1268967" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09985638 1.61781 -0.09843943" />
+					<attribute id="Center" type="fvec3" value="0.0005333833 1.738302 0.01422864" />
+					<attribute id="ClothColliderResourceID" type="FixedString" value="" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="3b7190b5-addf-cacb-9964-a3ef49baa389" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="98b12517-fd23-4b5c-9a1e-5d10d4c5cc14" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="Rapunzelkaksi" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.1931078" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="2c42a1ee-385f-994f-3e17-7092df0f2902" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/Rapunzel2/Rapunzelkaksi.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/Rapunzel2/Rapunzelkaksi.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115205255725056" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="f12fb09a-93d2-46c0-8d1b-82902f7bda61" />
+							<attribute id="ObjectID" type="FixedString" value="Rapunzelkaksi.Rapunzelkaksi_Mesh.0" />
+						</node>
+					</children>
+				</node>
+				<node id="Resource">
+					<attribute id="AttachBone" type="FixedString" value="" />
+					<attribute id="AttachmentSkeletonResource" type="FixedString" value="" />
+					<attribute id="BlueprintInstanceResourceID" type="FixedString" value="" />
+					<attribute id="BoundsMax" type="fvec3" value="0.1009231 1.858795 0.1268967" />
+					<attribute id="BoundsMin" type="fvec3" value="-0.09985638 1.61781 -0.09843943" />
+					<attribute id="Center" type="fvec3" value="0.0005333833 1.738302 0.01422864" />
+					<attribute id="ClothColliderResourceID" type="FixedString" value="" />
+					<attribute id="HairPresetResourceId" type="FixedString" value="d09b17a3-07ee-17dc-4834-2b74779ec395" />
+					<attribute id="HairType" type="uint8" value="1" />
+					<attribute id="ID" type="FixedString" value="44360cad-7739-48fe-951f-84493dabe017" />
+					<attribute id="Initialized" type="bool" value="True" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="MaterialType" type="uint8" value="0" />
+					<attribute id="Name" type="LSString" value="Rapunzel" />
+					<attribute id="NeedsSkeletonRemap" type="bool" value="False" />
+					<attribute id="Radius" type="float" value="0.1931078" />
+					<attribute id="ScalpMaterialId" type="FixedString" value="17195295-84b6-c517-3ba2-5508a5bc0849" />
+					<attribute id="SkeletonResource" type="FixedString" value="" />
+					<attribute id="SkeletonSlot" type="FixedString" value="" />
+					<attribute id="Slot" type="FixedString" value="Hair" />
+					<attribute id="SoftbodyResourceID" type="FixedString" value="" />
+					<attribute id="SourceFile" type="LSString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/Rapunzel/Rapunzel.GR2" />
+					<attribute id="SupportsVertexColorMask" type="bool" value="False" />
+					<attribute id="Template" type="FixedString" value="Generated/Public/DFHairPack/[PAK]_CustomHair/Rapunzel/Rapunzel.Dummy_Root.0" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115205255725056" />
+					<children>
+						<node id="AnimationWaterfall">
+							<attribute id="Object" type="FixedString" value="" />
+						</node>
+						<node id="Base" />
+						<node id="Objects">
+							<attribute id="LOD" type="uint8" value="0" />
+							<attribute id="MaterialID" type="FixedString" value="f12fb09a-93d2-46c0-8d1b-82902f7bda61" />
+							<attribute id="ObjectID" type="FixedString" value="Rapunzel.Rapunzel_Mesh.0" />
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>
