@@ -1,0 +1,3852 @@
+new entry "CLT_Blacksmith_Body_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1b6d2223-155c-477d-9d09-ddb2487627ce"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "ARM_Myrkul_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "afccdf37-bfaa-44f2-854f-f3963cd75019"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Nymph_Dress_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "64817648-8372-4e8b-a6b7-8a3b715fab4a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Rich_Body_Skirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "6b6d2223-155c-477d-9d09-ddb2487627ce"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Elves_Panties_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "1415af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Rich_Body_Panties_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "2415af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Rich_Body_Bottomless2_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "3415af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Rich_Body_Waist_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "4415af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Waist_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "f8e45098-5e7d-4bf1-8cd0-4a6a77600e61"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Succubus_Underwear_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "6415af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Myrkul_Bhaal_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "7415af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Myrkul_A_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "8415af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Rich_Dress_B_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "9415af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Nymph_Dress2_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1015af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Bandit_Body_B_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "2ec28d08-14cd-cf28-a750-ce566d791ef8"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Astarion_Shirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1115af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Astarion_Shirt_Skirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1215af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Bandages_A_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1315af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Curvy_Dress_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1415hf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Bard_Outfit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1515af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Bard_Dress_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1615af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Corset_Shorts_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1715af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Corset_Skirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1815af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Rich_Doublet_Skirt_B_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1915af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Courtesan_Corset_Panties_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "2015af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Shadowheart_Top_Skirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "2115af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Bandit_Armour_Skirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1215af65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Refugee_Jacket_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "22aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Refugee_Jacket_Shorts_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "23aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_BarbBra_BardShorts_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "24aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Straps_ShortPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "25aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Corset_Capris_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "26aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Coat_Panties_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "27aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Druid_C_Body_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "28aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Orin_Armor_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "29aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Panties_Coat_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "30aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_BardTop_ShortSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "31aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_AbsoluteRobe_AbsoluteShorts_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "32aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_DoubletA_DragonPanties_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "33aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "F_NKD_Body_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "34aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Corset_RichSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "35aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_SharBBody_PantsE_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "36aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_MiddleClassA0_JaheriaPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "37aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_JaheiraSkirt_BarbBra"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "38aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "ARM_Demon_A_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1792eb86-c2cc-4eb6-9968-032b99d0af34"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Orin_Armor_Black_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "94c8f6c0-ad21-48d5-a355-5212403aea1c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Orin_Armor_KEL2"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "40aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Refugee_ShirtCorset_Skirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "41aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Refugee_ShirtCorset_Pants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "42aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_RefugeeShirt_GithPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "43aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_TunicC_GithPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "44aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_RichShirtB_SharPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "45aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_CourtesanShirt_SharPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "46aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_CourtesanCorset_SharPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "47aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Boyfriend_Shirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "48aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_DruidC2_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "49aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Devil_Blacksmith_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "50aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_ClothMagicB_HidePants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "51aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_BaneRobe_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "52aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_BhaalRags_HidePants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "53aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Isobel_MonkPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "54aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_ElvenChain_DrowFootwear_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "55aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_DrowFootwear_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "56aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_RobeC0_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "57aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_RobeC2_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "58aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_BhaalABody_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "59aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_BhaalRags_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "60aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_FlamingFistLeather_HalfPlateEndgame_Pants_Boots_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "61aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_HidePantsB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "62aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_EndGamePlate_Pants_Footwear_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "63aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_EndGameRobe_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "64aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_MinscShirt_RichPants_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "65aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_MinscShirt_ScaleAPantsB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "66aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_UmberleeSet_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "67aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_UmberleeFootwear_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "68aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_PlateA2Body_PlateA1Skirt_EndHalfPlateLegs_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "69aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_PlateBBody_GithPanties_EndGameLegs_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "70aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_RobeSkirtC_JacketE_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "71aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Gortash_DevaSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "72aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_DevaSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "73aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_WizardRobe_DevaSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "74aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_CampCitizenB_DevaSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "75aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Mizora_Dress_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "76aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Mizora_DressShort_Purple_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "76baaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Mizora_DressShort_Red_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "76caaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_RobeC2_JaheiraSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "77aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Gortash_JaheiraSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "78aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_CloseQuarterRobe_JaheiraSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "79aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Nightsong_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "80aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_ThighHigh_LeatherBoots_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "81aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Mizora_Footwear_A_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "82aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Desire_Dress_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "83aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Desire_Dress_WithHood_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "84aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HARPY_ARM_A_Bra_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "85aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HARPY_ARM_A_Body_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "86aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "DRYAD_F_Body_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "87aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Mizora_PlayerBody_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "88aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Rich_Dress_A_Body_3_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "89aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+
+new entry "CLT_Daisy_Dress_Tit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "92aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "ARM_Robe_EndGame_A_Tit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "93aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "ARM_Devils_Blacksmith_Tit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "94aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Humans_Collar_A_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "95aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "ARM_Cult_Absolute_Scarf_A_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "96aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Daisy_Dress_A_Accessories_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "97aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Collar_Courtesan_A_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "98aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Dog_Collar_A_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "99aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Umberlee_Panties_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "01bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Mayrina_Outfit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "02bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Skirt_C_Long_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "03bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Apron_Cook_A_Revealing_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "04bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Tieflings_SkimpyUnderwear_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "05bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_MiddleClass_Body_A_0_Cleavage_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "06bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_JaheiraCampA_ShortSkirtC_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "10bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_HumanShirtA_ShortSkirtC_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "11bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_MonkBodyA_SkirtCShort_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "12bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_BaneLightBodyA_SkirtCLong_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "13bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Humans_Shirt_A_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "14bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_RichDressATop_SkirtCLong_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "15bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_ScantilyDruid_NoPan_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "16bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_Rich_Dress_B_Short_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "19bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_CorsetSkirtArm_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "20bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BattleNunHood_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "21bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BattleNunNoHood_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "22bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GithUnderwearDouble_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "23bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_UmberleeB_Robe_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "24bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_UmberleeB_Robe_Elaborate_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "25bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_HumanShirtA_LeggingsBeltDaisyDress_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "28bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_LeggingsBeltDaisyDress_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "29bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_AnimeEndGamePlate_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "30bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_PlatmailB_Princess_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "33bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_PlateMailA1_Princess_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "34bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_FlamingFistHalfplate_Princess_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "35bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_RichShirtA_CorsetA_Princess_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "36bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_Githyanki_B_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "38bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_Githyanki_C_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "39bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DaisyPlaysuit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "40bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_PaddedBroken_DefaultMeshes_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "42bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_CocktailDress_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "43bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_RobeC3_Top_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "44bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "ARM_Authority_KneeHigh_Stiletto_KEL2"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "ef7b91ed-d3d7-42bf-9b96-50c77bebb479"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_Scantily_JaheiraAuthorityBoots_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "f8bbc624-8c07-4577-bee8-6c67686e4c92"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_AbsoluteSkirts_Leggings_Outfit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "45bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_SharLeggings_OathbreakerHeels_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "46bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_ElvenChainScantily_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "47bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_OfficeLadyAlt_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "48bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BodySuitFull_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "50bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_HoushouMarine_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "51bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ReverseBunny_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "52bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothicCorset_RefSkirtB_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "53bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothicDressTop_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "54bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothicDressFull_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "55bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothicChoker_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "56bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ScantilyButlerCoat_SharLeggings_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "57bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_ScantilySoulandAgility_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "59bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_PantsH_LowRise_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "62bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_JacketD_SharLeggings_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "63bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_Priest_Of_Loviatar_Body_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "64bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ElminsterWizardHat_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "65bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "HUM_F_CLT_DraconicAlter_BCBplus_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "60bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DraconicAlterNoShoes_BCBplus_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "61bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_PantyPull_Pasties_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "66bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_HFLUndies_CuteTop_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "67bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_SkimpyHalfingUnderwear_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "68bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_PixieDress_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "69bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_PixieDressTrans_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "70bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ZombieTunic_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "71bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BlackDress_LegSlitTrans_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "72bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BlackDress_LegSlit_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "73bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BlackDress_Short_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "74bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BlackDress_ShortPhysics_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "75bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_Mindflayer_BodySuit_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "76bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_TankTopBottomless_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "77bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BikiniTop_DreamSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "78bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_TankTop_DreamSkirt_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "79bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BikiniFull_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "80bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_TankTopTrans_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "81bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_DVACatSuit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "82bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DVACatSuit_HighLeggings_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "83bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "TIF_F_CLT_CatSuit_MeshBody_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "84bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_KeeperDressOnly_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "85bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "HUM_F_CLT_KeeperDressOnly_BCB_KEL2"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "ba57e3ac-6383-4674-8390-185e5f15d914"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_KeeperDressOnly_Trans_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "00f5b167-6e2d-41b9-9df7-30bdf94d3dcd"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_KeeperManteauOnly_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "86bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GTYCaretakerRobe_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "87bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "DefaultBodies_Underwear_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "88bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "DefaultBodies_Shoes_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "f551ba0c-39cd-47e4-8780-7bb7ad40bb49"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_GTYOrpheusSet_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "89bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_GTYOrpheusSet_Skimpy_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "90bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "MMY_HUM_F_ARM_Full_C_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "91bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_MinscCamp_HalflingUndies_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "92bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_MyrkulPlateBodyD_PlatformLeggings_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "93bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_PlatformHeels_JaheiraLeggings_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "94bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_JewleryBody_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "95bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DreamSkirt_Low_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "96bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_JewleryBody_BeadUnderwear_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "97bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_JewleryBody_Cloth_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "98bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_VampirellaOutfit_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "99bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_VampirellaBoots_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "bb9ae97a-7474-4d76-8b2f-112010f02e57"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_Sundress_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "01ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_AzureDress_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "02ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_MizoraHeels_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "03ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_VampirellaBoots_Low_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "12c9619c-2803-4500-8126-6db52060f9f4"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_PrincessDressLong_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "04ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_CutTopBanditBeltSunSkirt_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "05ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_CuteTopLowSkirt_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "06ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_HighPanties_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "07ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_CorsetTopMaidDressBottom_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "08ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_PlainHeelsKnees_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "09ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_PlatformHeels_FishnetLegs_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "10ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DancerOutfitFull_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "11ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DancerOutfitFull_Split_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "2f4f843f-6247-4104-a406-3460adf45634"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ModifiedCatSuit_withBody_Yarz_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "12ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_GithyankiAccessoryA_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "13ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_GithyankiAccessoryA_Skimpy_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "14ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_GortashGloves_Double_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "15ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BusinessLady_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "16ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BusinessLadySkimpy_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "17ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_DruidBEdits_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "18ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_DruidBEditsPantsless_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "19ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_SkankyOutfit_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "20ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DragonBunnySuit_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "21ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BusinessLadySkimpy2_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "23ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BodySuitReverse_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "24ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BodySuitReverse_Window_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "25ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "HUM_F_CLT_BodySuitReverse_Skirtless_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "0238e9f8-4cbc-42d5-8735-95e1f5776ccf"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "HUM_F_CLT_BodySuitReverse_Window_Skirtless_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "49d36f98-15fc-406b-a986-c62f9601b2e0"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_CorsetA_CourtesanSkirtB_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "26ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_SkankyOutfit_InflatedBCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "27ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_EPI_RobeSharBody_Modified_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "28ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_FullBodySuit_FishNets_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "35ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothicTop_MarineSkirt_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "36ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_MyrkulTop_MarineSkirt_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "37ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_CorsetA_SundressSkirtBelt"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "38ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothBody_TopBraUndies_BCBCleavage_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "39ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothBody_TopBraUndies_ShartLeggings_BCBCleavage_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "40ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothBody_UndiesOnly_BCBCleavage_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "41ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BodySuitFullFullBody_TransFabric_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "42ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_LeotardCustom_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "44ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ClubTop_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "45ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_SundressSkirtOnly_BanditBelt_HighWaist_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "46ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_SundressSkirtOnly_BanditBelt_HighWaist_Partial_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "668e2deb-cc5a-4b59-87ae-5c24f8e6d0d8"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ClubTop_FlaredPants_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "47ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ClubTop_PlatePants_Thong_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "48ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_PlateA2Top_PlateAPants_Thong_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "49ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ThongStandalone_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "50ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothBody_TopBraUndies_BCBCleavage_KEL2"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "51ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ClubTop_FlaredPants_Trans_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "52ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_NKD_CorsetBodyFull_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "35bf14d8-2a20-4b1b-b21f-b688b2542ee8"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_HumansShirtA_SharPants_CorsetBody_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "36bf14d8-2a20-4b1b-b21f-b688b2542ee8"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_ShartChainTop_PaddedPants_CorsetBody_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "37bf14d8-2a20-4b1b-b21f-b688b2542ee8"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_DancerOutfitFull_CleavageBody_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "17c082d7-a6ee-4dde-9e75-5ea1c275f200"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_MarikaDress_CorsetBody_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "38bf14d8-2a20-4b1b-b21f-b688b2542ee8"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_MarikaDress_Border_CorsetBody_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "39bf14d8-2a20-4b1b-b21f-b688b2542ee8"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_RecluseBase_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "60ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_WitchHat_Nightreign_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "61ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_RobeA2Body_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "62ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_RecluseBaseAlt_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "63ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DuchessDawnFull_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "64ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DuchessDawnHalf_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "65ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DuchessDawn_Boots_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "66ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_Recluse_Shoes_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "67ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_Recluse_Loincloth_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "68ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_RecluseDawn_Half_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "69ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_RecluseDawn_Full_Nightreign_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "70ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_CambionWings_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "71ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_PirateOutfit_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "72ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_PaddedA2_Pirate_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "73ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_PirateOutfit3_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "74ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_Mizora_DressLong2_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "75ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_DragonbornUnderwear_Revealing_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "76ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_NKD_BCB_Jiggle_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "77ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_NKD_BCBTorso_Jiggle_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "78ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_NKD_JuicyThicc_Jiggle_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "79ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CAMBION_F_ARM_Devils_Halfplate_A_Body_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "80ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_HorizonMaid_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "81ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_HorizonMaid_Shiny_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "82ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_HorizonMaid_Underwear_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "83ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_Vindictus_DarkKiss_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "84ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_Vindictus_DarkKissUndies_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "85ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_Vindictus_DarkKiss_Dress_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "86ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ChineseDress_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "87ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_ElfPally_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "88ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_ElfPallyArmourOnly_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "89ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_ElfPallyBodysuitOnly_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "90ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_ElfPallyCleavage_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "91ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_BreastArmour_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "92ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_ElfPally_ArmsLegs_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "93ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_TinyBikini_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "94ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_TinyShortsTop_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "95ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_AeromancerV8_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "96ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_AeromancerV8_Simple_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "97ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_AeromancerV8_Pants_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "98ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_AeromancerV8_Shorts_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "99ba99eb-d4d6-4a2a-99b5-4b5c13a4cb25"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ArtistV1_Top_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "01bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ArtistV1_ShoesLeggings_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "02bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ArtistV1_Undies_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "03bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ArtistV1_TopSimple_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "04bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ArtistV1_TopSkimpy_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "05bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_GothBra_BCB_KEL"
+type "Armor"
+using "ARM_Underwear"
+data "RootTemplate" "06bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_SoulReaperBoots_BCB_KEL"
+type "Armor"
+using "ARM_Camp_Shoes"
+data "RootTemplate" "07bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "xxxx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "bd2aac-714a-40cd-a4a4-68c87c94d134"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+new entry "CLT_Scantily_Bhaalist_Stage4_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "17bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "ARM_Nightsong_Stage4_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "18bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+
+new entry "HUM_F_ARM_Githyanki_Armor_Scantily_JuicyThicc_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "31bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_DrowLeather_Scantily_Stage4_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "32bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "HUM_F_ARM_DrowLeatherAlt_Scantily_Stage4_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "32cf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+
+new entry "HUM_F_CLT_DevaOutfit_JuicyThicc_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "37bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+
+new entry "HUM_F_CLT_ScantilyJergal_NoHeels_JuicyThicc_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "49bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_EndGameRobe_Stage4_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "07bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Stage4Body_BondageScantily_Stilettos_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "08bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_Stage3NormalBody_BondageScantily_Stilettos_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "09bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_MizoraDress_Scantily_ExtremeCurvy_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "26bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_MizoraDress_VeryScantily_ExtremeCurvy_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "1d29c4b1-b645-401d-8fe6-03be16d2eca1"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "ARM_Nightsong_ExtremeCurvy_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "27bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_ARM_JaheiraScantily_ExtremeCurvy_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "41bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "HUM_F_CLT_ScantilyButlerCoat_MeshLeggings_ExtremeCurvy_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "58bf6831-84ff-42d1-aa18-a97dc3f96a6a"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+new entry "CLT_NightSong_ThighHigh_Frame4_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "90aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_NightSong_ThighHigh_Frame3_KEL"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "91aaaf65-f14b-4c6b-a7fe-a30ebd72833c"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_NightSong_ThighHigh_Frame4_KELx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "43784006-954e-44f9-9e02-8fc56e4d53cc"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"
+
+
+new entry "CLT_NightSong_ThighHigh_Frame3_KELx"
+type "Armor"
+using "ARM_Camp_Body"
+data "RootTemplate" "38b29659-82d8-4c60-90a9-fb5c2d24dede"
+data "ValueOverride" "1"
+data "Weight" "0.01"
+data "Rarity" "Rare"
+data "Priority" "1"

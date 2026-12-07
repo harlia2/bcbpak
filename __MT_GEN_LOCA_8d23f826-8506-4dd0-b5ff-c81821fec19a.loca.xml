@@ -1,0 +1,451 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+	<content contentuid="" version="1"></content>
+	<content contentuid="db978aeb-8486-4400-8e22-73fe12f39cc7" version="1">Scantily Clad Outfits Backpack</content>
+	<content contentuid="ad2f46b7-bcbf-4846-a6f4-40eddd6fcc12" version="1">Dress/Skirt Outfits Backpack</content>
+	<content contentuid="8ba18743-fa1d-4928-befd-c906c3797101" version="1">Pants/Shorts/Etc Outfits Backpack</content>
+	<content contentuid="7b5e39b8-8dff-4ea8-9dca-a1a24f7285d7" version="1">Partial Clothing Backpack</content>
+	<content contentuid="56283d71-1b81-4673-820e-2cb369957ea2" version="1">Underwear Backpack</content>
+	<content contentuid="1a3459c0-60ee-4ff7-af42-092f19408928" version="1">Blacksmith Apron</content>
+	<content contentuid="810376c5-daad-49d8-977a-34fd0aa4a2cc" version="1">Not recommended for use around fire or anvils.</content>
+	<content contentuid="3a3459c0-60ee-4ff7-af42-092f19408928" version="1">Nymph Dress</content>
+	<content contentuid="810376c5-daad-49d8-977a-34fd0aa4a2cc" version="1">For both nymphs and nymphos.</content>
+	<content contentuid="4a3459c0-60ee-4ff7-af42-092f19408928" version="1">Leather Strap Body</content>
+	<content contentuid="81037601-daad-49d8-977a-34fd0aa4a2cc" version="1">Strips of leather wrapped around the top.</content>
+	<content contentuid="6a3459c0-60ee-4ff7-af42-092f19408928" version="1">Elven Panties</content>
+	<content contentuid="81037602-daad-49d8-977a-34fd0aa4a2cc" version="1">No bra.</content>
+	<content contentuid="7a3459c0-60ee-4ff7-af42-092f19408928" version="1">Blouse and Panties</content>
+	<content contentuid="81037603-daad-49d8-977a-34fd0aa4a2cc" version="1">Casual business wear.</content>
+	<content contentuid="9a3459c0-60ee-4ff7-af42-092f19408928" version="1">Blouse and Torn Skirt</content>
+	<content contentuid="81037604-daad-49d8-977a-34fd0aa4a2cc" version="1">Contrast.</content>
+	<content contentuid="103459c0-60ee-4ff7-af42-092f19408928" version="1">Topless Torn Skirt</content>
+	<content contentuid="81037606-daad-49d8-977a-34fd0aa4a2cc" version="1">Very little material.</content>
+	<content contentuid="113459c0-60ee-4ff7-af42-092f19408928" version="1">Shibari Underwear</content>
+	<content contentuid="81037605-daad-49d8-977a-34fd0aa4a2cc" version="1">Thin leather straps covering nothing.</content>
+	<content contentuid="q13459c0-60ee-4ff7-af42-092f19408928" version="1">Myrkul Cultist Outfit</content>
+	<content contentuid="81037607-daad-49d8-977a-34fd0aa4a2cc" version="1">Skull motif.</content>
+	<content contentuid="q23459c0-60ee-4ff7-af42-092f19408928" version="1">Bottomless Myrkul Cultist</content>
+	<content contentuid="81037608-daad-49d8-977a-34fd0aa4a2cc" version="1">Skull motif.</content>
+	<content contentuid="q33459c0-60ee-4ff7-af42-092f19408928" version="1">Bottomless Blouse</content>
+	<content contentuid="81037609-daad-49d8-977a-34fd0aa4a2cc" version="1">Very showy.</content>
+	<content contentuid="q33459c0-60ee-4ff7-af42-092f19408901" version="1">Plate Corset</content>
+	<content contentuid="81037609-daad-49d8-977a-34fd0aa4a201" version="1">Likely to impale the sternum.</content>
+	<content contentuid="q33459c0-60ee-4ff7-af42-092f19408902" version="1">Rich Dress</content>
+	<content contentuid="81037609-daad-49d8-977a-34fd0aa4a202" version="1">Not very expensive.</content>
+	<content contentuid="1aa33cd2-c920-4078-a79d-90880754e76e" version="1">Astarion's Shirt Bottomless</content>
+	<content contentuid="1aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Imagine Astarion like this.</content>
+	<content contentuid="2aa33cd2-c920-4078-a79d-90880754e76e" version="1">Bandit Armour</content>
+	<content contentuid="2aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Note: Not much Armour.</content>
+	<content contentuid="3aa33cd2-c920-4078-a79d-90880754e76e" version="1">Extra Curvy Transformation</content>
+	<content contentuid="3aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Character wearing this becomes very thicc.</content>
+	<content contentuid="4aa33cd2-c920-4078-a79d-90880754e76e" version="1">Bard Ensemble</content>
+	<content contentuid="4aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Toot your own horn.</content>
+	<content contentuid="5aa33cd2-c920-4078-a79d-90880754e76e" version="1">Bard Dress</content>
+	<content contentuid="5aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Breezy</content>
+	<content contentuid="6aa33cd2-c920-4078-a79d-90880754e76e" version="1">Corset and Capris</content>
+	<content contentuid="6aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Extra strong corset</content>
+	<content contentuid="7aa33cd2-c920-4078-a79d-90880754e76e" version="1">Corset and Skirt</content>
+	<content contentuid="7aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Packed in there</content>
+	<content contentuid="8aa33cd2-c920-4078-a79d-90880754e76e" version="1">Street Walker Outfit</content>
+	<content contentuid="8aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Baldur's Red Light District</content>
+	<content contentuid="9aa33cd2-c920-4078-a79d-90880754e76e" version="1">Shadowheart's Cheer Uniform</content>
+	<content contentuid="9aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Go Shar Go!</content>
+	<content contentuid="0aa33cd2-c920-4078-a79d-90880754e76e" version="1">Ruined Outfit</content>
+	<content contentuid="0aa012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Technically an outfit</content>
+	<content contentuid="7ha33cd2-c920-4078-a79d-90880754e76e" version="1">Astarion Shirt and Skirt</content>
+	<content contentuid="7ha012f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Fangs not included</content>
+	<content contentuid="22aa3cd2-c920-4078-a79d-90880754e76e" version="1">Tattered Jacket</content>
+	<content contentuid="22aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Shirt not included</content>
+	<content contentuid="23aa3cd2-c920-4078-a79d-90880754e76e" version="1">Tattered Jacket with Culottes</content>
+	<content contentuid="23aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Better coverage</content>
+	<content contentuid="24aa3cd2-c920-4078-a79d-90880754e76e" version="1">Bra and Culottes</content>
+	<content contentuid="24aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Bonus armoured shoulders</content>
+	<content contentuid="25aa3cd2-c920-4078-a79d-90880754e76e" version="1">Strap Bra and Capris</content>
+	<content contentuid="25aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">The straps go nowhere</content>
+	<content contentuid="26aa3cd2-c920-4078-a79d-90880754e76e" version="1">Corset and Capris</content>
+	<content contentuid="26aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Skindentation</content>
+	<content contentuid="27aa3cd2-c920-4078-a79d-90880754e76e" version="1">Coat and Panties</content>
+	<content contentuid="27aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">The flasher outfit</content>
+	<content contentuid="28aa3cd2-c920-4078-a79d-90880754e76e" version="1">Skimpy Druid Outfit</content>
+	<content contentuid="28aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">It's natural</content>
+	<content contentuid="29aa3cd2-c920-4078-a79d-90880754e76e" version="1">Orin's Armour</content>
+	<content contentuid="29aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Skin tight</content>
+	<content contentuid="30aa3cd2-c920-4078-a79d-90880754e76e" version="1">Jacket and Panties</content>
+	<content contentuid="30aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Regular outfit</content>
+	<content contentuid="31aa3cd2-c920-4078-a79d-90880754e76e" version="1">Blouse and Short Skirt</content>
+	<content contentuid="31aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">High quality fabric</content>
+	<content contentuid="32aa3cd2-c920-4078-a79d-90880754e76e" version="1">Absolute Robe and Shorts</content>
+	<content contentuid="32aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Dem titties are absolute</content>
+	<content contentuid="33aa3cd2-c920-4078-a79d-90880754e76e" version="1">Doublet and Panties</content>
+	<content contentuid="33aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Fancy lad outfit</content>
+	<content contentuid="34aa3cd2-c920-4078-a79d-90880754e76e" version="1">Curvy Body</content>
+	<content contentuid="34aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Base form</content>
+	<content contentuid="35aa3cd2-c920-4078-a79d-90880754e76e" version="1">Short Skirt and Short Corset</content>
+	<content contentuid="35aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Short and sexy</content>
+	<content contentuid="36aa3cd2-c920-4078-a79d-90880754e76e" version="1">Shar Robe and Cut Offs</content>
+	<content contentuid="36aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">The goddess of night and butt cheeks</content>
+	<content contentuid="37aa3cd2-c920-4078-a79d-90880754e76e" version="1">Coat and High Waisted Pants</content>
+	<content contentuid="37aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">High waists are back</content>
+	<content contentuid="38aa3cd2-c920-4078-a79d-90880754e76e" version="1">Long Skirt and Battle Bra</content>
+	<content contentuid="38aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Battle Bras are an ancient form of armour</content>
+	<content contentuid="29rr3cd2-c920-4078-a79d-90880754e76e" version="1">Black Orin's Armour</content>
+	<content contentuid="29rr01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Extra edgy</content>
+	<content contentuid="39aa3cd2-c920-4078-a79d-90880754e76e" version="1"></content>
+	<content contentuid="39aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="40aa3cd2-c920-4078-a79d-90880754e76e" version="1"></content>
+	<content contentuid="40aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="41aa3cd2-c920-4078-a79d-90880754e76e" version="1">Puffy Shirt with Corset and Medium Skirt</content>
+	<content contentuid="41aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">.</content>
+	<content contentuid="42aa3cd2-c920-4078-a79d-90880754e76e" version="1">Puffy Shirt with Corset and Pants</content>
+	<content contentuid="42aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="43aa3cd2-c920-4078-a79d-90880754e76e" version="1">Long Shirt and Metal Leg Straps</content>
+	<content contentuid="43aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="44aa3cd2-c920-4078-a79d-90880754e76e" version="1">Short Robe and Metal Leg Straps</content>
+	<content contentuid="44aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="45aa3cd2-c920-4078-a79d-90880754e76e" version="1">Fancy Shirt and Leggings</content>
+	<content contentuid="45aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="46aa3cd2-c920-4078-a79d-90880754e76e" version="1">Frilly Shirt and Leggings</content>
+	<content contentuid="46aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="47aa3cd2-c920-4078-a79d-90880754e76e" version="1">Corset, Frilly Shirt, and Leggings</content>
+	<content contentuid="47aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="48aa3cd2-c920-4078-a79d-90880754e76e" version="1">Boyfriend's Shirt</content>
+	<content contentuid="48aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="49aa3cd2-c920-4078-a79d-90880754e76e" version="1">Druid Body Armour</content>
+	<content contentuid="49aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1"></content>
+	<content contentuid="325ca16e-1b0b-4d52-82cd-d3b09ec0d641" version="1">BCB Backpack</content>
+	<content contentuid="50aa3cd2-c920-4078-a79d-90880754e76e" version="1">Devil Blacksmith</content>
+	<content contentuid="51aa3cd2-c920-4078-a79d-90880754e76e" version="1">Ribcage Armour and Hide Pants</content>
+	<content contentuid="52aa3cd2-c920-4078-a79d-90880754e76e" version="1">Bane Chest and Skirt</content>
+	<content contentuid="53aa3cd2-c920-4078-a79d-90880754e76e" version="1">Rags and Hide Pants</content>
+	<content contentuid="54aa3cd2-c920-4078-a79d-90880754e76e" version="1">Alternate Isobel Outfit</content>
+	<content contentuid="55aa3cd2-c920-4078-a79d-90880754e76e" version="1">Elven Chain and Boots</content>
+	<content contentuid="56aa3cd2-c920-4078-a79d-90880754e76e" version="1">Ass Kicking Boots</content>
+	<content contentuid="57aa3cd2-c920-4078-a79d-90880754e76e" version="1">Skimpy Sorcerer Robe</content>
+	<content contentuid="58aa3cd2-c920-4078-a79d-90880754e76e" version="1">Alt Skimpy Sorcerer Robe</content>
+	<content contentuid="59aa3cd2-c920-4078-a79d-90880754e76e" version="1">Bhaal Robe</content>
+	<content contentuid="60aa3cd2-c920-4078-a79d-90880754e76e" version="1">Bhaal Rags</content>
+	<content contentuid="61aa3cd2-c920-4078-a79d-90880754e76e" version="1">Leather Bustier and Plate Boots</content>
+	<content contentuid="62aa3cd2-c920-4078-a79d-90880754e76e" version="1">Crotchless Hide Pants</content>
+	<content contentuid="63aa3cd2-c920-4078-a79d-90880754e76e" version="1">Full Length Plate Boots</content>
+	<content contentuid="64aa3cd2-c920-4078-a79d-90880754e76e" version="1">Fancy Robe and Accessories</content>
+	<content contentuid="65aa3cd2-c920-4078-a79d-90880754e76e" version="1">Crop Top and Pants</content>
+	<content contentuid="66aa3cd2-c920-4078-a79d-90880754e76e" version="1">Crop Top and Shorts</content>
+	<content contentuid="67aa3cd2-c920-4078-a79d-90880754e76e" version="1">Umberlee Set</content>
+	<content contentuid="68aa3cd2-c920-4078-a79d-90880754e76e" version="1">Umberlee Boots</content>
+	<content contentuid="69aa3cd2-c920-4078-a79d-90880754e76e" version="1">Plate Set</content>
+	<content contentuid="70aa3cd2-c920-4078-a79d-90880754e76e" version="1">Alt Plate Set</content>
+	<content contentuid="71aa3cd2-c920-4078-a79d-90880754e76e" version="1">Elegant Jacket and Skimpy Skirt</content>
+	<content contentuid="72aa3cd2-c920-4078-a79d-90880754e76e" version="1">Heavy Jacket and Sarong</content>
+	<content contentuid="73aa3cd2-c920-4078-a79d-90880754e76e" version="1">Topless Sarong</content>
+	<content contentuid="74aa3cd2-c920-4078-a79d-90880754e76e" version="1">Deep V Shirt and Sarong</content>
+	<content contentuid="75aa3cd2-c920-4078-a79d-90880754e76e" version="1">Form Fitting Top and Sarong</content>
+	<content contentuid="76aa3cd2-c920-4078-a79d-90880754e76e" version="1">Mizora's Dress</content>
+	<content contentuid="76ba3cd2-c920-4078-a79d-90880754e76e" version="1">Mizora's Short Purple Dress</content>
+	<content contentuid="76ca3cd2-c920-4078-a79d-90880754e76e" version="1">Mizora's Short Red Dress</content>
+	<content contentuid="77aa3cd2-c920-4078-a79d-90880754e76e" version="1">Jaheira's Sorcerer Outfit</content>
+	<content contentuid="78aa3cd2-c920-4078-a79d-90880754e76e" version="1">Gortash's Sorcerer Outfit</content>
+	<content contentuid="79aa3cd2-c920-4078-a79d-90880754e76e" version="1">Jaheira's Wizard Outfit</content>
+	<content contentuid="80aa3cd2-c920-4078-a79d-90880754e76e" version="1">Nightsong Dress</content>
+	<content contentuid="81aa3cd2-c920-4078-a79d-90880754e76e" version="1">Leather Thighhighs</content>
+	<content contentuid="82aa3cd2-c920-4078-a79d-90880754e76e" version="1">Mizora Footies</content>
+	<content contentuid="83aa3cd2-c920-4078-a79d-90880754e76e" version="1">Desire Dress</content>
+	<content contentuid="84aa3cd2-c920-4078-a79d-90880754e76e" version="1">Desire Dress with Hood</content>
+	<content contentuid="85aa3cd2-c920-4078-a79d-90880754e76e" version="1">Harpy Bra</content>
+	<content contentuid="86aa3cd2-c920-4078-a79d-90880754e76e" version="1">Harpy Outfit</content>
+	<content contentuid="87aa3cd2-c920-4078-a79d-90880754e76e" version="1">Dryad Vines</content>
+	<content contentuid="88aa01f9-5f96-4ee0-b40f-5625fdaebe33" version="1">Mizora Body Transform</content>
+	<content contentuid="88aa3cd2-c920-4078-a79d-90880754e76e" version="1">Mizora Body Transform</content>
+	<content contentuid="89aa3cd2-c920-4078-a79d-90880754e76e" version="1">Open Dress</content>
+	<content contentuid="90aa3cd2-c920-4078-a79d-90880754e76e" version="1">Extra Thicc Nightsong Dress</content>
+	<content contentuid="91aa3cd2-c920-4078-a79d-90880754e76e" version="1">Thicc Nightsong Dress</content>
+	<content contentuid="92aa3cd2-c920-4078-a79d-90880754e76e" version="1">Party Tit Daisy Dress</content>
+	<content contentuid="93aa3cd2-c920-4078-a79d-90880754e76e" version="1">Party Tit Fancy Robe</content>
+	<content contentuid="94aa3cd2-c920-4078-a79d-90880754e76e" version="1">Minimal Blacksmith Apron</content>
+	<content contentuid="618e5c3d-9428-4d75-85e3-64427b8b81b7" version="1">No Boots Extra Thicc Nightsong Dress</content>
+	<content contentuid="718e5c3d-9428-4d75-85e3-64427b8b81b7" version="1">No Boots Thicc Nightsong Dress</content>
+	<content contentuid="118e5c3d-9428-4d75-85e3-64427b8b81b7" version="1">Choker</content>
+	<content contentuid="218e5c3d-9428-4d75-85e3-64427b8b81b7" version="1">Scarf</content>
+	<content contentuid="318e5c3d-9428-4d75-85e3-64427b8b81b7" version="1">Golden Necklace</content>
+	<content contentuid="418e5c3d-9428-4d75-85e3-64427b8b81b7" version="1">Lace Choker</content>
+	<content contentuid="518e5c3d-9428-4d75-85e3-64427b8b81b7" version="1">Dog Collar</content>
+	<content contentuid="00ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">BCB Outfit</content>
+	<content contentuid="01ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Umberlee's C String Panties</content>
+	<content contentuid="02ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extra Pregnant Mayrina Dress</content>
+	<content contentuid="03ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Topless Swishy Skirt</content>
+	<content contentuid="04ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Just Apron</content>
+	<content contentuid="05ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Tiefling G String</content>
+	<content contentuid="06ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">V Neck Jacket Bottomless</content>
+	<content contentuid="07ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extra Thicc Fancy Robe</content>
+	<content contentuid="08ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extra Thicc Bondage Leather</content>
+	<content contentuid="09ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Thicc Bondage Leather</content>
+	<content contentuid="10ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Fitted Top and Short Skirt</content>
+	<content contentuid="11ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Beach Outfit</content>
+	<content contentuid="12ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Monk Top and Short Skirt</content>
+	<content contentuid="13ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Topless Bane Set and Long Skirt</content>
+	<content contentuid="14ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Bottomless Beach Shirt</content>
+	<content contentuid="15ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Rich Top and Long Skirt</content>
+	<content contentuid="16ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Very Scantily Clad Druid Outfit</content>
+	<content contentuid="17ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extra Thicc Bhaalist Outfit</content>
+	<content contentuid="18ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extra Thicc Nightsong Armour</content>
+	<content contentuid="18xc5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extremely Curvy Nightsong Armour</content>
+	<content contentuid="19ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Rich Dress - Short</content>
+	<content contentuid="20ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Full Metal Dress</content>
+	<content contentuid="21ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Battle Nun Hood Up</content>
+	<content contentuid="22ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Battle Nun Hood Down</content>
+	<content contentuid="23ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Githyanki Double Underwear</content>
+	<content contentuid="24ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Wavemother Dress</content>
+	<content contentuid="25ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Elaborate Wavemother Dress</content>
+	<content contentuid="26ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extremely Curvy Scantily Mizora Dress</content>
+	<content contentuid="26qc5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extremely Curvy Very Scantily Mizora Dress</content>
+	<content contentuid="27ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extremely Curvy Nightsong Armour </content>
+	<content contentuid="28ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Skirt with Leggings and Blouse</content>
+	<content contentuid="29ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Skirt with Leggings</content>
+	<content contentuid="30ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Anime PlateMail</content>
+	<content contentuid="31ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Juicy Thicc Githyanki Scantily Armour</content>
+	<content contentuid="32ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extra Thicc Scantily Drow Leather</content>
+	<content contentuid="32cc5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extra Thicc Alternate Scantily Drow Leather</content>
+	<content contentuid="33ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Princess Platemail with Midriff</content>
+	<content contentuid="34ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Princess Platemail</content>
+	<content contentuid="35ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Baldurian Princess Platemail</content>
+	<content contentuid="36ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Corset Princess Dress</content>
+	<content contentuid="37ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Juicy Thicc Deva Outfit</content>
+	<content contentuid="38ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Sexy Githyanki Armour</content>
+	<content contentuid="39ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Alt Sexy Githyanki Armour</content>
+	<content contentuid="40ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Daisy Playsuit</content>
+	<content contentuid="41ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Jaheira Scantily - Extreme Curvy</content>
+	<content contentuid="42ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Torn Clothing</content>
+	<content contentuid="43ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Heavenly Dress</content>
+	<content contentuid="44ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Draconic Dress</content>
+	<content contentuid="1b5c277d-bad7-4744-a16b-812c508d7c8f" version="1">Thigh High Leather Stilettos</content>
+	<content contentuid="855f46ef-3fcc-408b-aa03-27810b4f44b5" version="1">Knee High Leather Stilettos</content>
+	<content contentuid="45ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Skimpy Flowing Robe</content>
+	<content contentuid="46ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Shart Leggings and Heels</content>
+	<content contentuid="47ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Skimpy Elven Chain Armour</content>
+	<content contentuid="48ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Office Lady with Jacket</content>
+	<content contentuid="49ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Juicy Thicc Scantily Withers</content>
+	<content contentuid="50ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Wedding Body Suit</content>
+	<content contentuid="51ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Body Suit Jacket Skirt Ahoy!</content>
+	<content contentuid="52ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Reverse Bunny Suit</content>
+	<content contentuid="53ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Gothic Bustier and Skirt</content>
+	<content contentuid="54ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Gothic Dress Bottomless</content>
+	<content contentuid="55ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Full Gothic Dress</content>
+	<content contentuid="56ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Wide Leather Choker</content>
+	<content contentuid="57ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Open Coat Scantily Butler</content>
+	<content contentuid="58ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Extreme Curvy Open Coat Fishnets</content>
+	<content contentuid="59ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Scantily Soul of Agility</content>
+	<content contentuid="60ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Draconic Dress Alter + Bonus Curves</content>
+	<content contentuid="61ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Shoeless Draconic Dress Alter</content>
+	<content contentuid="dd6731ef-644a-4ab8-b9c0-1681c7d83d79" version="1">Rich Shirt Bottomless</content>
+	<content contentuid="62ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Low Rise Leather Pants</content>
+	<content contentuid="63ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Open Jacket and Low Rise Velvet Pants</content>
+	<content contentuid="64ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Loviatar's Robes</content>
+	<content contentuid="65ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Elminster's Wizard Hat</content>
+	<content contentuid="66ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Pasties with Panties Pulled Aside</content>
+	<content contentuid="67ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Frilly Panties and Cute Tank Top</content>
+	<content contentuid="68ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Slim Fit Halfling Undies</content>
+	<content contentuid="69ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Pixie Dress</content>
+	<content contentuid="70ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Ephemeral Pixie Dress</content>
+	<content contentuid="71ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Comfy Coat</content>
+	<content contentuid="72ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Transparent Club Dress</content>
+	<content contentuid="73ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Club Dress</content>
+	<content contentuid="74ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">LBD Short</content>
+	<content contentuid="75ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Club Dress Short</content>
+	<content contentuid="76ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Plug Suit</content>
+	<content contentuid="77ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Tank Top Bottomless</content>
+	<content contentuid="78ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Bikini Top and Skirt</content>
+	<content contentuid="79ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Tank Top and Skirt</content>
+	<content contentuid="80ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Bikini</content>
+	<content contentuid="81ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Transparent Tank Top</content>
+	<content contentuid="82ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Sexy Catsuit</content>
+	<content contentuid="83ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Sexy Catsuit with Leggings</content>
+	<content contentuid="84ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Catsuit with Full Body Fishnets and Claws</content>
+	<content contentuid="85ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Flowing Firekeeper Dress</content>
+	<content contentuid="86ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Firekeeper Manteau Only</content>
+	<content contentuid="87ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Creche Caretaker Robe</content>
+	<content contentuid="88ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Replacer using Default Body</content>
+	<content contentuid="88qc5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Enables using non-BCB outfits, may cause clipping with tight clothing</content>
+	<content contentuid="89ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Orpheus Set</content>
+	<content contentuid="90ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Skimpy Orpheus Set</content>
+	<content contentuid="91ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Sexy Mummy</content>
+	<content contentuid="92ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Skimpy Halsin Set</content>
+	<content contentuid="93ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Myrkul Breastplate w/ Platform Heels</content>
+	<content contentuid="94ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Platform Heels and Leggings</content>
+	<content contentuid="95ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Bejeweled Body Outfit</content>
+	<content contentuid="96ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Low Rise Skirt</content>
+	<content contentuid="97ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Metal Bead Panties and Piercings</content>
+	<content contentuid="98ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Bejeweled Body with Drapery</content>
+	<content contentuid="99ec5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Vampirella</content>
+	<content contentuid="99xc5f0b-a9ef-4170-9b9e-48d2dbcb1b5f" version="1">Vampirella Boots</content>
+	<content contentuid="fa3dda1b-d65f-456d-bbcc-f412504bc6f3" version="1">Low Vampirella Boots</content>
+	<content contentuid="01e199e4-add3-44cf-8475-c3eca3483b01" version="1">Cute Sundress</content>
+	<content contentuid="02e199e4-add3-44cf-8475-c3eca3483b01" version="1">Shimmery Dress</content>
+	<content contentuid="03e199e4-add3-44cf-8475-c3eca3483b01" version="1">Bare High Heels</content>
+	<content contentuid="04e199e4-add3-44cf-8475-c3eca3483b01" version="1">Princess Saber Dress</content>
+	<content contentuid="05e199e4-add3-44cf-8475-c3eca3483b01" version="1">Halter Top and Belted Skirt</content>
+	<content contentuid="06e199e4-add3-44cf-8475-c3eca3483b01" version="1">Halter Top and Low Skirt</content>
+	<content contentuid="07e199e4-add3-44cf-8475-c3eca3483b01" version="1">High Cut Panties</content>
+	<content contentuid="08e199e4-add3-44cf-8475-c3eca3483b01" version="1">Half Corset Maid Dress</content>
+	<content contentuid="09e199e4-add3-44cf-8475-c3eca3483b01" version="1">Pumps</content>
+	<content contentuid="10e199e4-add3-44cf-8475-c3eca3483b01" version="1">Platform Heels and Fishnets</content>
+	<content contentuid="11e199e4-add3-44cf-8475-c3eca3483b01" version="1">Jeweled Dancer</content>
+	<content contentuid="11q199e4-add3-44cf-8475-c3eca3483b01" version="1">Jeweled Dancer Alt</content>
+	<content contentuid="12e199e4-add3-44cf-8475-c3eca3483b01" version="1">Catsuit Alter</content>
+	<content contentuid="13e199e4-add3-44cf-8475-c3eca3483b01" version="1">Gtihyanki Raider Armour</content>
+	<content contentuid="14e199e4-add3-44cf-8475-c3eca3483b01" version="1">Pantless Gtihyanki Raider Armour</content>
+	<content contentuid="15e199e4-add3-44cf-8475-c3eca3483b01" version="1">Gortash's Fancy Gloves</content>
+	<content contentuid="16e199e4-add3-44cf-8475-c3eca3483b01" version="1">Business Lady</content>
+	<content contentuid="17e199e4-add3-44cf-8475-c3eca3483b01" version="1">Serious Business Lady</content>
+	<content contentuid="18e199e4-add3-44cf-8475-c3eca3483b01" version="1">Druid Guardian Armour</content>
+	<content contentuid="19e199e4-add3-44cf-8475-c3eca3483b01" version="1">Druid Guardian Armour Pantsless</content>
+	<content contentuid="20e199e4-add3-44cf-8475-c3eca3483b01" version="1">Super Skimpy Crop Top and Skirt</content>
+	<content contentuid="21e199e4-add3-44cf-8475-c3eca3483b01" version="1">Bunny Suit 2</content>
+	<content contentuid="22e199e4-add3-44cf-8475-c3eca3483b01" version="1">Mini-Wings</content>
+	<content contentuid="23e199e4-add3-44cf-8475-c3eca3483b01" version="1">Boss Business Lady</content>
+	<content contentuid="24e199e4-add3-44cf-8475-c3eca3483b01" version="1">Reverse Armor, Half Skirt and Body Suit</content>
+	<content contentuid="25e199e4-add3-44cf-8475-c3eca3483b01" version="1">Reverse Armor, Half Skirt and Body Suit with Boob Window</content>
+	<content contentuid="25y199e4-add3-44cf-8475-c3eca3483b01" version="1">Reverse Armor and Body Suit</content>
+	<content contentuid="25z199e4-add3-44cf-8475-c3eca3483b01" version="1">Reverse Armor and Body Suit with Boob Window</content>
+	<content contentuid="26e199e4-add3-44cf-8475-c3eca3483b01" version="1">Extra Busty Corset and Skirt</content>
+	<content contentuid="27e199e4-add3-44cf-8475-c3eca3483b01" version="1">Super Skimpy Crop Top and Skirt + Bigger Booba</content>
+	<content contentuid="28e199e4-add3-44cf-8475-c3eca3483b01" version="1">Modified Shadowheart Epilogue Outfit</content>
+	<content contentuid="85ec5f0b-a9ef-4170-9b9e-48d2dbcb1b52" version="1">Elegant Keeper Dress</content>
+	<content contentuid="85ec5f0b-a9ef-4170-9b9e-48d2dbcb1b53" version="1">Transparent Elegant Keeper Dress</content>
+	<content contentuid="35e199e4-add3-44cf-8475-c3eca3483b01" version="1">Fishnet Bodysuit Underwear</content>
+	<content contentuid="36e199e4-add3-44cf-8475-c3eca3483b01" version="1">Gothic Bustier and Miniskirt</content>
+	<content contentuid="37e199e4-add3-44cf-8475-c3eca3483b01" version="1">Strap Top and Miniskirt</content>
+	<content contentuid="38e199e4-add3-44cf-8475-c3eca3483b01" version="1">Corset and Fluffy Skirt</content>
+	<content contentuid="39e199e4-add3-44cf-8475-c3eca3483b01" version="1">Transparent Top Bra Thong</content>
+	<content contentuid="40e199e4-add3-44cf-8475-c3eca3483b01" version="1">Transparent Top Bra Thong and Leggings</content>
+	<content contentuid="41e199e4-add3-44cf-8475-c3eca3483b01" version="1">Bra and Thong</content>
+	<content contentuid="42e199e4-add3-44cf-8475-c3eca3483b01" version="1">Transparent Mesh Full Bodysuit</content>
+	<content contentuid="43e199e4-add3-44cf-8475-c3eca3483b01" version="1">High Poly Test</content>
+	<content contentuid="44e199e4-add3-44cf-8475-c3eca3483b01" version="1">Leotard</content>
+	<content contentuid="45e199e4-add3-44cf-8475-c3eca3483b01" version="1">Club Top</content>
+	<content contentuid="46e199e4-add3-44cf-8475-c3eca3483b01" version="1">Very Short Skirt and Belt (Underwear slot)</content>
+	<content contentuid="46x199e4-add3-44cf-8475-c3eca3483b01" version="1">Very Short Skirt and Belt</content>
+	<content contentuid="47e199e4-add3-44cf-8475-c3eca3483b01" version="1">Club Top and Low Rise Flared Pants</content>
+	<content contentuid="48e199e4-add3-44cf-8475-c3eca3483b01" version="1">Club Top and Plate Pants</content>
+	<content contentuid="49e199e4-add3-44cf-8475-c3eca3483b01" version="1">Crotchless Plate Armour</content>
+	<content contentuid="50e199e4-add3-44cf-8475-c3eca3483b01" version="1">Satin Thong</content>
+	<content contentuid="51e199e4-add3-44cf-8475-c3eca3483b01" version="1">Transparent Top Bra Thong Darker</content>
+	<content contentuid="52e199e4-add3-44cf-8475-c3eca3483b01" version="1">Transparent Club Fit</content>
+	<content contentuid="35ee21d0-37c3-4f74-8b10-0746039211b1" version="1">Marika Body Nude</content>
+	<content contentuid="36ee21d0-37c3-4f74-8b10-0746039211b1" version="1">Marika Beach Outfit</content>
+	<content contentuid="37ee21d0-37c3-4f74-8b10-0746039211b1" version="1">Marika Shadowheart Armour</content>
+	<content contentuid="99b566ce-60f8-4996-b16a-3ab6dc74e71b" version="1">Marika Dancer Outfit</content>
+	<content contentuid="38ee21d0-37c3-4f74-8b10-0746039211b1" version="1">Marika Marika Dress</content>
+	<content contentuid="39ee21d0-37c3-4f74-8b10-0746039211b1" version="1">Marika Transparent Marika Dress</content>
+	<content contentuid="60e199e4-add3-44cf-8475-c3eca3483b01" version="1">Recluse Dress</content>
+	<content contentuid="61e199e4-add3-44cf-8475-c3eca3483b01" version="1">Recluse Witch Hat</content>
+	<content contentuid="62e199e4-add3-44cf-8475-c3eca3483b01" version="1">Robe with Midriff</content>
+	<content contentuid="63e199e4-add3-44cf-8475-c3eca3483b01" version="1">Recluse Dress Alt</content>
+	<content contentuid="64e199e4-add3-44cf-8475-c3eca3483b01" version="1">Duchess Dawn</content>
+	<content contentuid="65e199e4-add3-44cf-8475-c3eca3483b01" version="1">Duchess Dawn Half</content>
+	<content contentuid="66e199e4-add3-44cf-8475-c3eca3483b01" version="1">Leather Lace Boots</content>
+	<content contentuid="67e199e4-add3-44cf-8475-c3eca3483b01" version="1">Strappy Sandals</content>
+	<content contentuid="68e199e4-add3-44cf-8475-c3eca3483b01" version="1">Loincloth Underwear</content>
+	<content contentuid="69e199e4-add3-44cf-8475-c3eca3483b01" version="1">Dawn Recluse Alt</content>
+	<content contentuid="70e199e4-add3-44cf-8475-c3eca3483b01" version="1">Dawn Recluse</content>
+	<content contentuid="c52ef113-5479-4393-8606-308dcbb0c978" version="1">Unfinished Outfit, expect clipping and other technical issues</content>
+	<content contentuid="71e199e4-add3-44cf-8475-c3eca3483b01" version="1">Tiny Demon Wings</content>
+	<content contentuid="72e199e4-add3-44cf-8475-c3eca3483b01" version="1">Pirate Outfit</content>
+	<content contentuid="73e199e4-add3-44cf-8475-c3eca3483b01" version="1">Pirate Outfit Alt</content>
+	<content contentuid="74e199e4-add3-44cf-8475-c3eca3483b01" version="1">Pirate Outfit Alt 2</content>
+	<content contentuid="75e199e4-add3-44cf-8475-c3eca3483b01" version="1">Mizora Dress with Sleeves</content>
+	<content contentuid="76e199e4-add3-44cf-8475-c3eca3483b01" version="1">Revealing Dragon Underwear</content>
+	<content contentuid="77e199e4-add3-44cf-8475-c3eca3483b01" version="1">Jiggle Physics Nude Body</content>
+	<content contentuid="2fc722f7-cf24-4d03-9f1d-3186cd503aea" version="1">The body will clip through any outfit on the breasts</content>
+	<content contentuid="79e199e4-add3-44cf-8475-c3eca3483b01" version="1">Jiggle Physics Juicy Thicc</content>
+	<content contentuid="80e199e4-add3-44cf-8475-c3eca3483b01" version="1">Cambion Plate Armour</content>
+	<content contentuid="81e199e4-add3-44cf-8475-c3eca3483b01" version="1">Super Skimpy Maid</content>
+	<content contentuid="82e199e4-add3-44cf-8475-c3eca3483b01" version="1">Super Skimpy Maid Shiny</content>
+	<content contentuid="83e199e4-add3-44cf-8475-c3eca3483b01" version="1">Super Skimpy Maid Underwear</content>
+	<content contentuid="84e199e4-add3-44cf-8475-c3eca3483b01" version="1">Dark Kiss Dress and Accessories</content>
+	<content contentuid="85e199e4-add3-44cf-8475-c3eca3483b01" version="1">Dark Kiss Panties</content>
+	<content contentuid="86e199e4-add3-44cf-8475-c3eca3483b01" version="1">Dark Kiss Dress Only</content>
+	<content contentuid="87e199e4-add3-44cf-8475-c3eca3483b01" version="1">Chinese Dress</content>
+	<content contentuid="88e199e4-add3-44cf-8475-c3eca3483b01" version="1">Armoured Bodysuit</content>
+	<content contentuid="89e199e4-add3-44cf-8475-c3eca3483b01" version="1">Armoured Bodysuit (Metal Only)</content>
+	<content contentuid="90e199e4-add3-44cf-8475-c3eca3483b01" version="1">Armoured Bodysuit (Leather Only)</content>
+	<content contentuid="91e199e4-add3-44cf-8475-c3eca3483b01" version="1">Armoured Bodysuit (Cleavage)</content>
+	<content contentuid="92e199e4-add3-44cf-8475-c3eca3483b01" version="1">Testx</content>
+	<content contentuid="93e199e4-add3-44cf-8475-c3eca3483b01" version="1">Armoured Legs and Arms (Shoe Slot)</content>
+	<content contentuid="94e199e4-add3-44cf-8475-c3eca3483b01" version="1">Tiny Bikini</content>
+	<content contentuid="95e199e4-add3-44cf-8475-c3eca3483b01" version="1">Tiny Shorts and Tiny Top</content>
+	<content contentuid="96e199e4-add3-44cf-8475-c3eca3483b01" version="1">Rainy Day Dress</content>
+	<content contentuid="97e199e4-add3-44cf-8475-c3eca3483b01" version="1">Rainy Day Dress (simple)</content>
+	<content contentuid="98e199e4-add3-44cf-8475-c3eca3483b01" version="1">Rainy Day Pants</content>
+	<content contentuid="99e199e4-add3-44cf-8475-c3eca3483b01" version="1">Rainy Day Shorts</content>
+	<content contentuid="01c2580d-2ddd-4729-9628-3fad8e7dce84" version="1">Artist Dress</content>
+	<content contentuid="02c2580d-2ddd-4729-9628-3fad8e7dce84" version="1">Artist Leggings and Shoes</content>
+	<content contentuid="03c2580d-2ddd-4729-9628-3fad8e7dce84" version="1">Artist Panties</content>
+	<content contentuid="04c2580d-2ddd-4729-9628-3fad8e7dce84" version="1">Artist Dress Simple Version</content>
+	<content contentuid="05c2580d-2ddd-4729-9628-3fad8e7dce84" version="1">Artist Dress Skimpy</content>
+	<content contentuid="06c2580d-2ddd-4729-9628-3fad8e7dce84" version="1">Lace Underwear</content>
+	<content contentuid="07c2580d-2ddd-4729-9628-3fad8e7dce84" version="1">Reaper Boots and Panties</content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+	<content contentuid="c2580d-2ddd-4729-9628-3fad8e7dce84" version="1"></content>
+</contentList>
