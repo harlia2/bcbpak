@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+    <content contentuid="h3dae9538g7648g4cafg8aa9g394123c56400" version="1">ASTRL Pale Neutral</content>
+    <content contentuid="h15ac366cg74feg4331gb4adgae537d6de722" version="1">ASTRL Fair Neutral</content>
+    <content contentuid="h75809eadgd855g4444ga23bg94994eb5ded6" version="1">ASTRL Faint Neutral</content>
+    <content contentuid="h1e8d4884g985bg4c8fg9255g57e975cb4e4c" version="1">ASTRL Palest Neutral</content>
+    <content contentuid="h16daee3ag3bc7g4c6ega1feg143297317f5b" version="1">ASTRL Deep Neutral</content>
+    <content contentuid="hb01ac322g8366g4573ga165g5c6aa71ad56a" version="1">ASTRL Rich Neutral</content>
+    <content contentuid="hcef44b89g0d7eg490cg873ag847421a2a02d" version="1">ASTRL Vivid Neutral</content>
+    <content contentuid="h8e3a2917gb0d8g45b8ga497g72f646d6cc81" version="1">ASTRL Deepest Neutral</content>
+
+    <content contentuid="h3a50bacag19aeg48b7g99edg073ce6eced93" version="1">ASTRL Pale Cool</content>
+    <content contentuid="he8b841b7gf4fbg4ce9g9ce4g3e4442343ab0" version="1">ASTRL Fair Cool</content>
+    <content contentuid="h54ad756ag19cfg458eg8a28g933e99f41c6a" version="1">ASTRL Faint Cool</content>
+    <content contentuid="hc0b6a272gd215g4179g8e8cg25ca914ff5f0" version="1">ASTRL Palest Cool</content>
+    <content contentuid="h24060763g0f16g4434g8006gf4423cabfdc4" version="1">ASTRL Deep Cool</content>
+    <content contentuid="h874a786agf5eeg4ef2g940dg0077db6ba980" version="1">ASTRL Rich Cool</content>
+    <content contentuid="h9d36f391g9882g40cdga9c8g57f036dd6f97" version="1">ASTRL Vivid Cool</content>
+    <content contentuid="hedc5ce5dgc818g40adga1aeg232d9b57fdcc" version="1">ASTRL Deepest Cool</content>
+
+    <content contentuid="h3e70d463g1020g4be9g861ag3f7e5f9f598f" version="1">ASTRL Pale Warm</content>
+    <content contentuid="he44b3ddcgbae1g460ag9680g154bfda1b989" version="1">ASTRL Fair Warm</content>
+    <content contentuid="h85ac0d75g93c8g4117gab33g583a8ce8f95d" version="1">ASTRL Faint Warm</content>
+    <content contentuid="heab0f474g0c77g4ab7gb8dcgb775ef7ac9e2" version="1">ASTRL Palest Warm</content>
+    <content contentuid="h85bec69bg047eg4fd1g87b4g8d19814504a0" version="1">ASTRL Deep Warm</content>
+    <content contentuid="h79a30b8eg6e78g4eb2g840eg34d4ca6675cb" version="1">ASTRL Rich Warm</content>
+    <content contentuid="h2ba579cagd3d5g4ebcg8544g317ace9dc7a2" version="1">ASTRL Vivid Warm</content>
+    <content contentuid="h2ab61313gf646g4fd7g83ccg53b14735f312" version="1">ASTRL Deepest Warm</content>
+
+    <content contentuid="hb4a3e808gb2d8g4344g89d5g77f80e0e7737" version="1">ASTRL Pale Blush</content>
+    <content contentuid="hc489780ag69c5g4315gb19bg7a5d1296caaa" version="1">ASTRL Fair Blush</content>
+    <content contentuid="h5954eee8geb7cg4c4bg9a4cg49e0ac963a61" version="1">ASTRL Faint Blush</content>
+    <content contentuid="ha124797ag4eb5g4dc3g9ae7g45d773563714" version="1">ASTRL Palest Blush</content>
+    <content contentuid="h4512dce0g9500g445fga3b6ga150d3a2ae1b" version="1">ASTRL Deep Blush</content>
+    <content contentuid="hb5855efbga5c5g4571gabeag7de501203227" version="1">ASTRL Rich Blush</content>
+    <content contentuid="hcbcb7d38g5e36g471aga938gf705b696bfbd" version="1">ASTRL Vivid Blush</content>
+    <content contentuid="h7026530cg03e5g41dbga54dg68edb47ebaaa" version="1">ASTRL Deepest Blush</content>
+
+    <content contentuid="hcc9bd1f3gf3edg4b50g9c11g350f0211d6fa" version="1">ASTRL Pale Pallid</content>
+    <content contentuid="h9f73a341g87a6g4fa5g8a1ag381106f1efbe" version="1">ASTRL Fair Pallid</content>
+    <content contentuid="hd55d7fa3g5b5bg4e4bgbbdbgc482aef7ad37" version="1">ASTRL Faint Pallid</content>
+    <content contentuid="h755e16d2gcc8dg4aa9ga174g5471400b6832" version="1">ASTRL Palest Pallid</content>
+    <content contentuid="he24260dfgfe16g44e6g8898ga0586756efc6" version="1">ASTRL Deep Pallid</content>
+    <content contentuid="h9fd93968gb211g4c38gbc8dgc7af0019627e" version="1">ASTRL Rich Pallid</content>
+    <content contentuid="hbcc14b2fg25c5g455agb114gfd42f783f055" version="1">ASTRL Vivid Pallid</content>
+    <content contentuid="h7e7d89b2ga344g4906g9d1fg52734a6113e2" version="1">ASTRL Deepest Pallid</content>
+
+    <content contentuid="hfc7c12acg7420g407fga159gb13ce18a427d" version="1">ASTRL Pale Earth</content>
+    <content contentuid="h40d46ad8g59b5g4566g8263gae7812551194" version="1">ASTRL Fair Earth</content>
+    <content contentuid="h5e4cf12cg12f6g4568g9b24gdbe921520041" version="1">ASTRL Faint Earth</content>
+    <content contentuid="hc005c0f6g2aafg4c6dgb1ecg42eb34cbb6b0" version="1">ASTRL Palest Earth</content>
+    <content contentuid="hb5fad290gb2a8g423cg8222g689a598bff82" version="1">ASTRL Deep Earth</content>
+    <content contentuid="ha7427af2ga40ag4c3eg946fgece6fc99566d" version="1">ASTRL Rich Earth</content>
+    <content contentuid="hcc138f33g308eg449dgaa9ag1727473e2a48" version="1">ASTRL Vivid Earth</content>
+    <content contentuid="h73dfc331g67aeg45dag947dg778fa503d225" version="1">ASTRL Deepest Earth</content>
+
+    <content contentuid="h7ad52304g1f37g40cfg8207g75de8100346d" version="1">ASTRL Pale Efreeti</content>
+    <content contentuid="h44465fdegb3e1g4b0bga4e7g1f52e1ce6b28" version="1">ASTRL Fair Efreeti</content>
+    <content contentuid="h0f5919c9g3631g4a23gab7eg64b7a9b83d89" version="1">ASTRL Faint Efreeti</content>
+    <content contentuid="he91391fag3e24g42dbg8237g283f86b8a24b" version="1">ASTRL Palest Efreeti</content>
+    <content contentuid="h1f321009gc059g401eg9420g30acfe7830b7" version="1">ASTRL Deep Efreeti</content>
+    <content contentuid="h994afbbdg8ebdg4cc3g9d01g076ea2302c4f" version="1">ASTRL Rich Efreeti</content>
+    <content contentuid="ha30dcc33gae63g44dfg9f7fg616b8c6c8714" version="1">ASTRL Vivid Efreeti</content>
+    <content contentuid="h2987aa23g3b75g473cgaabbgef0f34ed194f" version="1">ASTRL Deepest Efreeti</content>
+
+    <content contentuid="h1d811a3cga11dg43a9g8c55g24994e2330aa" version="1">ASTRL Albinism Warm</content>
+    <content contentuid="h713f55d9gfc6bg45ccgb692ge24ddcdd827c" version="1">ASTRL Albinism Cool</content>
+    <content contentuid="h982545f9g8325g4c76g9f2agf7609961ef0c" version="1">ASTRL Albinism Neutral</content>
+    <content contentuid="hb18091c2g7f4ag42ffgbae8gc7f46b86c0fd" version="1">ASTRL Albinism Soft</content>
+    <content contentuid="haf060c89gfefdg408bgb91fg38bba2971c01" version="1">ASTRL Albinism Blush</content>
+    <content contentuid="h678883a8g1d68g48fbgb33dgfcca50a113e6" version="1">ASTRL Faint Ash</content>
+    <content contentuid="h01925bc4g7bdcg4324gb301g931b3b77f45e" version="1">ASTRL Ashen</content>
+    <content contentuid="hd8be8063gbaa7g4982gb701gd5fa2608e6d9" version="1">ASTRL Deep Ash</content>
+    <content contentuid="hd58679e0g74b2g450bg8431ga47bcb164ed4" version="1">ASTRL Warm Night</content>
+    <content contentuid="hdc234e73gab36g462dg88b6g6ef47d3083e6" version="1">ASTRL Cool Night</content>
+    <content contentuid="hc644df1ag7d97g4b37gbe57gf813ae583931" version="1">ASTRL Neutral Night</content>
+    
+</contentList>

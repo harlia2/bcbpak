@@ -1,0 +1,634 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+	<content contentuid="h7e6ddc40gc208g4a7cg88a8g47189ea9aa7b" version="1">ASTRL Platinum Blonde</content> <!--Hair color-->
+	<content contentuid="ha1a180c7ga75cg4be5gb6dbgd89712b6bbf9" version="1">ASTRL DB Platinum Blonde</content> <!--Hair color-->
+	<content contentuid="ha6f60359ge392g4304g91d8g3a869f484850" version="1">ASTRL DL Platinum Blonde</content> <!--Hair color-->
+	<content contentuid="h187ee899g40e2g439bg8f75gd9a57ec5114e" version="1">ASTRL DBL Platinum Blonde</content> <!--Hair color-->
+	<content contentuid="h4ed01a5cg383fg4d0egbef4g376df323e7e7" version="1">ASTRL Platinum Blonde</content> <!--Highlights & Greying-->
+
+	<content contentuid="h6a383741gd55cg476fgb68cg7fadca8c1b1b" version="1">ASTRL Light Golden Blonde</content> <!--Hair color-->
+	<content contentuid="hc5da6a85g498bg46a4g89c3g22703017241b" version="1">ASTRL DB Light Golden Blonde</content> <!--Hair color-->
+	<content contentuid="h8bac1d5bgdfdfg4affgb4d6geb87a3b313da" version="1">ASTRL DL Light Golden Blonde</content> <!--Hair color-->
+	<content contentuid="h17f131ecgc10ag44c5g8851geed048f00e39" version="1">ASTRL DBL Light Golden Blonde</content> <!--Hair color-->
+	<content contentuid="h1eed4adcg713bg4240gaf3bge997b0424cdd" version="1">ASTRL Light Golden Blonde</content> <!--Highlights & Greying-->
+
+	<content contentuid="hfc44ee4bg2473g41b4g9949gc8d3c4842014" version="1">ASTRL Golden Blonde</content> <!--Hair color-->
+	<content contentuid="h46221b1ag7e55g4a5bga15fgd4186dc88fc0" version="1">ASTRL DB Golden Blonde</content> <!--Hair color-->
+	<content contentuid="h8a67634cg6368g4ba5gbd98g9f9e44581cf4" version="1">ASTRL DL Golden Blonde</content> <!--Hair color-->
+	<content contentuid="h65f22287g6080g4edegb644g6fe227a5866b" version="1">ASTRL DBL Golden Blonde</content> <!--Hair color-->
+	<content contentuid="hd9eed099gb0b3g4a4dg98e4g9c8dc9fb326c" version="1">ASTRL Golden Blonde</content> <!--Highlights & Greying-->
+
+	<content contentuid="hbe916774gb77fg4cc1ga234gbe09dc160f06" version="1">ASTRL Soft Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="h99de63a8g2c5ag4735g83d0gaac2454fc89e" version="1">ASTRL DB Soft Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="hf7aa0d41g5524g4fa8g922fg398598d64679" version="1">ASTRL DL Soft Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="hcc4fe4eeg00deg41a6g9fcdg98d703e28418" version="1">ASTRL DBL Soft Strawberry Blonde</content> <!--Hair color-->
+	
+	<content contentuid="hf7d2ced4gb7d4g401dgaad5g85cee8481035" version="1">ASTRL Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="hc02c62fcgd593g4ba1g8b5cg9260627e4503" version="1">ASTRL DB Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="hab8dac36ga8f1g4aa1gba19g3646f811a71d" version="1">ASTRL DL Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="h7dc7b393g551fg4f07ga65dg34916be8ee7c" version="1">ASTRL DBL Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="h5187ad44g0b32g4d37g8c50g5d55cc1653d8" version="1">ASTRL Strawberry Blonde</content> <!--Highlights & Greying-->
+
+	<content contentuid="h1fb42555gf0fcg40b7g98bfgf989777c04d5" version="1">ASTRL Warm Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="heb35c7d6g89e0g4d1bgb395g0f437fd35f10" version="1">ASTRL DB Warm Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="h24df9dd4g90b7g4680g8b32gc75614d400b8" version="1">ASTRL DL Warm Strawberry Blonde</content> <!--Hair color-->
+	<content contentuid="he1853c8ag62d6g4f89g893ag63bad0479bdc" version="1">ASTRL DBL Warm Strawberry Blonde</content> <!--Hair color-->
+	
+	<content contentuid="hd70df712g600cg48fcga3b0g2d50278e15bc" version="1">ASTRL Soft Auburn</content> <!--Hair color-->
+	<content contentuid="hf2930d3fgb542g4ddbgba27g30f5f801a542" version="1">ASTRL DB Soft Auburn</content> <!--Hair color-->
+	<content contentuid="h0655f04cg86a1g4c6dgb6e8gbf1e150bfb39" version="1">ASTRL DL Soft Auburn</content> <!--Hair color-->
+	<content contentuid="haf36eb52g1fa5g4984g8639ga935124ad230" version="1">ASTRL DBL Soft Auburn</content> <!--Hair color-->
+	<content contentuid="h795688a5g1fe1g4270g94fag31500c6c295b" version="1">ASTRL Soft Auburn</content> <!--Highlights & Greying-->
+
+	<content contentuid="h5ed20b04g72e9g4986g826cg6d8e87596ab8" version="1">ASTRL Classic Auburn</content> <!--Hair color-->
+	<content contentuid="h0021f3a2g5ba6g40b3g8ab4g4e120f785d33" version="1">ASTRL DB Classic Auburn</content> <!--Hair color-->
+	<content contentuid="h4ab6f7bag9dc7g42bagae46ge4cf5654426e" version="1">ASTRL DL Classic Auburn</content> <!--Hair color-->
+	<content contentuid="h51738c72gf6c3g4479g8a7egd456c33f0b11" version="1">ASTRL DBL Classic Auburn</content> <!--Hair color-->
+	<content contentuid="h828f341dg43beg431bg85f8g3356c8b37ea6" version="1">ASTRL Classic Auburn</content> <!--Highlights & Greying-->
+
+	<content contentuid="hb4a0358fgd692g499eg925bg44f2e8cdd67b" version="1">ASTRL Medium Auburn</content> <!--Hair color-->
+	<content contentuid="h509e84e1ga156g4005g8f6fg93b0c298a50a" version="1">ASTRL DB Medium Auburn</content> <!--Hair color-->
+	<content contentuid="h1eeb0e2cg6b2dg4584g8380g929564ff7c85" version="1">ASTRL DL Medium Auburn</content> <!--Hair color-->
+	<content contentuid="hd95d6a60gacdcg4eaegaf74g4ee70f037db8" version="1">ASTRL DBL Medium Auburn</content> <!--Hair color-->
+
+	<content contentuid="he72cbf93g6dc2g4399gbac1gfce01e9dc6c4" version="1">ASTRL Deep Auburn</content> <!--Hair color-->
+	<content contentuid="hb796a807gddf5g446bg8f3fg64da9d25ee5d" version="1">ASTRL DB Deep Auburn</content> <!--Hair color-->
+	<content contentuid="habfe541bg0234g4fffg8cfdge1f883006224" version="1">ASTRL DL Deep Auburn</content> <!--Hair color-->
+	<content contentuid="hdab74332gf3e2g4a92g8964gc34f038b9601" version="1">ASTRL DBL Deep Auburn</content> <!--Hair color-->
+	<content contentuid="h0a89684eg1ef5g4a67ga9bbg9cc261d2c83e" version="1">ASTRL Deep Auburn</content> <!--Highlights & Greying-->
+
+	<content contentuid="h58d292c7ge0f7g4d6agb24cg9e3778a0f68b" version="1">ASTRL Vivid Auburn</content> <!--Hair color-->
+	<content contentuid="hbf317b4bg3728g4354g8eddgf136d3dcadac" version="1">ASTRL DB Vivid Auburn</content> <!--Hair color-->
+	<content contentuid="h097e17c9g71c9g4acagbf62gb702b1f42ee9" version="1">ASTRL DL Vivid Auburn</content> <!--Hair color-->
+	<content contentuid="h3e8040fdga50eg4dccgbea9g5080052fe262" version="1">ASTRL DBL Vivid Auburn</content> <!--Hair color-->
+
+	<content contentuid="h069a3003gbe31g4482ga4d0g7b482f0f9fa4" version="1">ASTRL Rich Auburn</content> <!--Hair color-->
+	<content contentuid="h726e0dd9g1aabg41b3gbf5bgcef3c8c86c0e" version="1">ASTRL DB Rich Auburn</content> <!--Hair color-->
+	<content contentuid="hdc1e7cacg86e2g4de4gaf64g4114b0b933af" version="1">ASTRL DL Rich Auburn</content> <!--Hair color-->
+	<content contentuid="h89084536gfedfg4180g9f36gac78c6b6bbf1" version="1">ASTRL DBL Rich Auburn</content> <!--Hair color-->
+	<content contentuid="hc2cf7cb9g0f15g443bg9883gfc3ec36289e9" version="1">ASTRL Rich Auburn</content> <!--Highlights & Greying-->
+
+	<content contentuid="h945d39ebg74e2g45b6gb3feg21480481d01c" version="1">ASTRL Fiery Copper</content> <!--Hair color-->
+	<content contentuid="h776ebdd2gfed0g4dbbg940bg51917c6ae008" version="1">ASTRL DB Fiery Copper</content> <!--Hair color-->
+	<content contentuid="h734eafe7gb83cg459dg8a74g40fc9e6ad9b8" version="1">ASTRL DL Fiery Copper</content> <!--Hair color-->
+	<content contentuid="h59745703g5d8ag4785g8ab4g0c22784d88dc" version="1">ASTRL DBL Fiery Copper</content> <!--Hair color-->
+	<content contentuid="h2bb07c47g6ca1g45c4ga3e9gdca3761deafe" version="1">ASTRL Fiery Copper</content> <!--Highlights & Greying-->
+
+	<content contentuid="ha893c378g8455g4d4agb115g96d6344349f4" version="1">ASTRL Vibrant Copper</content> <!--Hair color-->
+	<content contentuid="hc7f0acd6g5be9g4df8g906dge808b4172966" version="1">ASTRL DB Vibrant Copper</content> <!--Hair color-->
+	<content contentuid="h3e00beccgf388g4358gaf7ag0fbb1b1ee80e" version="1">ASTRL DL Vibrant Copper</content> <!--Hair color-->
+	<content contentuid="h942c2b6fg6d2dg4903g81a3gb6df69ed060e" version="1">ASTRL DBL Vibrant Copper</content> <!--Hair color-->
+	<content contentuid="h725a0a3dgd4f1g414fg9c76g03e05477e00a" version="1">ASTRL Vibrant Copper</content> <!--Highlights & Greying-->
+
+	<content contentuid="h54cd4a8bgd885g48dagaaa6g2b5c50d9e789" version="1">ASTRL Vivid Copper</content> <!--Hair color-->
+	<content contentuid="hab159871g8570g4687gbcbfg6e27317ae4d7" version="1">ASTRL DB Vivid Copper</content> <!--Hair color-->
+	<content contentuid="h44e471edg56e6g4260g8c3eg5c192fe733e4" version="1">ASTRL DL Vivid Copper</content> <!--Hair color-->
+	<content contentuid="h9b9d14e5g0996g45d0ga7a2g4fd9284bc0da" version="1">ASTRL DBL Vivid Copper</content> <!--Hair color-->
+
+	<content contentuid="h675610beg15d0g4224g89fagcb1e464ee270" version="1">ASTRL Nougat</content> <!--Hair color-->
+	<content contentuid="hebcae18ag16a2g40ecg83fcg263f89f2ac09" version="1">ASTRL DB Nougat</content> <!--Hair color-->
+	<content contentuid="hf917834cgf24cg4d6fgad69g9aa215b3647b" version="1">ASTRL DL Nougat</content> <!--Hair color-->
+	<content contentuid="h02d6f3b7g48fdg4dedg9ff5g36ec1e5b0b66" version="1">ASTRL DBL Nougat</content> <!--Hair color-->
+
+	<content contentuid="h65fc8816g77f1g4c66gbe3ag89a5f8912cb5" version="1">ASTRL Praline</content> <!--Hair color-->
+	<content contentuid="h5b242e80gbd36g48a1ga189gbdf8b000fb2f" version="1">ASTRL DB Praline</content> <!--Hair color-->
+	<content contentuid="hff3ec4e2gd24ag4884gaedagea6b7280b7d6" version="1">ASTRL DL Praline</content> <!--Hair color-->
+	<content contentuid="h6139873cgafc1g44ffg964egf10bdcabf42e" version="1">ASTRL DBL Praline</content> <!--Hair color-->
+
+	<content contentuid="h025cb8bag15e5g44b5gaac0g9d86285955e4" version="1">ASTRL Milk Chocolate</content> <!--Hair color-->
+	<content contentuid="hb7d1d98ag5b2fg4eb6g82ceg2e4bf9798b58" version="1">ASTRL DB Milk Chocolate</content> <!--Hair color-->
+	<content contentuid="ha454ede9g6b65g4b55g8bbag590ebb79faa3" version="1">ASTRL DL Milk Chocolate</content> <!--Hair color-->
+	<content contentuid="hcc7d24dfg16a4g4665gb8aag4908708ca3a3" version="1">ASTRL DBL Milk Chocolate</content> <!--Hair color-->
+
+	<content contentuid="h8d4376f1g112fg448eg8f41gf84d01d9cd5b" version="1">ASTRL Semi-Sweet Chocolate</content> <!--Hair color-->
+	<content contentuid="hb47ea184g06abg4004gbf3fg76b6583e6895" version="1">ASTRL DB Semi-Sweet Chocolate</content> <!--Hair color-->
+	<content contentuid="hf3febbe0g9c07g4b30gb7b6gf0587f9b5f31" version="1">ASTRL DL Semi-Sweet Chocolate</content> <!--Hair color-->
+	<content contentuid="h9fb5fbe8gc78fg4686gba46g42b0a40c9c70" version="1">ASTRL DBL Semi-Sweet Chocolate</content> <!--Hair color-->
+
+	<content contentuid="hcd6701d2gb7f3g4a8cg9f32gdc388b70b4e2" version="1">ASTRL Bittersweet Chocolate</content> <!--Hair color-->
+	<content contentuid="h1dc1e7d5gd559g4ef2g91f9g7c9bcfa5f675" version="1">ASTRL DB Bittersweet Chocolate</content> <!--Hair color-->
+	<content contentuid="hed3e2a5cg093fg4b39g8d5dgc97805ebb3f4" version="1">ASTRL DL Bittersweet Chocolate</content> <!--Hair color-->
+	<content contentuid="h84cd3326gf97fg47f3gb803g9c0aec562f6f" version="1">ASTRL DBL Bittersweet Chocolate</content> <!--Hair color-->
+
+	<content contentuid="h06bc6103g08e8g4faeg8cc6g4a30a093b9da" version="1">ASTRL Dark Chocolate</content> <!--Hair color-->
+	<content contentuid="h6e25a03fg029bg470ega9d6g3b21c7052fed" version="1">ASTRL DB Dark Chocolate</content> <!--Hair color-->
+	<content contentuid="h96e6f744ge9f1g4534g9eb4gd8675e3b5f62" version="1">ASTRL DL Dark Chocolate</content> <!--Hair color-->
+	<content contentuid="ha253f8dcg4fadg49acgaf74gb5fdb06133e1" version="1">ASTRL DBL Dark Chocolate</content> <!--Hair color-->
+	<content contentuid="h5aefe023g0468g4509g9f39gc3c9a8c8d447" version="1">ASTRL Dark Chocolate</content> <!--Highlights & Greying-->
+
+	<content contentuid="ha930168cg1e71g45a9ga6a4g24920f26f473" version="1">ASTRL Sable</content> <!--Hair color-->
+	<content contentuid="h54e2ff7egcd16g4023g9eefg8480e77f269b" version="1">ASTRL DB Sable</content> <!--Hair color-->
+	<content contentuid="he7a29b2cg745fg4300g8e41g55840983f46f" version="1">ASTRL DL Sable</content> <!--Hair color-->
+	<content contentuid="h05943affge383g42fdg8e61gf2f5d4898c0c" version="1">ASTRL DBL Sable</content> <!--Hair color-->
+
+	<content contentuid="h7ad559f2g26feg4b54g85d4gd948c827fe1d" version="1">ASTRL Puppy Brown</content> <!--Hair color-->
+	<content contentuid="h0631e51cg23b0g4fa2g8a74g00620c1766e5" version="1">ASTRL DB Puppy Brown</content> <!--Hair color-->
+	<content contentuid="ha0fe7b8cg7b13g469fgbe0ag974b37a5893e" version="1">ASTRL DL Puppy Brown</content> <!--Hair color-->
+	<content contentuid="h05ce03e3g0530g49a6g8ec2gd9ee9c63e65d" version="1">ASTRL DBL Puppy Brown</content> <!--Hair color-->
+	<content contentuid="h2c43b2a8gd6b4g4781gb227g09a02a4cd48a" version="1">ASTRL Puppy Brown</content> <!--Highlights & Greying-->
+
+	<content contentuid="hdaddbba2ga0e6g4eb6gb2adg5fd8121aea74" version="1">ASTRL Brown Mauve</content> <!--Hair color-->
+	<content contentuid="hbfae181cg31dcg43fbg98c6g506db6b2e5ad" version="1">ASTRL DB Brown Mauve</content> <!--Hair color-->
+	<content contentuid="h453c7117g3aefg417dg9572gf82d3aba1320" version="1">ASTRL DL Brown Mauve</content> <!--Hair color-->
+	<content contentuid="h35aa6106gc0b3g46afg9e69g1b1a7d9ab351" version="1">ASTRL DBL Brown Mauve</content> <!--Hair color-->
+	<content contentuid="hbb01cf43g4639g446ag9d7ag87ea1212ec4f" version="1">ASTRL Brown Mauve</content> <!--Highlights & Greying-->
+
+	<content contentuid="h468b6cebg7b40g416bgae0eg3d027d0eba45" version="1">ASTRL Mushroom Brown</content> <!--Hair color-->
+	<content contentuid="hb7f80ddfgb4dfg45c9ga807ga1c112f28639" version="1">ASTRL DB Mushroom Brown</content> <!--Hair color-->
+	<content contentuid="h42b69fbage834g4804g8779g92b3f19a37ce" version="1">ASTRL DL Mushroom Brown</content> <!--Hair color-->
+	<content contentuid="h05a4df39g4737g4edega4f8g61cb04dcb864" version="1">ASTRL DBL Mushroom Brown</content> <!--Hair color-->
+	<content contentuid="haaf8ed97g49bbg424cgb1cfgc91a20f15e8b" version="1">ASTRL Mushroom Brown</content> <!--Highlights & Greying-->
+
+	<content contentuid="hff721157g0a16457de719ba1c0a8fg77g88b" version="1">ASTRL Soft Honey</content> <!--Hair color-->
+	<content contentuid="hcd1gbf7932febcdge008ccg18cab5aa211e0" version="1">ASTRL DB Soft Honey</content> <!--Hair color-->
+	<content contentuid="h69f4c2fb43a179a48f461a131349311f4gf3" version="1">ASTRL DL Soft Honey</content> <!--Hair color-->
+	<content contentuid="hafgb8a9gf1d096222ced6a67f5fc41d90199" version="1">ASTRL DBL Soft Honey</content> <!--Hair color-->
+
+	<content contentuid="ha0bc4c71ab4168605951a7gg746d6d56fde6" version="1">ASTRL Whipped Honey</content> <!--Hair color-->
+	<content contentuid="ha7c8aa823a3f4fbeagcg7e15efb8d8853231" version="1">ASTRL DB Whipped Honey</content> <!--Hair color-->
+	<content contentuid="hb24115gcfefg9531d76471f9c7e1gc475840" version="1">ASTRL DL Whipped Honey</content> <!--Hair color-->
+	<content contentuid="h5827ece37467047b71fa96e3feee6ga7de0d" version="1">ASTRL DBL Whipped Honey</content> <!--Hair color-->
+
+	<content contentuid="hed5cd1332863a2ga1ae492bda02a97415d69" version="1">ASTRL Light Honey</content> <!--Hair color-->
+	<content contentuid="hd1e69b8014b8f2f72a2212432e3feeg31ed0" version="1">ASTRL DB Light Honey</content> <!--Hair color-->
+	<content contentuid="h3956bf7b0517c30gbff19bf20714e0e846d1" version="1">ASTRL DL Light Honey</content> <!--Hair color-->
+	<content contentuid="h829b87f3fe3bc2g681b77ed3ba9c0885daeg" version="1">ASTRL DBL Light Honey</content> <!--Hair color-->
+
+	<content contentuid="h582g475ga3e95gc7g7dcbac0g3d8ef61600c" version="1">ASTRL Medium Honey</content> <!--Hair color-->
+	<content contentuid="h02e4d8594fb4edb6ga4f08225bb34f4dagc7" version="1">ASTRL DB Medium Honey</content> <!--Hair color-->
+	<content contentuid="hb2b760b859g52b5befg39156f24c4549d1ff" version="1">ASTRL DL Medium Honey</content> <!--Hair color-->
+	<content contentuid="heg2f651d1ee5f85gdf00f6478dd6gc09f836" version="1">ASTRL DBL Medium Honey</content> <!--Hair color-->
+
+	<content contentuid="hfba2d15f192g219cfbeb6gffc974d7262a39" version="1">ASTRL Rich Honey</content> <!--Hair color-->
+	<content contentuid="h23ba0513e7835abgedc3bg7cf896ae3b97gf" version="1">ASTRL DB Rich Honey</content> <!--Hair color-->
+	<content contentuid="h32e3186bed723c96a39661g4fc2df361a80d" version="1">ASTRL DL Rich Honey</content> <!--Hair color-->
+	<content contentuid="hd9a1ffg7d4556gc332dd16gg8b8c093d290e" version="1">ASTRL DBL Rich Honey</content> <!--Hair color-->
+
+	<content contentuid="hf913d41agc970g4914g8a93gc7e9a0936ff8" version="1">ASTRL Spicy Pepper</content> <!--Hair color-->
+	<content contentuid="h4eeea760gf84eg41a9ga99dg18daa2566c6f" version="1">ASTRL DB Spicy Pepper</content> <!--Hair color-->
+	<content contentuid="h8cace4acg8829g40c6g9b86g9341023ff859" version="1">ASTRL DL Spicy Pepper</content> <!--Hair color-->
+	<content contentuid="h702d3a76g2cdfg4133g8f5bg8871485e7306" version="1">ASTRL DBL Spicy Pepper</content> <!--Hair color-->
+	<content contentuid="h5d1d573fgbcc5g4649gadf0ga942a43c8a1d" version="1">ASTRL Spicy Pepper</content> <!--Highlights & Greying-->
+
+	<content contentuid="h5c6ege45acc883dface9d86gg3gce44ge3ea" version="1">ASTRL Chipotle</content> <!--Hair color-->
+	<content contentuid="h7f28163d385233d7bf8932d0g35b7203d63e" version="1">ASTRL DB Chipotle</content> <!--Hair color-->
+	<content contentuid="h4c089a8f1bcg6ef49347e7f67ab9ff80d26d" version="1">ASTRL DL Chipotle</content> <!--Hair color-->
+	<content contentuid="he7gf6a519396ge7d846698a3d5g973728d6a" version="1">ASTRL DBL Chipotle</content> <!--Hair color-->
+
+	<content contentuid="hg61759965258e8df9400e5d1b8b118a3gg08" version="1">ASTRL Burgundy</content> <!--Hair color-->
+	<content contentuid="ha1b86d749abe53g584bde934dac0496baf3g" version="1">ASTRL DB Burgundy</content> <!--Hair color-->
+	<content contentuid="he1f6783g62384a9d289aa45e58g5d0ba39de" version="1">ASTRL DL Burgundy</content> <!--Hair color-->
+	<content contentuid="h62820fc820738d55af23d21e9abd5g991554" version="1">ASTRL DBL Burgundy</content> <!--Hair color-->
+
+	<content contentuid="h4b93a026gaed1g4453gaab4g92fe5f3dbfaf" version="1">ASTRL Oxblood</content> <!--Hair color-->
+	<content contentuid="h35ad52d0gdaeeg47cag8717gfe1e2ecd3e26" version="1">ASTRL DB Oxblood</content> <!--Hair color-->
+	<content contentuid="h6c80e02cg0859g486fg9f3fg7700d6201315" version="1">ASTRL DL Oxblood</content> <!--Hair color-->
+	<content contentuid="hf1ec8025g8971g4355gb71bg970dbf764a0f" version="1">ASTRL DBL Oxblood</content> <!--Hair color-->
+	<content contentuid="h4c0e2bc6g7e3cg4096gae5dg82d5d88278d9" version="1">ASTRL Oxblood</content> <!--Highlights & Greying-->
+
+	<content contentuid="hcb76d2g2a04bbeab1fcc93eg45e21f476084" version="1">ASTRL Salmonid</content> <!--Hair color-->
+	<content contentuid="h64061gcc02312352035fgde630268a820f96" version="1">ASTRL DB Salmonid</content> <!--Hair color-->
+	<content contentuid="h3f76a8833bc3175db39bede5f487a0f581c7" version="1">ASTRL DL Salmonid</content> <!--Hair color-->
+	<content contentuid="h5fe572ga201180g0f7ec478a0ce82eef83ag" version="1">ASTRL DBL Salmonid</content> <!--Hair color-->
+
+	<content contentuid="hd920f9ecg1850g4056g812bg03bcb24dbef3" version="1">ASTRL Raw Salmon</content> <!--Hair color-->
+	<content contentuid="hc77213f5g4764g48a1gae20g1a2556f6bf91" version="1">ASTRL DB Raw Salmon</content> <!--Hair color-->
+	<content contentuid="h79b90cbbg7ec8g456bgb468g83d6b7a13ade" version="1">ASTRL DL Raw Salmon</content> <!--Hair color-->
+	<content contentuid="h07abef76g2468g4aa7g8046g0271074517fb" version="1">ASTRL DBL Raw Salmon</content> <!--Hair color-->
+	<content contentuid="h79f26ea7g64d3g40bfga27ag407f26fcd95c" version="1">ASTRL Raw Salmon</content> <!--Highlights & Greying-->
+
+	<content contentuid="hgc0a7ecg0a8g335e4g9293gfb90794a894d5" version="1">ASTRL Tangerine</content> <!--Hair color-->
+	<content contentuid="hfa13d4f7b2980dbabdc1f8cgda461834f654" version="1">ASTRL DB Tangerine</content> <!--Hair color-->
+	<content contentuid="ha77634445e571b9520db526d1a442ee93f8f" version="1">ASTRL DL Tangerine</content> <!--Hair color-->
+	<content contentuid="hge24eb63890557588geca441907305e825f0" version="1">ASTRL DBL Tangerine</content> <!--Hair color-->
+
+	<content contentuid="ha30c53f4g8bc9g4490g8b16ga4256e91d2ed" version="1">ASTRL Aflame</content> <!--Hair color-->
+	<content contentuid="h3a357292g61dcg4741g8f36ge12f1be0e0ae" version="1">ASTRL DB Aflame</content> <!--Hair color-->
+	<content contentuid="h2d831792gdeecg4ed1g9526g0558d8141778" version="1">ASTRL DL Aflame</content> <!--Hair color-->
+	<content contentuid="h7166a809gafc5g495ag882fg5bfe717083b6" version="1">ASTRL DBL Aflame</content> <!--Hair color-->
+	<content contentuid="h4fbca53fg0d70g4c4bgabbfg16048c4dadb1" version="1">ASTRL Aflame</content> <!--Highlights & Greying-->
+
+	<content contentuid="hcc4a522dgba4bg426cg9581ga5c076cc4e8a" version="1">ASTRL Sunflower</content> <!--Hair color-->
+	<content contentuid="h53f691c5ga5f1g4b49g8a4dg893b5f38a847" version="1">ASTRL DB Sunflower</content> <!--Hair color-->
+	<content contentuid="hff106fd1ga4a7g4fbfg930bg53589189daf8" version="1">ASTRL DL Sunflower</content> <!--Hair color-->
+	<content contentuid="h3d498a40ge7e5g48cdg9402g0cb236836d57" version="1">ASTRL DBL Sunflower</content> <!--Hair color-->
+	<content contentuid="h7a1e1258gfd57g4d04gaf0agdc7ee2768914" version="1">ASTRL Sunflower</content> <!--Highlights & Greying-->
+
+	<content contentuid="hd35a745ag7f61g45f6gb9f9g99415d04d473" version="1">ASTRL Mustard Yellow</content> <!--Hair color-->
+	<content contentuid="hd4fd04dfg342cg41a3g8439gb212e4c2bf56" version="1">ASTRL DB Mustard Yellow</content> <!--Hair color-->
+	<content contentuid="he5aa22ccg2e17g4fefgaee9gd6dff1911cd7" version="1">ASTRL DL Mustard Yellow</content> <!--Hair color-->
+	<content contentuid="h13a3baa2gf41cg40a5g9a5dgac522d7da954" version="1">ASTRL DBL Mustard Yellow</content> <!--Hair color-->
+	<content contentuid="h4ca03bf8ga70fg4b6dgbecbg502ea3b08410" version="1">ASTRL Mustard Yellow</content> <!--Highlights & Greying-->
+
+	<content contentuid="he7e9edc5gc1e2g43d3g9dd0g1504e0260f6b" version="1">ASTRL Margarine</content> <!--Hair color-->
+	<content contentuid="h461cc40eg7c59g4d87g824cg6849944ded62" version="1">ASTRL DB Margarine</content> <!--Hair color-->
+	<content contentuid="h9b602e64g4bc0g4a89gba29gf5b0e9ad7c29" version="1">ASTRL DL Margarine</content> <!--Hair color-->
+	<content contentuid="h668dd61cge173g4074gb7edg069b4f1443a3" version="1">ASTRL DBL Margarine</content> <!--Hair color-->
+	<content contentuid="hb6587b08g916ag41bdga5f8g901633377bb3" version="1">ASTRL Margarine</content> <!--Highlights & Greying-->
+
+	<content contentuid="h0c9abbd5gcfb9g4359g9da8g894aad2cd896" version="1">ASTRL Lemon Yellow</content> <!--Hair color-->
+	<content contentuid="hbcc6ce8eg8aebg42fbgbc53g11becf1ab6e2" version="1">ASTRL DB Lemon Yellow</content> <!--Hair color-->
+	<content contentuid="h2c7dd6cag78e9g4a15ga932gbacf2eecac40" version="1">ASTRL DL Lemon Yellow</content> <!--Hair color-->
+	<content contentuid="he51aedcfga9bbg4644ga3c6g11a306080bb4" version="1">ASTRL DBL Lemon Yellow</content> <!--Hair color-->
+	<content contentuid="h81d03d65g9104g4f04gb74bgcdfc5a3ba723" version="1">ASTRL Lemon Yellow</content> <!--Highlights & Greying-->
+
+	<content contentuid="hb15acg0d2e1ef4e512ab54cb05ea81fgf7c8" version="1">ASTRL Lime Juice</content> <!--Hair color-->
+	<content contentuid="h1d18a8cfg2970b1916c16e31g35ac6e0gdb5" version="1">ASTRL DB Lime Juice</content> <!--Hair color-->
+	<content contentuid="h262610f92ca329bb2df04ce9c51000038d6c" version="1">ASTRL DL Lime Juice</content> <!--Hair color-->
+	<content contentuid="hc73ca5609900676fdaeg6c959g0a6a7e8gcb" version="1">ASTRL DBL Lime Juice</content> <!--Hair color-->
+
+	<content contentuid="h5ee8fa3g8ge62919d965bb5a88b2efce6e9c" version="1">ASTRL Acid</content> <!--Hair color-->
+	<content contentuid="h8844f68e54984g7b8g2118fdd0ea4gad18d5" version="1">ASTRL DB Acid</content> <!--Hair color-->
+	<content contentuid="h27810f263f5c894bb5493f2f5b8507f40361" version="1">ASTRL DL Acid</content> <!--Hair color-->
+	<content contentuid="hf21082bg42ad9g9ef9650754c5833eed3f1b" version="1">ASTRL DBL Acid</content> <!--Hair color-->
+
+	<content contentuid="h0edc6cedb2e367754098ga1f56ce6e836f73" version="1">ASTRL Pickle</content> <!--Hair color-->
+	<content contentuid="h0g7ab8863ab86f8d5cf15ecbc2cb1cf75fb8" version="1">ASTRL DB Pickle</content> <!--Hair color-->
+	<content contentuid="hag59054d472g1dffa76dg70daebd422a79gd" version="1">ASTRL DL Pickle</content> <!--Hair color-->
+	<content contentuid="h40gc0c8g3dbf7a41346adg735025851b2c93" version="1">ASTRL DBL Pickle</content> <!--Hair color-->
+
+	<content contentuid="hccabf566g2d91g4b70g8aecg6d6ff8d39474" version="1">ASTRL Chartreuse</content> <!--Hair color-->
+	<content contentuid="hf7def908g6cabg4d92g9627gc6f99e0e9b77" version="1">ASTRL DB Chartreuse</content> <!--Hair color-->
+	<content contentuid="h3d43b9e8g8dabg49e8g812ag4bfddb6e84e1" version="1">ASTRL DL Chartreuse</content> <!--Hair color-->
+	<content contentuid="h83080b8age870g4d71g8ef4g9bce0f368e6c" version="1">ASTRL DBL Chartreuse</content> <!--Hair color-->
+	<content contentuid="hc8127f50ge2eeg429cg9bd9g3570b8648a5a" version="1">ASTRL Chartreuse</content> <!--Highlights & Greying-->
+
+	<content contentuid="h4750b512gcdf2g4d9eg99c2gdde526254ee5" version="1">ASTRL Sour Green</content> <!--Hair color-->
+	<content contentuid="h8d997c80gb1ceg4b7bgaf39ge76bdd3d776f" version="1">ASTRL DB Sour Green</content> <!--Hair color-->
+	<content contentuid="hb0380e5bg201fg4c69g8a3dg4e6f2cdb323a" version="1">ASTRL DL Sour Green</content> <!--Hair color-->
+	<content contentuid="hc67b0168ged57g4d00g9947gc1649acf5eff" version="1">ASTRL DBL Sour Green</content> <!--Hair color-->
+	<content contentuid="h505f5d4agd620g4befgaecag43fddc39610a" version="1">ASTRL Sour Green</content> <!--Highlights & Greying-->
+
+	<content contentuid="h140b872cgf6b5g44fcg8c5bg58b003b4238a" version="1">ASTRL Frog Green</content> <!--Hair color-->
+	<content contentuid="h1dde12abgb565g4257gadd1gc9832e08313d" version="1">ASTRL DB Frog Green</content> <!--Hair color-->
+	<content contentuid="h6fb5eaeag4086g461bg9853g0e691233157b" version="1">ASTRL DL Frog Green</content> <!--Hair color-->
+	<content contentuid="h4bf0eb4cga19eg44fega886g3aaf7fee5f66" version="1">ASTRL DBL Frog Green</content> <!--Hair color-->
+	<content contentuid="ha763593bg16e5g465cgadfag72074f961163" version="1">ASTRL Frog Green</content> <!--Highlights & Greying-->
+
+	<content contentuid="heda1da4dgaf53g4d78g88e5g7c9d594570e6" version="1">ASTRL Olive Green</content> <!--Hair color-->
+	<content contentuid="h7bd631ebg4211g4db1g8781g4bd472330556" version="1">ASTRL DB Olive Green</content> <!--Hair color-->
+	<content contentuid="hf972fd49g4b4fg4686g8447gb19f5a783e59" version="1">ASTRL DL Olive Green</content> <!--Hair color-->
+	<content contentuid="hf966bc24g31a3g4b05gae84gfd69ef2a8861" version="1">ASTRL DBL Olive Green</content> <!--Hair color-->
+	<content contentuid="h0c7826c5g109ag4a93g9886gcadd7c54697d" version="1">ASTRL Olive Green</content> <!--Highlights & Greying-->
+
+	<content contentuid="h91438cf6g8eb8g4394g89b3g7fe3c83d0f77" version="1">ASTRL Swamp</content> <!--Hair color-->
+	<content contentuid="ha8b96388gf4e4g489bg8f01g6b3211a0b611" version="1">ASTRL DB Swamp</content> <!--Hair color-->
+	<content contentuid="h89a1ca18g7653g4662g9da8gd42d8af56811" version="1">ASTRL DL Swamp</content> <!--Hair color-->
+	<content contentuid="h4e846d3bg942cg4d89g8fabg112734fd8ba7" version="1">ASTRL DBL Swamp</content> <!--Hair color-->
+	<content contentuid="hc547ed98g248ag4e37gb2b4g7f9743485ee7" version="1">ASTRL Swamp</content> <!--Highlights & Greying-->
+	
+	<content contentuid="ha237a52fg2697g49a4g8940g94c3f9b70839" version="1">ASTRL Sage Green</content> <!--Hair color-->
+	<content contentuid="h5a00fcf1gb2bbg498bg91b1g1bb64efb77ee" version="1">ASTRL DB Sage Green</content> <!--Hair color-->
+	<content contentuid="h3cbf7b0dg8759g472egaef8g8ac5277595a5" version="1">ASTRL DL Sage Green</content> <!--Hair color-->
+	<content contentuid="h7653fa18g6262g43f4g807cgc465960aec45" version="1">ASTRL DBL Sage Green</content> <!--Hair color-->
+	<content contentuid="h49b601e1g5a04g44d0g8ed0g39e3cf5893de" version="1">ASTRL Sage Green</content> <!--Highlights & Greying-->
+
+	<content contentuid="hff6aaa74g6e7bg4a17g9005g13c7c9daf3ba" version="1">ASTRL Undeath</content> <!--Hair color-->
+	<content contentuid="h136dc452ga3c0g4c62g955bg72a1fd1496b2" version="1">ASTRL DB Undeath</content> <!--Hair color-->
+	<content contentuid="h93e71664g5409g44f6gb0d4gc5dcbc74c8d3" version="1">ASTRL DL Undeath</content> <!--Hair color-->
+	<content contentuid="h65e8a655g165dg4d6bg892dgc540cbff6e57" version="1">ASTRL DBL Undeath</content> <!--Hair color-->
+	<content contentuid="hf6ef0a65g03e3g4929g9048g0c8dd7c55c0f" version="1">ASTRL Undeath</content> <!--Highlights & Greying-->
+
+	<content contentuid="h289c6b3bga18dg470ag99c4g9f615a29729c" version="1">ASTRL Forest Green</content> <!--Hair color-->
+	<content contentuid="h6f06bb3egb5bfg46caga304gfb979d174e7d" version="1">ASTRL DB Forest Green</content> <!--Hair color-->
+	<content contentuid="hb060ca0fgea16g4482g9e0bg645cf031e83e" version="1">ASTRL DL Forest Green</content> <!--Hair color-->
+	<content contentuid="h7f587df5gbb6dg4007g8887gc340424e3c00" version="1">ASTRL DBL Forest Green</content> <!--Hair color-->
+	<content contentuid="hfed057ccgc818g47f4g8a0eg76c99678de5f" version="1">ASTRL Forest Green</content> <!--Highlights & Greying-->
+
+	<content contentuid="h2100d1abg1999g45afgb556g94a820eb3b0b" version="1">ASTRL Deep Sea</content> <!--Hair color-->
+	<content contentuid="h7d32bfe8gf320g4a33ga5cfg95a70968e46e" version="1">ASTRL DB Deep Sea</content> <!--Hair color-->
+	<content contentuid="h409996a1gce6dg4197g8f60gb213b0abf8eb" version="1">ASTRL DL Deep Sea</content> <!--Hair color-->
+	<content contentuid="had3407acgef19g4bbbgbcebgefff4320501d" version="1">ASTRL DBL Deep Sea</content> <!--Hair color-->
+	<content contentuid="h618a558bg19c3g4e69g9b22g66d480fb0855" version="1">ASTRL Deep Sea</content> <!--Highlights & Greying-->
+
+	<content contentuid="hf1ffa7d1ae3fe386bga6g5gd260bf857ege8" version="1">ASTRL Mermaid</content> <!--Hair color-->
+	<content contentuid="h417gd8ea44779dg4425eff3a06980447dfbc" version="1">ASTRL DB Mermaid</content> <!--Hair color-->
+	<content contentuid="h79e40df5e6b2f7c1gd81226bgffe505b12f4" version="1">ASTRL DL Mermaid</content> <!--Hair color-->
+	<content contentuid="h35f459e04d945995106g8567ec2c0geed2b9" version="1">ASTRL DBL Mermaid</content> <!--Hair color-->
+
+	<content contentuid="h02f0dg2f1cfg9e86e046736988f58eb83b3a" version="1">ASTRL Phthalo</content> <!--Hair color-->
+	<content contentuid="hc39c411bga6396ccfe456ad325ac7999d1c4" version="1">ASTRL DB Phthalo</content> <!--Hair color-->
+	<content contentuid="h86a3323g3g90f31c6168de3043033abcd64g" version="1">ASTRL DL Phthalo</content> <!--Hair color-->
+	<content contentuid="hcd3b14a4b5g4a5648g81fdb63dca53a51956" version="1">ASTRL DBL Phthalo</content> <!--Hair color-->
+
+	<content contentuid="h05035bd162e0ec79f0d5g891b1g9c01f7bdg" version="1">ASTRL Seawater</content> <!--Hair color-->
+	<content contentuid="h905gb9e7093fe167g51b905gg155b3e47106" version="1">ASTRL DB Seawater</content> <!--Hair color-->
+	<content contentuid="he27fcc887a36g20514f59bc0eaa40f1f4c9b" version="1">ASTRL DL Seawater</content> <!--Hair color-->
+	<content contentuid="h64bg4de1fc1d264eb2035abc960cfc63f927" version="1">ASTRL DBL Seawater</content> <!--Hair color-->
+
+	<content contentuid="h64de8e499594d5114f67dfa4e4g22gd5488b" version="1">ASTRL Waves</content> <!--Hair color-->
+	<content contentuid="h5b524aa86005c02c74fgb18a4fbe11d8g0e3" version="1">ASTRL DB Waves</content> <!--Hair color-->
+	<content contentuid="hce85d2gb8g98c3aa80d43034202ffee02be2" version="1">ASTRL DL Waves</content> <!--Hair color-->
+	<content contentuid="h2263g9d98e1975778b16568g2ea63g90820e" version="1">ASTRL DBL Waves</content> <!--Hair color-->
+
+	<content contentuid="h53592522g5d6ag4cb5ga3e0gfde92367ffac" version="1">ASTRL Deep Ocean</content> <!--Hair color-->
+	<content contentuid="hc5a5a01bg7ceeg41dagba14gc738bc4c76c0" version="1">ASTRL DB Deep Ocean</content> <!--Hair color-->
+	<content contentuid="h9d4b2011g87a1g498agae07gab2c2385b7ed" version="1">ASTRL DL Deep Ocean</content> <!--Hair color-->
+	<content contentuid="hdcdeb2aag160ag4287gbc08gb00472f9b4c4" version="1">ASTRL DBL Deep Ocean</content> <!--Hair color-->
+	<content contentuid="hcadaa2cbg2713g42d0gb78eg8cb4e4f2f0f8" version="1">ASTRL Deep Ocean</content> <!--Highlights & Greying-->
+
+	<content contentuid="hc1619501g40d8g4982g9640g3d717b91c973" version="1">ASTRL Sky Blue</content> <!--Hair color-->
+	<content contentuid="hd0597ea2g3a08g4552ga87bg3beed56beaed" version="1">ASTRL DB Sky Blue</content> <!--Hair color-->
+	<content contentuid="h6f0f632dg6176g457dgb960ga122b391f8d2" version="1">ASTRL DL Sky Blue</content> <!--Hair color-->
+	<content contentuid="hb2b240e0g8a35g4af9g98eagdb65a03f21d1" version="1">ASTRL DBL Sky Blue</content> <!--Hair color-->
+	<content contentuid="he99f7abfg0916g41cfg9327g419545eb19c3" version="1">ASTRL Sky Blue</content> <!--Highlights & Greying-->
+
+	<content contentuid="h9cf5b711g570dg4327g82cfgaa4bc083b346" version="1">ASTRL Icicle</content> <!--Hair color-->
+	<content contentuid="hf7db8a8cg07f2g4bfcgb342g5e7a06bceb6e" version="1">ASTRL DB Icicle</content> <!--Hair color-->
+	<content contentuid="ha253c4b5g8ba7g4958g9569gd816428855a3" version="1">ASTRL DL Icicle</content> <!--Hair color-->
+	<content contentuid="hec899bcdgf1d3g4c3ega941g98c28c0afb4e" version="1">ASTRL DBL Icicle</content> <!--Hair color-->
+	<content contentuid="h79fe3aacga9d5g4a52gbb94g61c31eb42f59" version="1">ASTRL Icicle</content> <!--Highlights & Greying-->
+
+	<content contentuid="hfb5ac3a2g50e1g4474gbd8dgc64201edce6b" version="1">ASTRL Tadpole</content> <!--Hair color-->
+	<content contentuid="h4bbfd9b6g91afg4c76ga908g32292c41f6b2" version="1">ASTRL DB Tadpole</content> <!--Hair color-->
+	<content contentuid="h21a713e1g17bag454bgbc4cg06b8f4806bbc" version="1">ASTRL DL Tadpole</content> <!--Hair color-->
+	<content contentuid="hfba6e078g3ebcg44c8ga5f0g4d7912f6ddd5" version="1">ASTRL DBL Tadpole</content> <!--Hair color-->
+	<content contentuid="hc2b7a89cgf94ag4015ga291g6cd53a9e0663" version="1">ASTRL Tadpole</content> <!--Highlights & Greying-->
+
+	<content contentuid="h99164e2dg40c0g4d04ga14dg75637ef8f594" version="1">ASTRL Mindflayer</content> <!--Hair color-->
+	<content contentuid="h839e3131gb0dag4a8bgbc12g61424da1fc69" version="1">ASTRL DB Mindflayer</content> <!--Hair color-->
+	<content contentuid="h145e8635ga78fg492ag9a10g7b602a0e99a0" version="1">ASTRL DL Mindflayer</content> <!--Hair color-->
+	<content contentuid="h605baf6bg9772g4092g9292g735193c4da42" version="1">ASTRL DBL Mindflayer</content> <!--Hair color-->
+	<content contentuid="h189aa9ceg632bg45cbg8277gd9c22db29dd4" version="1">ASTRL Mindflayer</content> <!--Highlights & Greying-->
+
+	<content contentuid="h9fbe8c88g1f5dg4026gb063g9c5720e7c159" version="1">ASTRL Tentacle</content> <!--Hair color-->
+	<content contentuid="h4ec13489g4eebg498ega7dagff04588ff12c" version="1">ASTRL DB Tentacle</content> <!--Hair color-->
+	<content contentuid="h9db9f75dg1424g453bg8feaga38ac5158baa" version="1">ASTRL DL Tentacle</content> <!--Hair color-->
+	<content contentuid="h61e2d1bdga3a8g4792gbf2bg74e467d4f0bb" version="1">ASTRL DBL Tentacle</content> <!--Hair color-->
+	<content contentuid="hf0d5e000g8067g480agbb17g77ce4ae8d654" version="1">ASTRL Tentacle</content> <!--Highlights & Greying-->
+
+	<content contentuid="hc5444aceg3342g4b06g8825g849bb9681d1e" version="1">ASTRL Aberration</content> <!--Hair color-->
+	<content contentuid="h01134bd8g68e7g428agbcd2g63483023ef58" version="1">ASTRL DB Aberration</content> <!--Hair color-->
+	<content contentuid="h58ea8d08g6af9g4387g9a9ag1964c4ade4c2" version="1">ASTRL DL Aberration</content> <!--Hair color-->
+	<content contentuid="hf30c65b5g9b9cg4dddg92a0g1999db2ac6b9" version="1">ASTRL DBL Aberration</content> <!--Hair color-->
+	<content contentuid="h5bbb0a7bg60e9g4f61g96b6g9c47a8c2b19f" version="1">ASTRL Aberration</content> <!--Highlights & Greying-->
+
+	<content contentuid="h95cbd900g80a2g4f41g8188g56d2833a0574" version="1">ASTRL Emperor</content> <!--Hair color-->
+	<content contentuid="h26bedfe6g7195g4b5cga96fg5fd18bf62553" version="1">ASTRL DB Emperor</content> <!--Hair color-->
+	<content contentuid="ha92d0089g4c29g413cg9b7agd06f88aa838e" version="1">ASTRL DL Emperor</content> <!--Hair color-->
+	<content contentuid="h7307696cg21d3g4362g836ag8eaa18991031" version="1">ASTRL DBL Emperor</content> <!--Hair color-->
+	<content contentuid="h3d111cf2g0d46g43bagba44ga6d304860b87" version="1">ASTRL Emperor</content> <!--Highlights & Greying-->
+
+	<content contentuid="h382fc894gbc8ccd363f09ga5ceae9a06f6e0" version="1">ASTRL Soft Hellfire</content> <!--Hair color-->
+	<content contentuid="ha004ff8gb55d07ed022gb5ea61c68da97188" version="1">ASTRL DB Soft Hellfire</content> <!--Hair color-->
+	<content contentuid="h3d5860369c3cc5e0c88306g935dc761b471g" version="1">ASTRL DL Soft Hellfire</content> <!--Hair color-->
+	<content contentuid="h3b395c628fgb3451d6f51ga7f366ea4gac35" version="1">ASTRL DBL Soft Hellfire</content> <!--Hair color-->
+
+	<content contentuid="h92d50986g28cag497cgaa16gaeff562b9157" version="1">ASTRL Hellfire</content> <!--Hair color-->
+	<content contentuid="h4d37b4dagcdf1g4f25gb417g2293ea70f699" version="1">ASTRL DB Hellfire</content> <!--Hair color-->
+	<content contentuid="hdaa79c31g4cebg492fg9a84g97a222657755" version="1">ASTRL DL Hellfire</content> <!--Hair color-->
+	<content contentuid="hb3af79e0g9f9ag4792ga5dcg82b89c5f1d20" version="1">ASTRL DBL Hellfire</content> <!--Hair color-->
+	<content contentuid="hc2660b35g38eag4772g8acag40fa58988bfb" version="1">ASTRL Hellfire</content> <!--Highlights & Greying-->
+
+	<content contentuid="h28843ff3g7db0g489ag8a57ga0e28c72e296" version="1">ASTRL Mauve</content> <!--Hair color-->
+	<content contentuid="h47599b94g30a6g4f1bgad92gecbcc809a6fe" version="1">ASTRL DB Mauve</content> <!--Hair color-->
+	<content contentuid="h2446df91g44efg4f4fg9622gc65ec63a514e" version="1">ASTRL DL Mauve</content> <!--Hair color-->
+	<content contentuid="hc3a4410agbd59g4dffg9744g9ac0e5a3bcea" version="1">ASTRL DBL Mauve</content> <!--Hair color-->
+	<content contentuid="h09aeed64gf574g4ebeg8b39g227c84885864" version="1">ASTRL Mauve</content> <!--Highlights & Greying-->
+
+	<content contentuid="hd8c03b1cg2411g4715ga0d0g09a5184f8d64" version="1">ASTRL Dusty Mauve</content> <!--Hair color-->
+	<content contentuid="h37d08733g4e75g4f70gb687g75e2ad02709a" version="1">ASTRL DB Dusty Mauve</content> <!--Hair color-->
+	<content contentuid="h6a2049acgef81g49e5g95aag0b1181cf2047" version="1">ASTRL DL Dusty Mauve</content> <!--Hair color-->
+	<content contentuid="h1d3ccdb8g97cfg4cb2ga608ga7979c2b69d5" version="1">ASTRL DBL Dusty Mauve</content> <!--Hair color-->
+	<content contentuid="h1d313e42g5456g4969gab51g904b81b166cd" version="1">ASTRL Dusty Mauve</content> <!--Highlights & Greying-->
+
+	<content contentuid="h4c919f3bge812g444aga318gf091737ff167" version="1">ASTRL Grape Jelly</content> <!--Hair color-->
+	<content contentuid="hae705c39g5a14g4f8cg94a2g7b2747118379" version="1">ASTRL DB Grape Jelly</content> <!--Hair color-->
+	<content contentuid="hd2f86e30g3652g4db2gac63gfad5b36c7c62" version="1">ASTRL DL Grape Jelly</content> <!--Hair color-->
+	<content contentuid="h20f4dde7g7ed6g4ec2ga9c8g9237d83be362" version="1">ASTRL DBL Grape Jelly</content> <!--Hair color-->
+	<content contentuid="h9de5d229g7974g4928g8eebg41d5beb2c8bf" version="1">ASTRL Grape Jelly</content> <!--Highlights & Greying-->
+
+	<content contentuid="h26g7e4f5ac44bg12e6dc82af4099a715533c" version="1">ASTRL Berry Juice</content> <!--Hair color-->
+	<content contentuid="h1cebg263a6b4ga24de81cf92726bdb391a2c" version="1">ASTRL DB Berry Juice</content> <!--Hair color-->
+	<content contentuid="h0d8724fa3f9a3df890eg17adbbb87b629a08" version="1">ASTRL DL Berry Juice</content> <!--Hair color-->
+	<content contentuid="hebd66982f5fce47a65faab89efee034b6c99" version="1">ASTRL DBL Berry Juice</content> <!--Hair color-->
+
+	<content contentuid="hd57d6206ged8ag4fa5g845ag08d43e936ff7" version="1">ASTRL Sweet Jam</content> <!--Hair color-->
+	<content contentuid="h9f933128gf383g440bg8e29gc22cccf40ce9" version="1">ASTRL DB Sweet Jam</content> <!--Hair color-->
+	<content contentuid="h031eb613g6734g401fg95bcgad2a347efa29" version="1">ASTRL DL Sweet Jam</content> <!--Hair color-->
+	<content contentuid="h78a35dd4g091ag41dag9346gf0345f784a63" version="1">ASTRL DBL Sweet Jam</content> <!--Hair color-->
+	<content contentuid="h1931417dg0b59g4b88g8b1dg648254d7f006" version="1">ASTRL Sweet Jam</content> <!--Highlights & Greying-->
+
+	<content contentuid="hc7214bddgd560g458eg8ddfg3517ff8d4742" version="1">ASTRL Classic Hot Pink</content> <!--Hair color-->
+	<content contentuid="h991afb95g65a4g45f2gb100g2b03804aedc1" version="1">ASTRL DB Classic Hot Pink</content> <!--Hair color-->
+	<content contentuid="h37d0debdg218dg46ffg9af1g56e8934baf36" version="1">ASTRL DL Classic Hot Pink</content> <!--Hair color-->
+	<content contentuid="h5d5540b3g3fccg424fgaf3cg17c2a0230b73" version="1">ASTRL DBL Classic Hot Pink</content> <!--Hair color-->
+	<content contentuid="h69a7fa98gc3f4g4084gac5ag307cd7ef88ae" version="1">ASTRL Classic Hot Pink</content> <!--Highlights & Greying-->
+
+	<content contentuid="hfb3d46ccg40edg46acga781g49c8131931dc" version="1">ASTRL Soft Hot Pink</content> <!--Hair color-->
+	<content contentuid="hf4fca8a4g0f4fg4ae5g8101g2c655b517ab4" version="1">ASTRL DB Soft Hot Pink</content> <!--Hair color-->
+	<content contentuid="h0ddeb4b3g0801g47cdg8a57gea0ff02fb6ef" version="1">ASTRL DL Soft Hot Pink</content> <!--Hair color-->
+	<content contentuid="h9c799273gf82eg4686g9425gbed6063348f2" version="1">ASTRL DBL Soft Hot Pink</content> <!--Hair color-->
+	<content contentuid="hc668eb06gefd8g4168g8961gc9865622933b" version="1">ASTRL Soft Hot Pink</content> <!--Highlights & Greying-->
+
+	<content contentuid="hb6771544g7d9dg4b9agb961g17a9fd81bc5f" version="1">ASTRL Cerise</content> <!--Hair color-->
+	<content contentuid="hfb26d276g2876g4680g8978g9fff70efacbe" version="1">ASTRL DB Cerise</content> <!--Hair color-->
+	<content contentuid="h5a8e8753g0205g488egbfcegd6450a4ea337" version="1">ASTRL DL Cerise</content> <!--Hair color-->
+	<content contentuid="h5731a5a6g9dedg405agadafg1b82d513da40" version="1">ASTRL DBL Cerise</content> <!--Hair color-->
+	<content contentuid="hdc261052gffcbg4428ga3aeg9094e8adc42d" version="1">ASTRL Cerise</content> <!--Highlights & Greying-->
+
+	<content contentuid="h6cag3990a53314d3f1g84b80f1c541812692" version="1">ASTRL Watermelon</content> <!--Hair color-->
+	<content contentuid="hbff3e0bge35176919baa90g620814b7ge2ab" version="1">ASTRL DB Watermelon</content> <!--Hair color-->
+	<content contentuid="h7g8547ddg1077187f6daa4g89860g0e8310e" version="1">ASTRL DL Watermelon</content> <!--Hair color-->
+	<content contentuid="h63d2f46geb75d665907050cd967dagd4e6cc" version="1">ASTRL DBL Watermelon</content> <!--Hair color-->
+
+	<content contentuid="hdc6bb38a1474cc0e66af1e5gg93g190ff389" version="1">ASTRL Barbie</content> <!--Hair color-->
+	<content contentuid="h12g1af406431d6aacdcd7f4bg964b30b40f2" version="1">ASTRL DB Barbie</content> <!--Hair color-->
+	<content contentuid="he552a2d597gdd1273gbe39d8adc1c3001g06" version="1">ASTRL DL Barbie</content> <!--Hair color-->
+	<content contentuid="h20306b890gefe09g3aggc712c271a97d7abd" version="1">ASTRL DBL Barbie</content> <!--Hair color-->
+
+	<content contentuid="h6e447d8fg64c3g4407g99a5g09bfb9dd690b" version="1">ASTRL Pink Peppercorn</content> <!--Hair color-->
+	<content contentuid="h8a2f5fb7g44ccg403ega0d0gd1440a0ae9fd" version="1">ASTRL DB Pink Peppercorn</content> <!--Hair color-->
+	<content contentuid="h62ae9cf8g1e5cg4516gbffdge7859cc0edce" version="1">ASTRL DL Pink Peppercorn</content> <!--Hair color-->
+	<content contentuid="hd1a3fdfag5e05g40a8ga280gca5250243976" version="1">ASTRL DBL Pink Peppercorn</content> <!--Hair color-->
+	<content contentuid="ha483d8e0g9704g44fagb8efgff53727a6f74" version="1">ASTRL Pink Peppercorn</content> <!--Highlights & Greying-->
+
+	<content contentuid="hc23b9a75g0615g4368gb930gf7affa5c3fcd" version="1">ASTRL Pastel Yellow</content> <!--Hair color-->
+	<content contentuid="he9693eb4gbc04g405eg93acg42ebdc249d55" version="1">ASTRL DB Pastel Yellow</content> <!--Hair color-->
+	<content contentuid="h923af6a1ga13bg4f22ga987ge4c0d33d4c8a" version="1">ASTRL DL Pastel Yellow</content> <!--Hair color-->
+	<content contentuid="hf163b19dg558dg44f7g9c71g35541529a484" version="1">ASTRL DBL Pastel Yellow</content> <!--Hair color-->
+	<content contentuid="h4b90f35fg41a9g4c03gbcb3g8de9f18054f1" version="1">ASTRL Pastel Yellow</content> <!--Highlights & Greying-->
+
+	<content contentuid="h38729087d306792365c53728172c80c9b806" version="1">ASTRL Baby Yellow</content> <!--Hair color-->
+	<content contentuid="hfe48cg8fb9e871a97eb8894dg76bc851e62b" version="1">ASTRL DB Baby Yellow</content> <!--Hair color-->
+	<content contentuid="he01a8bcg0a087dg4g23a9e761a7af6235f38" version="1">ASTRL DL Baby Yellow</content> <!--Hair color-->
+	<content contentuid="h7b161gaafacec20e25209d87ddc94853f723" version="1">ASTRL DBL Baby Yellow</content> <!--Hair color-->
+
+	<content contentuid="h025a2fd4g3aafg499aga3eeg2cb7e5bd5db4" version="1">ASTRL Pastel Orange</content> <!--Hair color-->
+	<content contentuid="hccf24becgd111g4c0dga7f5g5623e463ce85" version="1">ASTRL DB Pastel Orange</content> <!--Hair color-->
+	<content contentuid="h93e4b529g2cd9g4b8cg8b82gca6abf15eaff" version="1">ASTRL DL Pastel Orange</content> <!--Hair color-->
+	<content contentuid="h6f109faag19b5g4e07gb2c8ga4d15075cca3" version="1">ASTRL DBL Pastel Orange</content> <!--Hair color-->
+	<content contentuid="h36f55388g6d13g4ff9gbe63gc02fad0a5f8f" version="1">ASTRL Pastel Orange</content> <!--Highlights & Greying-->
+
+	<content contentuid="h2a354b5616cc504fg99ddf20efa54f1c6f86" version="1">ASTRL Baby Orange</content> <!--Hair color-->
+	<content contentuid="h03f25d52e1f14a5404636bd905804f36f61a" version="1">ASTRL DB Baby Orange</content> <!--Hair color-->
+	<content contentuid="h997445de78a29ef2512245d4d2f7dd154695" version="1">ASTRL DL Baby Orange</content> <!--Hair color-->
+	<content contentuid="h2e832baff038f0e00a213gaga1997e6g744c" version="1">ASTRL DBL Baby Orange</content> <!--Hair color-->
+
+	<content contentuid="h215374abg4e0dg4d2agb3fcg849a59b1705c" version="1">ASTRL Pastel Red</content> <!--Hair color-->
+	<content contentuid="h542cb2a1g1ee1g452cg9d98ga42bc8ac4ab8" version="1">ASTRL DB Pastel Red</content> <!--Hair color-->
+	<content contentuid="hace457aeg7a0bg4d98g8e2dgb8e217bac125" version="1">ASTRL DL Pastel Red</content> <!--Hair color-->
+	<content contentuid="h5a5d4723g1c31g47b0g9632g99a56101ba74" version="1">ASTRL DBL Pastel Red</content> <!--Hair color-->
+	<content contentuid="h7f174626g5001g406eg87fdg572b3e82468b" version="1">ASTRL Pastel Red</content> <!--Highlights & Greying-->
+
+	<content contentuid="h8aa63db7g7c3eg46b9g9ae6g563c91f91cf2" version="1">ASTRL Baby Red</content> <!--Hair color-->
+	<content contentuid="hae0d10c4g1f89g4a1dgbcffg62395018f413" version="1">ASTRL DB Baby Red</content> <!--Hair color-->
+	<content contentuid="h8182fdb7ge0adg47f4ga5ceg8bfa056457b6" version="1">ASTRL DL Baby Red</content> <!--Hair color-->
+	<content contentuid="h6fcc6dabg199ag4e00g9eedg0139af58acd7" version="1">ASTRL DBL Baby Red</content> <!--Hair color-->
+	<content contentuid="h43833e69g6ca4g4e73g8baeg0f92fc7ff123" version="1">ASTRL Baby Red</content> <!--Highlights & Greying-->
+
+	<content contentuid="h86db83c7g5ac8g4eaag9b3egc070eaa3d1a4" version="1">ASTRL Pastel Pink</content> <!--Hair color-->
+	<content contentuid="hd34ef19eg0e03g4d9agb074ga62af5defb10" version="1">ASTRL DB Pastel Pink</content> <!--Hair color-->
+	<content contentuid="hba79a120g6803g4cdag8717gcd8e707af33b" version="1">ASTRL DL Pastel Pink</content> <!--Hair color-->
+	<content contentuid="h86983376g2bffg40dcg8d65gd18b5c404147" version="1">ASTRL DBL Pastel Pink</content> <!--Hair color-->
+	<content contentuid="h980b3710g13c7g492cgb9bbg23bb4cf6475a" version="1">ASTRL Pastel Pink</content> <!--Highlights & Greying-->
+
+	<content contentuid="hg2fg8ddddf4fa6254c807673ae0a8b132414" version="1">ASTRL Baby Pink</content> <!--Hair color-->
+	<content contentuid="h3d3fd60f1aa565180f26fe88g4b69070gf74" version="1">ASTRL DB Baby Pink</content> <!--Hair color-->
+	<content contentuid="hac47c6cgc57a46c581gbgeg12995bfg5bde2" version="1">ASTRL DL Baby Pink</content> <!--Hair color-->
+	<content contentuid="h9d700e0259ad9b47ac7d26d1cfg83cea4737" version="1">ASTRL DBL Baby Pink</content> <!--Hair color-->
+
+	<content contentuid="h425ab74dg650dg4b58ga16fg2fff206a9bea" version="1">ASTRL Pastel Purple</content> <!--Hair color-->
+	<content contentuid="h46212db3gabb1g439ag96e7gc902f3216a4a" version="1">ASTRL DB Pastel Purple</content> <!--Hair color-->
+	<content contentuid="h04ec2aa7g985bg460agafb1g40c29ab1a87e" version="1">ASTRL DL Pastel Purple</content> <!--Hair color-->
+	<content contentuid="h88d86164gea50g4fe9g8705g778a59e6d91d" version="1">ASTRL DBL Pastel Purple</content> <!--Hair color-->
+	<content contentuid="hb2d48c90g9a7bg471dgbe86g00b9b17a8221" version="1">ASTRL Pastel Purple</content> <!--Highlights & Greying-->
+
+	<content contentuid="h9eg0355bbf2724bd1ab375507a7601951f3f" version="1">ASTRL Baby Purple</content> <!--Hair color-->
+	<content contentuid="hd06g179001g435e399a432b0e3e46b99642d" version="1">ASTRL DB Baby Purple</content> <!--Hair color-->
+	<content contentuid="h8136608300a62dg887cfab7ab9eb85583230" version="1">ASTRL DL Baby Purple</content> <!--Hair color-->
+	<content contentuid="h2cdg027a5fecaeec944f3e1317c16076ebg9" version="1">ASTRL DBL Baby Purple</content> <!--Hair color-->
+
+	<content contentuid="h15dd91fag282cg4ae3gac57g79f8d57c1a98" version="1">ASTRL Pastel Blurple</content> <!--Hair color-->
+	<content contentuid="h267935b6gd82eg4b63ga2c1ge2bcfb7fcdca" version="1">ASTRL DB Pastel Blurple</content> <!--Hair color-->
+	<content contentuid="he753e026g540bg4b86ga108g6767107b0b9c" version="1">ASTRL DL Pastel Blurple</content> <!--Hair color-->
+	<content contentuid="h70ae0489g8e42g4024ga05dg58a77e0672d9" version="1">ASTRL DBL Pastel Blurple</content> <!--Hair color-->
+	<content contentuid="h8079538dg88e4g4754gaa6fg28f3ddfb1ee2" version="1">ASTRL Pastel Blurple</content> <!--Highlights & Greying-->
+
+	<content contentuid="h55b94e17ac16e3e80387ce2ee21df60e2a4b" version="1">ASTRL Baby Blurple</content> <!--Hair color-->
+	<content contentuid="h64b6d68b84118dcd510846ga9a9dga0cga96" version="1">ASTRL DB Baby Blurple</content> <!--Hair color-->
+	<content contentuid="hg614096291463767e6517a7ba1bf4588a23f" version="1">ASTRL DL Baby Blurple</content> <!--Hair color-->
+	<content contentuid="hfafd6ae4d99bf371g80f0f46c4dcee8c9baf" version="1">ASTRL DBL Baby Blurple</content> <!--Hair color-->
+
+	<content contentuid="h5399a9e8g377ag467cg85f9gfdaba9aa63e6" version="1">ASTRL Pastel Blue</content> <!--Hair color-->
+	<content contentuid="h18f1806bgd9c1g4ff2g9781g0566cd3dbf9d" version="1">ASTRL DB Pastel Blue</content> <!--Hair color-->
+	<content contentuid="h44df9ca7g47aeg4c93g8aacgfd7207602e31" version="1">ASTRL DL Pastel Blue</content> <!--Hair color-->
+	<content contentuid="h4522aad4g1f15g4d5dg956dg4bcb47bd3153" version="1">ASTRL DBL Pastel Blue</content> <!--Hair color-->
+	<content contentuid="hb7687b7ag1a45g427bgb2c0g52d534c3de6a" version="1">ASTRL Pastel Blue</content> <!--Highlights & Greying-->
+
+	<content contentuid="h1d68e71f9d77696ce078g6dg74922fge2eg9" version="1">ASTRL Baby Blue</content> <!--Hair color-->
+	<content contentuid="hf083e963gdg44c27gf3cbfc440f602b12e0g" version="1">ASTRL DB Baby Blue</content> <!--Hair color-->
+	<content contentuid="h1987567e5929cd77bbagd66ab56c1b7224g0" version="1">ASTRL DL Baby Blue</content> <!--Hair color-->
+	<content contentuid="hefff8b88gb0042bfab71a4aab0130e77476a" version="1">ASTRL DBL Baby Blue</content> <!--Hair color-->
+
+	<content contentuid="h2ab6d50ag5d8cg465eg96abgaeadd6f087db" version="1">ASTRL Pastel Seafoam</content> <!--Hair color-->
+	<content contentuid="hcb035f12g18a0g460cg8b4dg3186a26247ba" version="1">ASTRL DB Pastel Seafoam</content> <!--Hair color-->
+	<content contentuid="h99d196edg1146g4eb6g9a03g32c83431d997" version="1">ASTRL DL Pastel Seafoam</content> <!--Hair color-->
+	<content contentuid="h81aa1402g3996g45d4g83a5g1a8dd297b0d8" version="1">ASTRL DBL Pastel Seafoam</content> <!--Hair color-->
+	<content contentuid="h50121f4eg8787g42cega2c8g5a5632805a41" version="1">ASTRL Pastel Seafoam</content> <!--Highlights & Greying-->
+
+	<content contentuid="he94485c3b4b847g1415b9dbb1a5dd95c3f9g" version="1">ASTRL Baby Seafoam</content> <!--Hair color-->
+	<content contentuid="hf8357fd79dfd510fd73f545527ccf3bgb2ff" version="1">ASTRL DB Baby Seafoam</content> <!--Hair color-->
+	<content contentuid="h12d6dc174180eb3e711f485150743b6gccfa" version="1">ASTRL DL Baby Seafoam</content> <!--Hair color-->
+	<content contentuid="h0fa1b2g9f73483a6g9fc7b0g22ge2dfg12d1" version="1">ASTRL DBL Baby Seafoam</content> <!--Hair color-->
+
+	<content contentuid="h53f8b97agc809g4a19ga222g618c17ee25cd" version="1">ASTRL Pastel Mint</content> <!--Hair color-->
+	<content contentuid="heb7c6d01ga735g4823g9f12gba74bced9453" version="1">ASTRL DB Pastel Mint</content> <!--Hair color-->
+	<content contentuid="hcdd24be4g84a8g4bd5g910cge41f3bef343a" version="1">ASTRL DL Pastel Mint</content> <!--Hair color-->
+	<content contentuid="h687b47bage254g452eg8036gf36e44cf5bce" version="1">ASTRL DBL Pastel Mint</content> <!--Hair color-->
+	<content contentuid="h58687127g2d2cg47a6g9277g7a29f0575921" version="1">ASTRL Pastel Mint</content> <!--Highlights & Greying-->
+
+	<content contentuid="h369c61a07gc0e5385eb585836970b9685335" version="1">ASTRL Baby Mint</content> <!--Hair color-->
+	<content contentuid="h90299948398ba838ce19e24d759cc88da2g2" version="1">ASTRL DB Baby Mint</content> <!--Hair color-->
+	<content contentuid="h2c03c017b665a5bdb35g83f690968dad1ga4" version="1">ASTRL DL Baby Mint</content> <!--Hair color-->
+	<content contentuid="hc4a1c0ceg2eg86g21c2e574b25274g4cca8b" version="1">ASTRL DBL Baby Mint</content> <!--Hair color-->
+
+	<content contentuid="h005b1b73g46a0g45f3g93adg0ee94ba8cee6" version="1">ASTRL Pastel Green</content> <!--Hair color-->
+	<content contentuid="hf9056639gaaa3g4119gb197g7d8f5b23b028" version="1">ASTRL DB Pastel Green</content> <!--Hair color-->
+	<content contentuid="hf728601bg27efg4d63g9203g1f735623f96f" version="1">ASTRL DL Pastel Green</content> <!--Hair color-->
+	<content contentuid="h51988bbbgec38g45c2gb964gd2a027d02d67" version="1">ASTRL DBL Pastel Green</content> <!--Hair color-->
+	<content contentuid="h299c6142g58d9g4cbfga7a7g940ada10732e" version="1">ASTRL Pastel Green</content> <!--Highlights & Greying-->
+
+	<content contentuid="h48744429030cg027gc80fc5c7d96aa4bgbd0" version="1">ASTRL Baby Green</content> <!--Hair color-->
+	<content contentuid="h9478g7ga9126e4g3185bb1e5ae94c8g83ef3" version="1">ASTRL DB Baby Green</content> <!--Hair color-->
+	<content contentuid="h37b471981g2efg1541e7dda15a2bc973fcg7" version="1">ASTRL DL Baby Green</content> <!--Hair color-->
+	<content contentuid="he234eefcc4e227f480gfbe6b347a131f9d91" version="1">ASTRL DBL Baby Green</content> <!--Hair color-->
+
+	<content contentuid="hc1d1ecccg29f8g4da5g968cg51adabaea19a" version="1">ASTRL Clay Grey</content> <!--Hair color-->
+	<content contentuid="h136ebcfeg5b99g4b2bg9345g584c620b23bc" version="1">ASTRL DB Clay Grey</content> <!--Hair color-->
+	<content contentuid="hbc9c1ffcg2523g4a1fg8b07gdff06e37d8fb" version="1">ASTRL DL Clay Grey</content> <!--Hair color-->
+	<content contentuid="h0eea1ec2g069bg44c4gbceeg65128f5037f2" version="1">ASTRL DBL Clay Grey</content> <!--Hair color-->
+	<content contentuid="h1424a6c2g0877g49f7gb381g14aa78ba9a85" version="1">ASTRL Clay Grey</content> <!--Highlights & Greying-->
+
+	<content contentuid="hbd421efdgd61eg4e12gaa5bgb8e76638c1b3" version="1">ASTRL Pebble Grey</content> <!--Hair color-->
+	<content contentuid="hfefaaa5bg8c94g4268gad59g1560103657e1" version="1">ASTRL DB Pebble Grey</content> <!--Hair color-->
+	<content contentuid="h9739f6f3gfe41g4258gbab5ge5d1360ceb72" version="1">ASTRL DL Pebble Grey</content> <!--Hair color-->
+	<content contentuid="h0151dfd6g6bd1g4dc9gabfbge5d24155c61a" version="1">ASTRL DBL Pebble Grey</content> <!--Hair color-->
+	<content contentuid="h18f1e70dgcdcag4f5fgb4cbgfc9fc4e7fe58" version="1">ASTRL Pebble Grey</content> <!--Highlights & Greying-->
+
+	<content contentuid="hbee8f00bgb422g4df7ga5eeg074b11deeed1" version="1">ASTRL Stone Grey</content> <!--Hair color-->
+	<content contentuid="h921dfb1fg024cg45b9gbb35gdb78e80451c4" version="1">ASTRL DB Stone Grey</content> <!--Hair color-->
+	<content contentuid="he7c132b0ga8bag4f2bg8bccge9375d3c9051" version="1">ASTRL DL Stone Grey</content> <!--Hair color-->
+	<content contentuid="h6d679826g9c98g4382gb247g3d7e3c2b65d3" version="1">ASTRL DBL Stone Grey</content> <!--Hair color-->
+	<content contentuid="h29f3cdd1g371dg44e9gab8cg1fc999010bbd" version="1">ASTRL Stone Grey</content> <!--Highlights & Greying-->
+
+	<content contentuid="h3adc45afgfde8g4e4bg8179g736c18379016" version="1">ASTRL Boulder Grey</content> <!--Hair color-->
+	<content contentuid="h9991f714g78cag4564g9c0age7ec83dc0296" version="1">ASTRL DB Boulder Grey</content> <!--Hair color-->
+	<content contentuid="h01a16f6dg8d8cg449bg9d0fg314af33809a3" version="1">ASTRL DL Boulder Grey</content> <!--Hair color-->
+	<content contentuid="h1885daaag0c6fg4ee4g94ffgaf7f982197ff" version="1">ASTRL DBL Boulder Grey</content> <!--Hair color-->
+	<content contentuid="he8313e2eg3e2fg431fg9848g92e7cd16f375" version="1">ASTRL Boulder Grey</content> <!--Highlights & Greying-->
+
+	<content contentuid="hb9fd5149gc9c8g4f22g9f7agcd1ebb8ab544" version="1">ASTRL Mountain Grey</content> <!--Hair color-->
+	<content contentuid="hcfc4e458gbb68g472aga7c7g0874332e2157" version="1">ASTRL DB Mountain Grey</content> <!--Hair color-->
+	<content contentuid="h051b84dcg985cg461fga674g4fd47410335e" version="1">ASTRL DL Mountain Grey</content> <!--Hair color-->
+	<content contentuid="h61a0237dgfcd4g4a72g8328g973b8828aba4" version="1">ASTRL DBL Mountain Grey</content> <!--Hair color-->
+	<content contentuid="hff1a28e1gffc3g4464ga314gb358b64a98c4" version="1">ASTRL Mountain Grey</content> <!--Highlights & Greying-->
+
+	<content contentuid="hf156ec67g1bfcg42a8gb5a9ga8d47d345466" version="1">ASTRL Snow White</content> <!--Hair color-->
+	<content contentuid="h431abd86g5435g4102ga3f6g582292670a60" version="1">ASTRL DB Snow White</content> <!--Hair color-->
+	<content contentuid="h977dadf3g2fc8g41f8g98d9g26ef79b9244b" version="1">ASTRL DL Snow White</content> <!--Hair color-->
+	<content contentuid="h632c2847g0f51g4d17gbb49gd728ef0b534a" version="1">ASTRL DBL Snow White</content> <!--Hair color-->
+	<content contentuid="he383ba8egbcc4g4f9fg96cbgb331400852c6" version="1">ASTRL Snow White</content> <!--Highlights & Greying-->
+
+	<content contentuid="hb7bd862fg8063g4bf8g923egd7057daaa2c4" version="1">ASTRL Drow White</content> <!--Hair color-->
+	<content contentuid="hbf5d0a29g8b73g4419g9a50g487e0719b34f" version="1">ASTRL DB Drow White</content> <!--Hair color-->
+	<content contentuid="h0dd8c200g42b0g4141gb4b1g7d123cf73f9b" version="1">ASTRL DL Drow White</content> <!--Hair color-->
+	<content contentuid="h497ab29dg3430g4a80g9d0agc36d77d331c3" version="1">ASTRL DBL Drow White</content> <!--Hair color-->
+	<content contentuid="h1b780aaeg67a7g4ed2gbaf5gf6e45067cc05" version="1">ASTRL Drow White</content> <!--Highlights & Greying-->
+
+	<content contentuid="h0af26596g95b4g423agaed6g97c7098a99c1" version="1">ASTRL Moonlight</content> <!--Hair color-->
+	<content contentuid="h10d03634ga485g4a82g9c37gd07f836c20f9" version="1">ASTRL DB Moonlight</content> <!--Hair color-->
+	<content contentuid="h38318e6dg949bg4430g83ffga69c8c55b163" version="1">ASTRL DL Moonlight</content> <!--Hair color-->
+	<content contentuid="h2bf8a465g6414g4ef0gb984g6b3ef8c717d7" version="1">ASTRL DBL Moonlight</content> <!--Hair color-->
+	<content contentuid="hd6d354f9gfb67g4a27g94feg80babf607614" version="1">ASTRL Moonlight</content> <!--Highlights & Greying-->
+
+	<content contentuid="h64065b77g942bg4cd7g9704g1dac4f1c754f" version="1">ASTRL Soft Lace</content> <!--Hair color-->
+	<content contentuid="h57c738a4g74a7g4e0fg9be9gbd1df0d8404c" version="1">ASTRL DB Soft Lace</content> <!--Hair color-->
+	<content contentuid="h3eca2cb7geea6g407dg9cd8g9cbca41303fd" version="1">ASTRL DL Soft Lace</content> <!--Hair color-->
+	<content contentuid="hf8356227gd2a5g4b6fg9e8fg1606514d92a5" version="1">ASTRL DBL Soft Lace</content> <!--Hair color-->
+	<content contentuid="h4e0760f5g7369g4dc4g9504g6eea324aaaf4" version="1">ASTRL Soft Lace</content> <!--Highlights & Greying-->
+
+	<content contentuid="h6e9dd293g304ag4a61g9563g6c524f7b2f3c" version="1">ASTRL Himalayan Salt</content> <!--Hair color-->
+	<content contentuid="h678bafc4g7969g4a2cga7c1gc4de4545eb56" version="1">ASTRL DB Himalayan Salt</content> <!--Hair color-->
+	<content contentuid="he2b8d969g0adcg40c0gbc89g9772574eea19" version="1">ASTRL DL Himalayan Salt</content> <!--Hair color-->
+	<content contentuid="hf8d78b44gbbfeg430fgab05gdde43097e6f2" version="1">ASTRL DBL Himalayan Salt</content> <!--Hair color-->
+	<content contentuid="h5977fabdgd499g4e63g846eg684c149b66f0" version="1">ASTRL Himalayan Salt</content> <!--Highlights & Greying-->
+
+	<content contentuid="h0783f038g0a1eg499agace9g6d62ea341ae5" version="1">ASTRL Raven Black</content> <!--Hair color-->
+	<content contentuid="h731b5d14g5b59g4527gb1fcga8bf8ab2fc93" version="1">ASTRL Black&amp;Snow</content> <!--Hair color-->
+	<content contentuid="h030dd23cgd520g461cgaf2eg0f1e418c69bf" version="1">ASTRL Black&amp;Drow</content> <!--Hair color-->
+	<content contentuid="hda43ba1dg32deg4ee4g8eb8ga2fb6532a2cf" version="1">ASTRL Black&amp;Moonlight</content> <!--Hair color-->
+	<content contentuid="h02deefbagea64g4de7g9410g87827f70d7a3" version="1">ASTRL Black&amp;Lace</content> <!--Hair color-->
+	<content contentuid="hbb4da2b6g7de8g41e9gb21egce798cd26d59" version="1">ASTRL Black&amp;Salt</content> <!--Hair color-->
+	<content contentuid="h2ade0ca5g2c27g4626gb3adg74064a7bf2e6" version="1">ASTRL Raven Black</content> <!--Highlights & Greying-->
+	<content contentuid="hfa3b84d889g67ad3eb2c8b6e4bf62c6e9b4f" version="1">ASTRL Black&amp;Snow DB</content> <!--Hair color-->
+	<content contentuid="h8f772b7302828782f6c261d3ae223g496ceg" version="1">ASTRL Black&amp;Drow DB</content> <!--Hair color-->
+	<content contentuid="hc3fcd9109egae92c31gd8f238c4b4724e155" version="1">ASTRL Black&amp;Moonlight DB</content> <!--Hair color-->
+	<content contentuid="hea476da0fcb664gg7bg8fd077bbfd094g6b2" version="1">ASTRL Black&amp;Lace DB</content> <!--Hair color-->
+	<content contentuid="h94bbg420egc3b4d3e0e19345a55e5a76cagd" version="1">ASTRL Black&amp;Salt DB</content> <!--Hair color-->
+	<content contentuid="h4b35a7bc1134a8951250424569a3bgf9d6ef" version="1">ASTRL Black&amp;Snow DL</content> <!--Hair color-->
+	<content contentuid="h932743735bf7a7996d8338738ag3dc0bgab2" version="1">ASTRL Black&amp;Drow DL</content> <!--Hair color-->
+	<content contentuid="hc3eggeg0618502a75a65620dggf967987a71" version="1">ASTRL Black&amp;Moonlight DL</content> <!--Hair color-->
+	<content contentuid="h20b6dc0d01fgf85b5dge0466e87f1a5c447c" version="1">ASTRL Black&amp;Lace DL</content> <!--Hair color-->
+	<content contentuid="h864cgb4f8eb38a78adf168b890c87df157a2" version="1">ASTRL Black&amp;Salt DL</content> <!--Hair color-->
+</contentList>

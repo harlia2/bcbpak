@@ -1,0 +1,880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <!-- TODO: FOR EACH "CharacterCreationAppearanceVisual" Node, REPLACE ALL "UUID" VALUE, REPLACE ALL "VisualResource" VALUE. FINALLY REPLACE "DisplayName" VALUE. -->
+    <version major="4" minor="0" revision="9" build="328" />
+    <region id="CharacterCreationAppearanceVisuals">
+        <node id="root">
+            <children>
+                <!-- Elf_F -->
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="he60891f9g68c3g4eb2gb071g34e8670c662b" version="4" /> <!-- Sylva (Elf) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ccc0b9e2-a6f4-4f6a-bc91-40c918249e81"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="6fd42941-f391-4989-831c-0c2694b00e04" />
+                    <attribute id="VisualResource" type="guid" value="db05a77c-021e-4404-80b1-ae97750fde2c" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h042bd26dg084dg48d0gb321g073d9b6ae568" version="4" /> <!-- ELF_F_A1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_aaa9c522-3143-47f1-99c1-8655b1b9fcd5"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="f8d13687-e38b-47ab-bfaf-dcd6b2f70914" />
+                    <attribute id="VisualResource" type="guid" value="3ab8cee4-e481-4bee-a946-20c61f0438cd" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="haabb09c2ge71eg4390ga1c3gc57115b4f4b4" version="4" /> <!-- ELF_F_A2 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_d3de6ee4-a2e8-41df-b31f-4040657bda86"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="8c928945-5f9b-4481-9ed3-071d20a9074e" />
+                    <attribute id="VisualResource" type="guid" value="789400be-6ea5-48fc-877a-5cd06bafbd3b" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h68b0ad4dg01fag41e3gaf06g2850402320af" version="4" /> <!-- ELF_F_C1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_752920e7-cc38-454f-bae5-6908e2b18439"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="e59e4419-4531-4978-b88e-629adadc0f5d" />
+                    <attribute id="VisualResource" type="guid" value="59223365-a2d2-44fb-aaff-884a4f842207" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h74be83bagc473g4c38gbd35g3861c0136e1a" version="4" /> <!-- ELF_F_D1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_a90fd125-7299-4447-ae12-a646f58398fa"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="25b47b4c-03f9-4921-ae7f-ed6b8baeb90c" />
+                    <attribute id="VisualResource" type="guid" value="f79e8aa4-db56-48b5-a1c9-a48b707dbe52" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4de61af6gb1a7g4a90gb898gc530afd44e54" version="4" /> <!-- ELF_F_D2 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_629e8f2c-e200-4d25-b0ab-eeb3495948bf"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="d8945976-b409-447e-841f-349993455c8b" />
+                    <attribute id="VisualResource" type="guid" value="d85b90eb-0d4b-4502-94a1-fd17ea73c7a0" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="heab6c05cgc686g4890ga149g9af1a1271746" version="4" /> <!-- ELF_F_F1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ced20b8c-ded3-4c4b-847b-7c8a29cee184"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="4f7d89cb-139d-434b-8f50-d94c8060e8af" />
+                    <attribute id="VisualResource" type="guid" value="10af34bc-0013-4239-94c6-468a22247e34" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfc8dacfeg95c4g41dagaf15gad57d7a9e6bf" version="4" /> <!-- Minerva Elf -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_d44bb3cb-ce64-4bda-9f52-2236ac48562a"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="bd28be7b-7de3-4bf5-8f9f-5b91852264e4" />
+                    <attribute id="VisualResource" type="guid" value="b7a5c676-88c9-42b4-ad17-d60f6a4c9f28" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hac5bd770g8a8eg413eg9b8age81564e20a7c" version="4" /> <!-- Sylva (Half-Elf) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_6f6430ae-bc50-43f5-bce0-a067bb8d421e"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="3212003c-d1c5-4a22-9ace-7d3c1a463eca" />
+                    <attribute id="VisualResource" type="guid" value="a205a63e-7054-4cb1-9169-f7e78d02d444" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h36a08244g216bg48f1g849bg8928b0ed037a" version="4" /> <!-- HEL_F_C1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_4223d19c-4b8c-4910-aabf-58260d435f65"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="e9dce7d8-df60-44d3-89c3-b82982ae71d6" />
+                    <attribute id="VisualResource" type="guid" value="51855316-0b23-43a6-a8bf-c0d6b3d2a23e" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h326555efg7020g44c2ga967g4fe684dcb182" version="4" /> <!-- HEL_F_C2 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ca700462-2b67-4555-b2e0-337562ee6280"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="a3e45abf-506f-4727-be53-13b2e97f175d" />
+                    <attribute id="VisualResource" type="guid" value="697ea806-b8d8-453f-8787-7b18d0328993" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h555be7deg0fb9g4886gadabgb017ba508609" version="4" /> <!-- HEL_F_D2 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_39c922a0-baab-4fc4-bcea-8c92bdee1c89"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="52d5bfc3-6b72-413e-a314-2a29be16bbc6" />
+                    <attribute id="VisualResource" type="guid" value="6623bf19-8fa1-4dca-a01f-8657b0da9da7" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="he7fe4dd8ga027g45ccg8139ga24bedbc467e" version="4" /> <!-- HEL_F_E1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_c2600a29-d5cd-4ff9-aa26-1eaa61d717ba"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="fc1deb66-294d-438a-9222-1cfb0627e36c" />
+                    <attribute id="VisualResource" type="guid" value="15ce16da-c59e-4e1f-a2cb-22d7688bb03c" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd9dfd296g275bg49fagad77g65162f0a018c" version="4" /> <!-- HEL_F_F1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_f3e75220-38a5-44c9-af96-177ba3607934"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="6f022ed8-dff6-4d06-8ddb-3232a8ed5b94" />
+                    <attribute id="VisualResource" type="guid" value="e75bbfaa-69ae-4e62-aa14-621cefbc17a5" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3cf73b48g34fdg4d3fgb650gd75fcd674dff" version="4" /> <!-- Minerva Half-Elf -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_f09cded8-af1e-4a33-b142-000c2d6a4055"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="0e0ef515-582a-4f09-ba4d-4c193eb1aebd" />
+                    <attribute id="VisualResource" type="guid" value="9bd83149-cb4e-421e-983b-1d7a9da4ed2c" />
+                </node>
+                <!-- Drow_F -->
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="he60891f9g68c3g4eb2gb071g34e8670c662b" version="4" /> <!-- Sylva (Elf) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ccc0b9e2-a6f4-4f6a-bc91-40c918249e81"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="070c8d88-b4cc-4719-bdea-0a04b0d6cabc" />
+                    <attribute id="VisualResource" type="guid" value="db05a77c-021e-4404-80b1-ae97750fde2c" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h042bd26dg084dg48d0gb321g073d9b6ae568" version="4" /> <!-- ELF_F_A1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_aaa9c522-3143-47f1-99c1-8655b1b9fcd5"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="2dc0958d-d396-4111-9ee1-7c23ca213212" />
+                    <attribute id="VisualResource" type="guid" value="3ab8cee4-e481-4bee-a946-20c61f0438cd" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="haabb09c2ge71eg4390ga1c3gc57115b4f4b4" version="4" /> <!-- ELF_F_A2 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_d3de6ee4-a2e8-41df-b31f-4040657bda86"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="fbae8d6b-b8d0-4cef-a04e-54a1a358da3f" />
+                    <attribute id="VisualResource" type="guid" value="789400be-6ea5-48fc-877a-5cd06bafbd3b" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h68b0ad4dg01fag41e3gaf06g2850402320af" version="4" /> <!-- ELF_F_C1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_752920e7-cc38-454f-bae5-6908e2b18439"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="9056e505-9017-407b-b8c0-17df28533876" />
+                    <attribute id="VisualResource" type="guid" value="59223365-a2d2-44fb-aaff-884a4f842207" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h74be83bagc473g4c38gbd35g3861c0136e1a" version="4" /> <!-- ELF_F_D1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_a90fd125-7299-4447-ae12-a646f58398fa"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="4995dde2-289f-4a84-8a63-7ba960af7485" />
+                    <attribute id="VisualResource" type="guid" value="f79e8aa4-db56-48b5-a1c9-a48b707dbe52" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4de61af6gb1a7g4a90gb898gc530afd44e54" version="4" /> <!-- ELF_F_D2 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_629e8f2c-e200-4d25-b0ab-eeb3495948bf"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="58f546d0-061f-4201-b209-b0ee9d8e1c8b" />
+                    <attribute id="VisualResource" type="guid" value="d85b90eb-0d4b-4502-94a1-fd17ea73c7a0" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="heab6c05cgc686g4890ga149g9af1a1271746" version="4" /> <!-- ELF_F_F1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ced20b8c-ded3-4c4b-847b-7c8a29cee184"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="44b813f9-7de1-489b-a76e-a6ab9895af40" />
+                    <attribute id="VisualResource" type="guid" value="10af34bc-0013-4239-94c6-468a22247e34" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfc8dacfeg95c4g41dagaf15gad57d7a9e6bf" version="4" /> <!-- Minerva Elf -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_d44bb3cb-ce64-4bda-9f52-2236ac48562a"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="dd821874-80f6-4251-8116-5c358f3b8d05" />
+                    <attribute id="VisualResource" type="guid" value="b7a5c676-88c9-42b4-ad17-d60f6a4c9f28" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hac5bd770g8a8eg413eg9b8age81564e20a7c" version="4" /> <!-- Sylva (Half-Elf) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_6f6430ae-bc50-43f5-bce0-a067bb8d421e"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="cca04d03-79fe-4925-8d9e-4a40e721e2eb" />
+                    <attribute id="VisualResource" type="guid" value="a205a63e-7054-4cb1-9169-f7e78d02d444" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h36a08244g216bg48f1g849bg8928b0ed037a" version="4" /> <!-- HEL_F_C1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_4223d19c-4b8c-4910-aabf-58260d435f65"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="c6b97a44-d062-4561-9219-68f3ab52f992" />
+                    <attribute id="VisualResource" type="guid" value="51855316-0b23-43a6-a8bf-c0d6b3d2a23e" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h326555efg7020g44c2ga967g4fe684dcb182" version="4" /> <!-- HEL_F_C2 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ca700462-2b67-4555-b2e0-337562ee6280"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="76b666fb-feb8-489d-9b81-d677b93c758f" />
+                    <attribute id="VisualResource" type="guid" value="697ea806-b8d8-453f-8787-7b18d0328993" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h555be7deg0fb9g4886gadabgb017ba508609" version="4" /> <!-- HEL_F_D2 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_39c922a0-baab-4fc4-bcea-8c92bdee1c89"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="62d4c2a5-6217-467c-b1c8-3fe63b017d6e" />
+                    <attribute id="VisualResource" type="guid" value="6623bf19-8fa1-4dca-a01f-8657b0da9da7" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="he7fe4dd8ga027g45ccg8139ga24bedbc467e" version="4" /> <!-- HEL_F_E1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_c2600a29-d5cd-4ff9-aa26-1eaa61d717ba"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="b24351bb-973f-429e-bba9-1646bf7d749b" />
+                    <attribute id="VisualResource" type="guid" value="15ce16da-c59e-4e1f-a2cb-22d7688bb03c" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd9dfd296g275bg49fagad77g65162f0a018c" version="4" /> <!-- HEL_F_F1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_f3e75220-38a5-44c9-af96-177ba3607934"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="37fd3a4e-8d43-415b-b34d-17cd33fc20df" />
+                    <attribute id="VisualResource" type="guid" value="e75bbfaa-69ae-4e62-aa14-621cefbc17a5" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3cf73b48g34fdg4d3fgb650gd75fcd674dff" version="4" /> <!-- Minerva Half-Elf -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_f09cded8-af1e-4a33-b142-000c2d6a4055"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="6a43328f-3557-45f3-a315-d29f188fd6b1" />
+                    <attribute id="VisualResource" type="guid" value="9bd83149-cb4e-421e-983b-1d7a9da4ed2c" />
+                </node>
+                <!-- Elf_M -->
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="0" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="haf4ce9a7g94feg44e5gb94fg1084ea6883ec" version="4" /> <!-- ELF_M_B1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_04578bd9-1a5b-4d5d-8ea1-4fb4193e10d4"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="8f77f8f3-bff2-4ca0-bb6a-35a394e99baf" />
+                    <attribute id="VisualResource" type="guid" value="26bf145b-add4-44b1-a8af-79ff328bc00c" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="0" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7e945368g5082g492dgb4dagc0f09ee247db" version="4" /> <!-- ELF_M_F1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_cb06633e-3c45-4ee5-b11d-3c17c77fcb98"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="308e77db-2f59-4f7e-857e-2018a8cebab1" />
+                    <attribute id="VisualResource" type="guid" value="ddb746ae-069a-4815-a87e-4df80dcc78be" />
+                </node>
+                <!-- Drow_M -->
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="0" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="haf4ce9a7g94feg44e5gb94fg1084ea6883ec" version="4" /> <!-- ELF_M_B1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_04578bd9-1a5b-4d5d-8ea1-4fb4193e10d4"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="d940ebc6-ee70-4318-8f0e-2bbb3a19c7fd" />
+                    <attribute id="VisualResource" type="guid" value="26bf145b-add4-44b1-a8af-79ff328bc00c" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="0" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7e945368g5082g492dgb4dagc0f09ee247db" version="4" /> <!-- ELF_M_F1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_cb06633e-3c45-4ee5-b11d-3c17c77fcb98"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="aec43245-e180-41c8-a3ef-aa31fa62dca9" />
+                    <attribute id="VisualResource" type="guid" value="ddb746ae-069a-4815-a87e-4df80dcc78be" />
+                </node>
+                <!-- HEL_F -->
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hac5bd770g8a8eg413eg9b8age81564e20a7c" version="4" /> <!-- Sylva (Half-Elf) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_6f6430ae-bc50-43f5-bce0-a067bb8d421e"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="cd0fa657-0fd8-470d-9a2f-fc6aab8497b2" />
+                    <attribute id="VisualResource" type="guid" value="a205a63e-7054-4cb1-9169-f7e78d02d444" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h36a08244g216bg48f1g849bg8928b0ed037a" version="4" /> <!-- HEL_F_C1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_4223d19c-4b8c-4910-aabf-58260d435f65"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="c5e165fb-810d-4740-9424-83cca255c292" />
+                    <attribute id="VisualResource" type="guid" value="51855316-0b23-43a6-a8bf-c0d6b3d2a23e" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h326555efg7020g44c2ga967g4fe684dcb182" version="4" /> <!-- HEL_F_C2 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ca700462-2b67-4555-b2e0-337562ee6280"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="cb3bf4d0-7c54-4500-be64-6522efd4a031" />
+                    <attribute id="VisualResource" type="guid" value="697ea806-b8d8-453f-8787-7b18d0328993" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h555be7deg0fb9g4886gadabgb017ba508609" version="4" /> <!-- HEL_F_D2 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_39c922a0-baab-4fc4-bcea-8c92bdee1c89"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="e075c766-4a7c-43e8-bc27-0985ee67bf9d" />
+                    <attribute id="VisualResource" type="guid" value="6623bf19-8fa1-4dca-a01f-8657b0da9da7" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="he7fe4dd8ga027g45ccg8139ga24bedbc467e" version="4" /> <!-- HEL_F_E1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_c2600a29-d5cd-4ff9-aa26-1eaa61d717ba"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="863cd381-33c9-4507-a155-577bfda304cc" />
+                    <attribute id="VisualResource" type="guid" value="15ce16da-c59e-4e1f-a2cb-22d7688bb03c" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd9dfd296g275bg49fagad77g65162f0a018c" version="4" /> <!-- HEL_F_F1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_f3e75220-38a5-44c9-af96-177ba3607934"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="e3e707f7-db46-480a-a82a-3b28823562ad" />
+                    <attribute id="VisualResource" type="guid" value="e75bbfaa-69ae-4e62-aa14-621cefbc17a5" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3cf73b48g34fdg4d3fgb650gd75fcd674dff" version="4" /> <!-- Minerva Half-Elf -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_f09cded8-af1e-4a33-b142-000c2d6a4055"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="bc66e740-7af2-44cf-b8ac-795d833c9816" />
+                    <attribute id="VisualResource" type="guid" value="9bd83149-cb4e-421e-983b-1d7a9da4ed2c" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="he60891f9g68c3g4eb2gb071g34e8670c662b" version="4" /> <!-- Sylva (Elf) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ccc0b9e2-a6f4-4f6a-bc91-40c918249e81"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="2fecbf26-5538-48f5-b727-56b094040dff" />
+                    <attribute id="VisualResource" type="guid" value="db05a77c-021e-4404-80b1-ae97750fde2c" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h042bd26dg084dg48d0gb321g073d9b6ae568" version="4" /> <!-- ELF_F_A1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_aaa9c522-3143-47f1-99c1-8655b1b9fcd5"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="616411aa-bc0a-4c70-b776-35c2d9e94367" />
+                    <attribute id="VisualResource" type="guid" value="3ab8cee4-e481-4bee-a946-20c61f0438cd" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="haabb09c2ge71eg4390ga1c3gc57115b4f4b4" version="4" /> <!-- ELF_F_A2 (NEW) -->
+                    <attribute id="IconIdOverride" type="FixedString" value="1_Head_d3de6ee4-a2e8-41df-b31f-4040657bda86"/>
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="3a4d086c-9f5c-42f6-830c-b2a691a0ea18" />
+                    <attribute id="VisualResource" type="guid" value="789400be-6ea5-48fc-877a-5cd06bafbd3b" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h68b0ad4dg01fag41e3gaf06g2850402320af" version="4" /> <!-- ELF_F_C1 -->
+                    <attribute id="IconIdOverride" type="FixedString" value="1_Head_752920e7-cc38-454f-bae5-6908e2b18439"/>
+					<attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="1469de6f-c5f8-4302-96db-0d3f80cac8c1" />
+                    <attribute id="VisualResource" type="guid" value="59223365-a2d2-44fb-aaff-884a4f842207" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h74be83bagc473g4c38gbd35g3861c0136e1a" version="4" /> <!-- ELF_F_D1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_a90fd125-7299-4447-ae12-a646f58398fa"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="c556a545-0c41-4dc6-a0c2-c8824d760c32" />
+                    <attribute id="VisualResource" type="guid" value="f79e8aa4-db56-48b5-a1c9-a48b707dbe52" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4de61af6gb1a7g4a90gb898gc530afd44e54" version="4" /> <!-- ELF_F_D2 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_629e8f2c-e200-4d25-b0ab-eeb3495948bf"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="7fd397ae-9e43-461f-bf41-417e2f7cebfe" />
+                    <attribute id="VisualResource" type="guid" value="d85b90eb-0d4b-4502-94a1-fd17ea73c7a0" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="heab6c05cgc686g4890ga149g9af1a1271746" version="4" /> <!-- ELF_F_F1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_ced20b8c-ded3-4c4b-847b-7c8a29cee184"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="f414ac8c-25ad-42af-acea-772ce10ecf79" />
+                    <attribute id="VisualResource" type="guid" value="10af34bc-0013-4239-94c6-468a22247e34" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfc8dacfeg95c4g41dagaf15gad57d7a9e6bf" version="4" /> <!-- Minerva Elf -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_d44bb3cb-ce64-4bda-9f52-2236ac48562a"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="b22de64d-3f07-41f6-8164-63473be98260" />
+                    <attribute id="VisualResource" type="guid" value="b7a5c676-88c9-42b4-ad17-d60f6a4c9f28" />
+                </node>
+                <!-- HEL_M -->
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="0" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="haf4ce9a7g94feg44e5gb94fg1084ea6883ec" version="4" /> <!-- ELF_M_B1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_04578bd9-1a5b-4d5d-8ea1-4fb4193e10d4"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="7cfa0e0a-396a-4cd0-ad47-08b45d8d3620" />
+                    <attribute id="VisualResource" type="guid" value="26bf145b-add4-44b1-a8af-79ff328bc00c" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="0" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7e945368g5082g492dgb4dagc0f09ee247db" version="4" /> <!-- ELF_M_F1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_cb06633e-3c45-4ee5-b11d-3c17c77fcb98"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="fe906a9e-7a63-497a-92c8-3e0a673659f2" />
+                    <attribute id="VisualResource" type="guid" value="ddb746ae-069a-4815-a87e-4df80dcc78be" />
+                </node>
+                <!-- HUM_F -->
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hda484800g10c0g4469g8830g960895ce0648" version="4" /> <!-- Sylva (Human)(NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_6e7c86d7-73f2-42e7-9fc1-c0c30d2f2934"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="fdf7420a-5d7c-40ab-a125-d34207ee5b9a" />
+                    <attribute id="VisualResource" type="guid" value="6d90eb45-bcf3-4caa-941d-fbeb2c98fe90" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf4fc2669gf37ag4c6bg8ef7gcd74feff4750" version="4" /> <!-- HUM_F_A1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_5153ce4e-ca95-4005-aca9-845cf2e94f8e"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="b347ceac-8a07-44e3-b803-62b0ef6f12cc" />
+                    <attribute id="VisualResource" type="guid" value="f92ef1df-fee8-4272-8875-fc03aa2042c3" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h0b2e8334g743cg4a51g9f65g71b6ecd18db4" version="4" /> <!-- HUM_F_A2 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_d2672d7b-1239-493d-ab76-f30f4810d903"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="42f8e7af-36b0-4267-9787-32570a831947" />
+                    <attribute id="VisualResource" type="guid" value="647837a1-e796-4539-ab95-f62d310c4c96" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h057155c0g2314g4a24g9b4cg8b558ae2c30a" version="4" /> <!-- HUM_F_B1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_11f14077-8379-405b-9403-aee8c763bcd1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="ccd132ae-5d41-4c5b-b7cf-270cf9240913" />
+                    <attribute id="VisualResource" type="guid" value="667338e1-7757-46f4-9adf-a2bcc336a33d" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcf5ca11cgd7c7g48d6g9832g87e9999ec01f" version="4" /> <!-- HUM_F_B2 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_2dc8cbb0-13e0-4ec0-aeef-498424916236"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="529ec239-433c-4388-921a-b2aa9d56de87" />
+                    <attribute id="VisualResource" type="guid" value="529ec239-433c-4388-921a-b2aa9d56de87" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+				    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha29f13bag4ef3g43b9ga4bcg2e5953c67a96" version="4" /> <!-- HUM_F_C1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_36ee9d46-74bf-4c28-8ecb-1eb0bb45d322"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="3b15f442-cc32-466e-afe4-1f6b5a7ccf60" />
+                    <attribute id="VisualResource" type="guid" value="079522a3-d4fa-4f71-8722-84eb78961fed" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+				    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="habc913a5g1fb5g4d37g93a8g37005e9eb52a" version="4" /> <!-- HUM_F_F1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_024975a1-efc8-4327-a81b-c6478d7576da"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="28fe4592-b438-4521-bf9b-c13dbd0d2b4d" />
+                    <attribute id="VisualResource" type="guid" value="e464c521-6a92-4b70-8720-769469365c55" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf0861439gf69cg44aeg96f8g39000d774118" version="4" /> <!-- HUM_F_G1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_2671f17a-ec37-46dd-85bf-c531fe58baa1"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="c1993589-12ea-459b-a53b-04e0c7e60e9a" />
+                    <attribute id="VisualResource" type="guid" value="99986866-588d-4dfc-aef9-dfcddc3b0938" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfc8dacfeg95c4g41dagaf15gad57d7a9e6bf" version="4" /> <!-- Minerva Human -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_dfabea0a-16fe-463b-ba4e-af4e73160015"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="83a5c2ad-6d63-464a-9950-34b596b58ad9" />
+                    <attribute id="VisualResource" type="guid" value="9df11b57-1295-4451-91ef-1645674c4e63" />
+                </node>
+                <!-- HUM_M -->
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="0" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5654bc71gc301g406eg95f1g415957ce6565" version="4" /> <!-- HUM_M_G1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_a9d5f25d-719b-4194-af30-bb8144210fec"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="7fcc744d-2495-413f-927a-20a00543b422" />
+                    <attribute id="VisualResource" type="guid" value="39f285d1-3077-4cb8-a35f-e97f86a2eff6" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="0" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7e945368g5082g492dgb4dagc0f09ee247db" version="4" /> <!-- Kael (Human) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_afb7c8b7-4b9d-4787-bb08-b7896cc5ffcd"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="44e49556-28bf-45cc-a339-819307f6431a" />
+                    <attribute id="VisualResource" type="guid" value="ca6d388f-115a-4cae-8c98-7f2979ad64c2" />
+                </node>
+                <!-- TIF_F -->
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="he7225d72gdf69g4b6egb104g1967eb672c9a" version="4" /> <!-- Sylva (Tiefling) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_22acd032-e2cf-4fb8-8afc-2d278eba0bdd"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="7a53eee8-16e8-4ce2-831a-e63787154f37" />
+                    <attribute id="VisualResource" type="guid" value="88776881-1647-4458-9a93-a31bd8cab9f8" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4691426ag9a4bg4cebgb595gf77910ee549c" version="4" /> <!-- TIF_F_A1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_bf23b1d4-7d22-429e-9f6f-df11e093b69b"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="0f526dbc-f39d-4cad-b864-1e2943eb4f9f" />
+                    <attribute id="VisualResource" type="guid" value="29a9ebe0-4850-4292-a613-8e94359c5895" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha9651536g8726g419cgb1cfg824d60177a14" version="4" /> <!-- TIF_F_B1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_a71dac39-e0f2-4bdb-af70-e0d050ffaec3"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="44a50ed4-f36f-4da5-942d-c5dc350f8df3" />
+                    <attribute id="VisualResource" type="guid" value="e38f867a-ece9-403c-a415-525b318189f8" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hf449c884gf52ag4516g8dddg6e4f87d06e7e" version="4" /> <!-- TIF_F_C1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_0406aea2-bb4e-4ce5-bb01-6487212cc462"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="bf2c0d44-365b-4c64-9e25-02e863f85399" />
+                    <attribute id="VisualResource" type="guid" value="0d9bd2c5-29f4-4d20-998e-fec4ad70d7ca" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcf8130ebgff12g458dg97b0g672dec699732" version="4" /> <!-- TIF_F_E1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_7ae3991f-8ec1-4424-8b41-82970e6a083f"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="e28fe285-e354-4f8b-b9a7-d91b775d2f77" />
+                    <attribute id="VisualResource" type="guid" value="e6f2af15-86fc-4b60-aad8-526113a7ec7d" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h01dbf798gae90g43ecgbcc4gb0bb01274164" version="4" /> <!-- TIF_F_E2 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_e18a8fb6-fa4a-4461-a283-c6c4ca2b5c0f"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="116a499f-1c09-48aa-b5f8-67ea76fa63a4" />
+                    <attribute id="VisualResource" type="guid" value="513af026-a0dd-450a-92c9-e5dd8e7c346a" />
+                </node>
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h77858339g55efg4ea3gb109g4102ed4fedbb" version="4" /> <!-- TIF_F_E3 -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_acd32a7e-299c-4e34-9616-558d5337b581"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="782f313b-6bb5-49b5-b30e-7e9083518588" />
+                    <attribute id="VisualResource" type="guid" value="aeec17b0-3d5e-4456-93aa-7cea81294534" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="h81c9420eg1b9eg40c9g8342g18ebc1f3177b" version="4" /> <!-- TIF_F_F1 (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_859c2aff-8c08-42de-929a-fb368319b1df"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="e096ed98-3b1d-425b-99d7-5c1e82f7f232" />
+                    <attribute id="VisualResource" type="guid" value="c69d751b-3c4a-41e4-a344-5894b6686254" />
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0" />
+                    <attribute id="BodyType" type="uint8" value="1" />
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9" />
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfc8dacfeg95c4g41dagaf15gad57d7a9e6bf" version="4" /> <!-- Minerva Tiefling -->
+					<attribute id="IconIdOverride" type="FixedString" value="1_Head_36513c37-68ec-4c59-9448-bc443ff31bb7"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197" />
+                    <attribute id="SlotName" type="FixedString" value="Head" />
+                    <attribute id="UUID" type="guid" value="259697d3-000a-47ad-9581-ec3e6f4526e8" />
+                    <attribute id="VisualResource" type="guid" value="be547738-5fe3-4f9d-bd7a-6b4a37615262" />
+                </node>
+                <!-- TIF_M -->
+                <node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h88231cb3g3015g46e2g8cd1g0134af955899" version="4" /> <!-- TIF_M_C1 -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_66037f2a-3453-41a6-a5d3-4a012536a0f6"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="0626add0-4997-46c4-aa69-5e6ccb0d5178"/>
+                    <attribute id="VisualResource" type="guid" value="fb5fcc24-83c4-4f91-ba80-668ca8a5187f"/>
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="0"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7e945368g5082g492dgb4dagc0f09ee247db" version="4" /> <!-- Kael (Tiefling) (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="0_Head_29460996-5201-42e7-a7cb-764ffbac11b6"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="f5865f13-c258-4a67-b674-4250fb04a29c"/>
+                    <attribute id="VisualResource" type="guid" value="17ff474b-41e4-4235-80bd-53ff6ae68e74"/>
+                </node>
+				<!-- Male Strong -->
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6c8564a1g633bg4c42g944bg0f28c82647bc" version="4" /> <!-- TIF_MS_Dorian (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="2_Head_4587ac14-6567-4c00-9412-5d51437c9f36"/>
+                    <attribute id="RaceUUID" type="guid" value="b6dccbed-30f3-424b-a181-c4540cf38197"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="f1cd6846-8805-4298-ab1d-39749f541e77"/>
+                    <attribute id="VisualResource" type="guid" value="e58a65ab-4e3f-4b22-ab64-c08fc45f4c48"/>
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6c8564a1g633bg4c42g944bg0f28c82647bc" version="4" /> <!-- HUM_MS_Dorian (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="2_Head_c62df073-ca48-46f8-b738-3749743c1ce6"/>
+                    <attribute id="RaceUUID" type="guid" value="0eb594cb-8820-4be6-a58d-8be7a1a98fba"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="33ea3bd6-482b-4545-bafd-114744769a52"/>
+                    <attribute id="VisualResource" type="guid" value="4c37418a-a1a6-4ccb-a161-99cc118624c2"/>
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6c8564a1g633bg4c42g944bg0f28c82647bc" version="4" /> <!-- ELF_MS_Dorian (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="2_Head_dcedda86-c81e-40c0-a28d-e864dd6bece8"/>
+                    <attribute id="RaceUUID" type="guid" value="6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="c9935fda-a551-4bbd-987f-0cd02b5b82d7"/>
+                    <attribute id="VisualResource" type="guid" value="60199ee7-a9f4-495c-944b-c9c4031dcb70"/>
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6c8564a1g633bg4c42g944bg0f28c82647bc" version="4" /> <!-- HEL_MS_Dorian (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="2_Head_dcedda86-c81e-40c0-a28d-e864dd6bece8"/>
+                    <attribute id="RaceUUID" type="guid" value="45f4ac10-3c89-4fb2-b37d-f973bb9110c0"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="d7a9b4c2-0d5f-41b2-af52-5910a5fb9a5c"/>
+                    <attribute id="VisualResource" type="guid" value="60199ee7-a9f4-495c-944b-c9c4031dcb70"/>
+                </node>
+				<node id="CharacterCreationAppearanceVisual">
+                    <attribute id="BodyShape" type="uint8" value="1"/>
+                    <attribute id="BodyType" type="uint8" value="0"/>
+                    <attribute id="DefaultSkinColor" type="guid" value="3fbe1d26-86fd-8baf-d5e1-9ec3d0f499e9"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h6c8564a1g633bg4c42g944bg0f28c82647bc" version="4" /> <!-- DROW_MS_Dorian (NEW) -->
+					<attribute id="IconIdOverride" type="FixedString" value="2_Head_dcedda86-c81e-40c0-a28d-e864dd6bece8"/>
+                    <attribute id="RaceUUID" type="guid" value="4f5d1434-5175-4fa9-b7dc-ab24fba37929"/>
+                    <attribute id="SlotName" type="FixedString" value="Head"/>
+                    <attribute id="UUID" type="guid" value="5257cf9c-4fdc-41b9-9237-705dd8f249fe"/>
+                    <attribute id="VisualResource" type="guid" value="60199ee7-a9f4-495c-944b-c9c4031dcb70"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

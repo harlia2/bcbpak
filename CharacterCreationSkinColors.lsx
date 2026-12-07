@@ -1,0 +1,479 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+  <version major="4" minor="0" revision="9" build="328" />
+  <region id="CharacterCreationSkinColors">
+    <node id="root">
+      <children>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3dae9538g7648g4cafg8aa9g394123c56400" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="801da2a6-2028-4561-9119-8c1f50664ac0" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Pale" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFd19380" /> 
+                    <attribute id="UUID" type="guid" value="7ac6a4f2-6c8c-4b65-b147-df3fa4d298d5" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h15ac366cg74feg4331gb4adgae537d6de722" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="cd690471-c802-4a4e-9a0e-73071ba7771e" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Fair" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFe9b9a2" /> 
+                    <attribute id="UUID" type="guid" value="3f7e177a-cbf0-4388-b514-58d7e713550c" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h75809eadgd855g4444ga23bg94994eb5ded6" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="acec08a9-44a9-413d-89f4-eac3b0a7d77f" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Faint" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFefc1ac" /> 
+                    <attribute id="UUID" type="guid" value="49a05b97-903c-45a5-9926-014558d6d092" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1e8d4884g985bg4c8fg9255g57e975cb4e4c" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="f8f444a0-ac0a-4038-8bc8-120f1ef38746" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Palest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFf8c9b3" /> 
+                    <attribute id="UUID" type="guid" value="226e0a8e-aede-496e-9b5e-2818dd6ab691" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h16daee3ag3bc7g4c6ega1feg143297317f5b" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="f178e242-1e93-4dcf-bd03-4a3aa7973d59" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Deep" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF432b25" /> 
+                    <attribute id="UUID" type="guid" value="538e60f3-d824-4c72-89aa-9299851326a6" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb01ac322g8366g4573ga165g5c6aa71ad56a" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="e70e9773-1bdc-41d2-8f46-ed3cb6425e34" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Rich" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF341f1a" /> 
+                    <attribute id="UUID" type="guid" value="eb401ea2-ba65-4a03-835e-d94dce4cf403" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcef44b89g0d7eg490cg873ag847421a2a02d" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="b2bc57ec-25f0-404b-b8fb-e4ff99f7dbc7" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Vivid" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF251411" /> 
+                    <attribute id="UUID" type="guid" value="f989e6b7-7ccb-4484-880f-92eac26fe1e7" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h8e3a2917gb0d8g45b8ga497g72f646d6cc81" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="ed1e2c08-7615-4c54-a58d-56a90547f8f3" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Deepest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF140a08" /> 
+                    <attribute id="UUID" type="guid" value="234f5984-5f39-4cc4-b4d2-b3ecfddacd6e" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3a50bacag19aeg48b7g99edg073ce6eced93" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="59b0b20b-264f-4c6f-8cdc-93c45ed94a8c" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Pale" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFab6e6b" /> 
+                    <attribute id="UUID" type="guid" value="36d0b4f0-c595-4631-b32e-0ed983069c91" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="he8b841b7gf4fbg4ce9g9ce4g3e4442343ab0" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="1d7353ac-0b07-4837-999e-46d6079c9400" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Fair" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFb57c79" /> 
+                    <attribute id="UUID" type="guid" value="5dac0b09-14ae-4649-8fc4-2e96466ecd4a" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h54ad756ag19cfg458eg8a28g933e99f41c6a" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="d76fd644-9eae-4ab8-be4b-8f597863d4e4" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Faint" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFbd7b78" /> 
+                    <attribute id="UUID" type="guid" value="53b78d11-156a-4baa-9f17-243692b7f8e0" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc0b6a272gd215g4179g8e8cg25ca914ff5f0" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="e9051e81-4d3d-4c60-8065-d37098c34ce1" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Palest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFd19390" /> 
+                    <attribute id="UUID" type="guid" value="7a9ca7f0-26f7-4ece-a70f-d53e266fed4d" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h24060763g0f16g4434g8006gf4423cabfdc4" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="565b85e5-9316-42d1-8563-919eccfeeb55" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Deep" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF312023" /> 
+                    <attribute id="UUID" type="guid" value="712d862d-9364-4631-a1c6-63feb4b8033c" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h874a786agf5eeg4ef2g940dg0077db6ba980" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="bf8babcd-0e7d-42ef-b504-90780eed4a66" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Rich" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF251719" /> 
+                    <attribute id="UUID" type="guid" value="6c7ebcde-3388-4199-8dd7-65523cce6b23" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9d36f391g9882g40cdga9c8g57f036dd6f97" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="60b3dce4-1863-4fe8-8c04-26017b3e1b29" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Vivid" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF190f11" /> 
+                    <attribute id="UUID" type="guid" value="b66252f4-3c0b-4818-bb4f-e0a5abce92f7" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hedc5ce5dgc818g40adga1aeg232d9b57fdcc" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="2f9563cb-a8ee-44c6-a1f8-e0a98d24b3e0" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Deepest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF0f090a" /> 
+                    <attribute id="UUID" type="guid" value="b1a685ad-5ded-4c22-8239-2c3b6ed4fa7e" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h3e70d463g1020g4be9g861ag3f7e5f9f598f" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="0eb77b40-46c1-44b5-93ff-28cff9d99b38" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Pale" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFa6765e" /> 
+                    <attribute id="UUID" type="guid" value="6ea98bae-f568-474d-956b-fdd0ba554edf" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="he44b3ddcgbae1g460ag9680g154bfda1b989" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="43fd06d7-dc55-4528-b7a0-2615b877c480" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Fair" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFb5846d" /> 
+                    <attribute id="UUID" type="guid" value="54c399f0-52f6-4a50-8377-2ba7614ae5c1" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h85ac0d75g93c8g4117gab33g583a8ce8f95d" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="57755ae8-9686-4065-bcca-ec4e5a0d750b" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Faint" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFc2927a" /> 
+                    <attribute id="UUID" type="guid" value="92077405-4b01-469c-8ae6-347d1f1112e4" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="heab0f474g0c77g4ab7gb8dcgb775ef7ac9e2" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="bc0401ba-cf55-46e9-8b2f-41a5c7e7c6e1" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Palest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFd0a18a" /> 
+                    <attribute id="UUID" type="guid" value="5fea2b74-3a95-4c49-8468-bec5d2a0d3c3" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h85bec69bg047eg4fd1g87b4g8d19814504a0" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="7ae74eb5-b835-40df-bc2f-7b9e5b8f74dd" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Deep" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF402720" /> 
+                    <attribute id="UUID" type="guid" value="af5c61d4-d262-4bea-a14c-4ae25c6b8553" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h79a30b8eg6e78g4eb2g840eg34d4ca6675cb" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="e8f84a36-3989-43e0-ab27-21f936505ae1" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Rich" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF362019" /> 
+                    <attribute id="UUID" type="guid" value="53d1ef5e-ac9a-4b9e-a022-4673f1ff5688" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2ba579cagd3d5g4ebcg8544g317ace9dc7a2" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="11c8feb1-2892-4a61-8b2e-fcc38e5104d6" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Vivid" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF271611" /> 
+                    <attribute id="UUID" type="guid" value="9ed34223-f723-4ec8-9330-4540b6ea9f1c" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2ab61313gf646g4fd7g83ccg53b14735f312" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="7334ae9d-01da-436c-8118-6380fdd63bfa" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Deepest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF1d100c" /> 
+                    <attribute id="UUID" type="guid" value="d2778be9-9416-4470-a751-fb7b5709f7db" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb4a3e808gb2d8g4344g89d5g77f80e0e7737" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="11d70bcc-6157-4ca9-a1f0-0ac685d14b5d" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Blush_Pale" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFb9735b" /> 
+                    <attribute id="UUID" type="guid" value="5f523d87-b6d3-4638-babe-e5b7500f69f8" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc489780ag69c5g4315gb19bg7a5d1296caaa" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="3f112d42-5d1a-4769-86e8-ccb732f929bd" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Blush_Fair" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFca8872" /> 
+                    <attribute id="UUID" type="guid" value="47a785da-4700-447c-8802-2da13bbdeec1" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5954eee8geb7cg4c4bg9a4cg49e0ac963a61" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="a6d8d94d-115f-48ce-b1e3-61789f4976d0" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Blush_Faint" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFd89c88" /> 
+                    <attribute id="UUID" type="guid" value="be37461e-57a3-4019-95da-ddffbedfb193" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha124797ag4eb5g4dc3g9ae7g45d773563714" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="dd0598e3-300c-4b33-8487-fa6fea6a0ed0" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Blush_Palest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFe5af9d" /> 
+                    <attribute id="UUID" type="guid" value="06a9f219-f16d-44f0-ac86-b411765dbdd8" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h4512dce0g9500g445fga3b6ga150d3a2ae1b" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="484041e6-599b-42e4-99e4-4a12f04beb9d" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Blush_Deep" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF38211f" /> 
+                    <attribute id="UUID" type="guid" value="41b45be0-49db-4ecc-88c7-0a81f94c568d" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb5855efbga5c5g4571gabeag7de501203227" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="dec80227-ccf8-4b04-98e1-66bb6234af58" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Blush_Rich" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF2b1816" /> 
+                    <attribute id="UUID" type="guid" value="6b4b781f-3bbf-4881-853c-443057438f7a" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcbcb7d38g5e36g471aga938gf705b696bfbd" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="36ad003e-7968-4bf5-8613-b9ea2e945c2c" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Blush_Vivid" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF221210" /> 
+                    <attribute id="UUID" type="guid" value="4986417b-e64d-43b8-8805-f7e7493b333e" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7026530cg03e5g41dbga54dg68edb47ebaaa" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="fca97cda-bf1c-4559-8861-e2e69edcbabb" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Blush_Deepest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF190d0b" /> 
+                    <attribute id="UUID" type="guid" value="6e8ec76d-0761-4f6c-884f-6336b681c1c3" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcc9bd1f3gf3edg4b50g9c11g350f0211d6fa" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="a3ab9dc8-375b-4670-8c0a-690231232961" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Pallid_Pale" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFa17f72" /> 
+                    <attribute id="UUID" type="guid" value="18cf2396-0416-4b8b-9ccd-53f9fba6ddf2" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9f73a341g87a6g4fa5g8a1ag381106f1efbe" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="1d9761ec-0798-4905-835e-8b7ad8909615" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Pallid_Fair" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFaf8e82" /> 
+                    <attribute id="UUID" type="guid" value="c95de499-7403-4100-9afa-73a16ec961c6" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd55d7fa3g5b5bg4e4bgbbdbgc482aef7ad37" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="25868639-2a78-409c-9ee4-97262f2d9db0" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Pallid_Faint" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFc09788" /> 
+                    <attribute id="UUID" type="guid" value="11a68a38-1793-459c-aab5-8f992c21937f" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h755e16d2gcc8dg4aa9ga174g5471400b6832" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="41c0f9a2-03e2-4665-8d6b-4f9db1223564" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Pallid_Palest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFd0a595" /> 
+                    <attribute id="UUID" type="guid" value="9de013f5-ceb3-4325-9468-a48a41d5a623" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="he24260dfgfe16g44e6g8898ga0586756efc6" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="249f4b57-b07b-40a3-8367-a00eb777ba10" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Pallid_Deep" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF3c2d2a" /> 
+                    <attribute id="UUID" type="guid" value="3e36e513-c117-4316-a1a4-5cf6a2bc4467" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h9fd93968gb211g4c38gbc8dgc7af0019627e" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="c521d37a-76a0-4d37-9abb-8de1733eaa82" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Pallid_Rich" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF2c201d" /> 
+                    <attribute id="UUID" type="guid" value="2234b949-eb92-40ab-b972-4148b30a3c47" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hbcc14b2fg25c5g455agb114gfd42f783f055" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="7cfcba07-c2e0-4661-94e8-3332229b5f6c" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Pallid_Vivid" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF1f1614" /> 
+                    <attribute id="UUID" type="guid" value="45910306-5d32-420f-855f-20480de74f00" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7e7d89b2ga344g4906g9d1fg52734a6113e2" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="7910973b-85ca-457a-a392-72701123a62b" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Pallid_Deepest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF150e0d" /> 
+                    <attribute id="UUID" type="guid" value="810850f8-dad2-4435-a3a9-4d1057756177" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hfc7c12acg7420g407fga159gb13ce18a427d" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="a69729bf-ec5d-471f-a4e1-5e4180f01f92" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Earth_Pale" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFa26b53" /> 
+                    <attribute id="UUID" type="guid" value="bda6fc31-81ef-4702-976f-f248fdd60c11" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h40d46ad8g59b5g4566g8263gae7812551194" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="773299b4-d1fd-4ee8-8043-1dc69a61f157" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Earth_Fair" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFb58068" /> 
+                    <attribute id="UUID" type="guid" value="28c57f29-e9c6-4b5c-be61-390ca68c6b03" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h5e4cf12cg12f6g4568g9b24gdbe921520041" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="a495faf8-2352-446b-a6e0-3249fcd4254e" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Earth_Faint" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFc38e76" /> 
+                    <attribute id="UUID" type="guid" value="08f095b3-9487-4929-99ff-76196f774440" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc005c0f6g2aafg4c6dgb1ecg42eb34cbb6b0" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="be802e96-0b92-4d62-bd8c-1836326a8420" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Earth_Palest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFd6a088" /> 
+                    <attribute id="UUID" type="guid" value="d729d592-73d2-4cbc-8c34-222ce887708b" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb5fad290gb2a8g423cg8222g689a598bff82" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="2e86e2e3-2a3a-4db5-b0d3-00a8d9b76808" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Earth_Deep" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF45271e" /> 
+                    <attribute id="UUID" type="guid" value="8dcbb2fe-3aec-4a9a-a03d-0db8f6601983" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha7427af2ga40ag4c3eg946fgece6fc99566d" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="f3bdca35-ba31-4933-ba3b-fc1a44729b27" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Earth_Rich" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF3a2018" /> 
+                    <attribute id="UUID" type="guid" value="71ff3dce-1c76-4818-bc78-48ac86e7ffb7" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hcc138f33g308eg449dgaa9ag1727473e2a48" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="ca8d6e27-8e21-449c-af20-6044d8ad23e8" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Earth_Vivid" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF2c1711" /> 
+                    <attribute id="UUID" type="guid" value="c5d200f0-fafe-41c1-bb86-72127703a1b3" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h73dfc331g67aeg45dag947dg778fa503d225" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="57ca165f-8b04-41b9-bd34-40e6b1e84acb" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Earth_Deepest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF20100b" /> 
+                    <attribute id="UUID" type="guid" value="1edfdab1-4862-424a-bea9-22e960cb076a" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h7ad52304g1f37g40cfg8207g75de8100346d" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="19a568da-bf23-4ef0-98e9-3d82c99ae903" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Efreeti_Pale" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFa15239" /> 
+                    <attribute id="UUID" type="guid" value="e094f0fb-1c14-44a7-9b32-a88ccf294d06" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h44465fdegb3e1g4b0bga4e7g1f52e1ce6b28" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="ab503ef4-6481-4f9b-b80e-00ffe1600e10" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Efreeti_Fair" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFb15f46" /> 
+                    <attribute id="UUID" type="guid" value="f2d38f24-f965-4499-8626-84f364ca69b0" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h0f5919c9g3631g4a23gab7eg64b7a9b83d89" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="12d7c381-82d9-4933-a438-0d914d023590" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Efreeti_Faint" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFc36c51" /> 
+                    <attribute id="UUID" type="guid" value="d333c114-284e-4e9d-8552-70dce43ba648" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="he91391fag3e24g42dbg8237g283f86b8a24b" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="13f9134b-0f69-4494-bbf0-20d8b6d8a533" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Efreeti_Palest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFd47a5f" /> 
+                    <attribute id="UUID" type="guid" value="e9441b60-d7ef-4c7f-9f98-fd5df00808e1" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1f321009gc059g401eg9420g30acfe7830b7" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="b00952c1-265f-47de-88d6-d113bfcb774a" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Efreeti_Deep" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF44221d" /> 
+                    <attribute id="UUID" type="guid" value="598e1b17-41de-42da-a067-3ed1b211b80a" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h994afbbdg8ebdg4cc3g9d01g076ea2302c4f" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="9fb9c798-c11c-4cad-850a-e3da29258878" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Efreeti_Rich" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF381b16" /> 
+                    <attribute id="UUID" type="guid" value="bca5c12c-1dc5-4c9c-8734-19a81f3a9cd3" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="ha30dcc33gae63g44dfg9f7fg616b8c6c8714" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="2832161a-c301-4279-9723-a68e326b5abd" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Efreeti_Vivid" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF261310" /> 
+                    <attribute id="UUID" type="guid" value="b832c7b0-bdc3-4633-ae2e-dc6a5e98a56c" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h2987aa23g3b75g473cgaabbgef0f34ed194f" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="79927eae-cc82-4e6d-84ae-bbab8edb4eef" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Efreeti_Deepest" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF160b09" /> 
+                    <attribute id="UUID" type="guid" value="7261b610-2bc3-4682-ac4a-8a5e09f12df2" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h1d811a3cga11dg43a9g8c55g24994e2330aa" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="8b4e2592-3b19-4a3c-bfd1-aaa80f160082" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Albinism_Warm" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFf9d5c0" /> 
+                    <attribute id="UUID" type="guid" value="62be37fb-7ad6-4762-b5a8-78d1f3972fad" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h713f55d9gfc6bg45ccgb692ge24ddcdd827c" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="7d073050-632b-4db0-af72-ad8ed4a47597" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Albinism_Cool" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFf9d2c7" /> 
+                    <attribute id="UUID" type="guid" value="3a17f0c5-644e-496e-9e8a-a5f03995f733" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h982545f9g8325g4c76g9f2agf7609961ef0c" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="54008f90-a3b4-4ecf-b48c-8badbde2d4df" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Albinism_Neutral" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFf9d7c9" /> 
+                    <attribute id="UUID" type="guid" value="748f5342-19b0-428a-94d9-c8d53542757a" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hb18091c2g7f4ag42ffgbae8gc7f46b86c0fd" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="4cf01c27-e7a7-4641-bc8d-e7f48173a2a8" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Albinism_Soft" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFf7cbb7" /> 
+                    <attribute id="UUID" type="guid" value="bf95360d-407c-4990-9ce8-e2c2f99dfdf0" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="haf060c89gfefdg408bgb91fg38bba2971c01" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="557facb0-02a6-4d66-92e6-93f5422929d8" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Albinism_Blush" /> 
+                    <attribute id="UIColor" type="LSString" value="#FFfabfaa" /> 
+                    <attribute id="UUID" type="guid" value="2147682b-c17e-491a-b4d0-954bfa5c0aba" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h678883a8g1d68g48fbgb33dgfcca50a113e6" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="d2eb8a6a-de32-4c42-aeee-6e6091564330" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Faint_Ash" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF42332c" /> 
+                    <attribute id="UUID" type="guid" value="02f2280c-8d78-4e46-98c1-011016593832" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="h01925bc4g7bdcg4324gb301g931b3b77f45e" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="f9a981a1-e65d-4478-80fd-a7af4e340f79" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Ashen" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF342822" /> 
+                    <attribute id="UUID" type="guid" value="83117213-0314-4eb5-a215-d916ac8faeba" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd8be8063gbaa7g4982gb701gd5fa2608e6d9" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="6de519ac-2b1d-4ae9-a8c1-31105e43a6a7" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Deep_Ash" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF241b16" /> 
+                    <attribute id="UUID" type="guid" value="a131268f-2005-42e3-86fe-c342ec5f5500" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hd58679e0g74b2g450bg8431ga47bcb164ed4" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="0e9d3d55-9175-4adf-818b-09157a02d5e7" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Warm_Night" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF1c110f" /> 
+                    <attribute id="UUID" type="guid" value="64997a1b-a989-4cb6-b75d-5248963d51b7" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hdc234e73gab36g462dg88b6g6ef47d3083e6" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="fda2ffcf-1605-4f20-b195-d1987d581816" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Cool_Night" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF170d0d" /> 
+                    <attribute id="UUID" type="guid" value="ea4da216-4bd4-45d4-ad9a-eb5c3380dd01" />
+                </node>
+        <node id="CharacterCreationSkinColor"> 
+                    <attribute id="DisplayName" type="TranslatedString" handle="hc644df1ag7d97g4b37gbe57gf813ae583931" version="1" />
+                    <attribute id="MaterialPresetUUID" type="guid" value="ec39ba58-e8d7-49e9-aefc-d8372ca5e599" />
+                    <attribute id="Name" type="FixedString" value="ASTRL_Neutral_Night" /> 
+                    <attribute id="UIColor" type="LSString" value="#FF170f0d" /> 
+                    <attribute id="UUID" type="guid" value="f595d3d5-e740-4f37-b90e-3e56416108da" />
+                </node>
+      </children>
+    </node>
+  </region>
+</save>
