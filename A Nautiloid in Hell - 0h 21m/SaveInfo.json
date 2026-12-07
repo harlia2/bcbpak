@@ -1,0 +1,26 @@
+{
+   "Active Party" : {
+      "Characters" : [
+         {
+            "Classes" : [
+               {
+                  "Main" : "Wizard",
+                  "Sub" : ""
+               }
+            ],
+            "Experience Points (Current level)" : 0,
+            "Experience Points (Total)" : 0,
+            "Level" : 1,
+            "Origin" : "Generic",
+            "Position" : [ 54.443996429443359, 17.65527343750, -427.91769409179688 ],
+            "Race" : "Elf_HighElf",
+            "Subregion" : ""
+         }
+      ]
+   },
+   "Current Level" : "TUT_Avernus_C",
+   "Difficulty" : [ "DifficultyMedium", "RulesetLarian" ],
+   "Game Version" : "4.1.1.7631656",
+   "Platform" : "Steam",
+   "Save Name" : "A Nautiloid in Hell - 0h 21m"
+}

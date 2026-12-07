@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="700" lslib_meta="v1,bswap_guids" />
+	<region id="MetaData">
+		<node id="MetaData">
+			<children>
+				<node id="MetaData">
+					<attribute id="LevelUniqueKey" type="FixedString" value="TUT_Avernus_C" />
+					<attribute id="Level" type="FixedString" value="TUT_Avernus_C" />
+					<attribute id="CurrentSubRegion" type="FixedString" value="" />
+					<attribute id="Seed" type="int32" value="1131869502" />
+					<attribute id="TimeStamp" type="uint32" value="7049" />
+					<attribute id="SaveGameID" type="int32" value="-1" />
+					<attribute id="Sanity" type="bool" value="True" />
+					<attribute id="GameSessionID" type="FixedString" value="96279ca9-c56b-b460-4a28-45ca73d24e44" />
+					<attribute id="GameID" type="FixedString" value="7c920827-2b42-4ebe-cf13-e3bc1ef352e1" />
+					<attribute id="DishonorDifficultySelection" type="FixedString" value="00000000-0000-0000-0000-000000000000" />
+					<attribute id="Modded" type="bool" value="True" />
+					<attribute id="HasUnofficialMods" type="bool" value="True" />
+					<attribute id="TutorialFinished" type="bool" value="False" />
+					<attribute id="DisabledSingleSave" type="bool" value="False" />
+					<attribute id="Crossplay" type="bool" value="False" />
+					<attribute id="OriginalPlatform" type="int32" value="9" />
+					<attribute id="LeaderName" type="LSString" value="Tav" />
+					<attribute id="SaveGameType" type="uint8" value="0" />
+					<attribute id="Difficulty" type="uint8" value="2" />
+					<attribute id="SaveTime" type="uint64" value="1796683747" />
+					<children>
+						<node id="ModuleSettings">
+							<children>
+								<node id="Mods">
+									<children>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="cb555efe-2d9e-131f-8195-a89329d218ea" />
+											<attribute id="Version64" type="int64" value="145241946983300916" />
+											<attribute id="MD5" type="LSString" value="ef3fcba3f3684b3088ad1f9874d4957c" />
+											<attribute id="Folder" type="LSString" value="GustavX" />
+											<attribute id="Name" type="LSString" value="GustavX" />
+											<attribute id="PublishHandle" type="uint64" value="0" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="8b8624ed-6b98-781b-659f-7e8be5ef5856" />
+											<attribute id="Version64" type="int64" value="36028797018963969" />
+											<attribute id="MD5" type="LSString" value="4fcf067a4f74c109a6c6cb0569de41e0" />
+											<attribute id="Folder" type="LSString" value="TutorialChestSummoning_8b8624ed-6b98-781b-659f-7e8be5ef5856" />
+											<attribute id="Name" type="LSString" value="Summon Tutorial Chest" />
+											<attribute id="PublishHandle" type="uint64" value="4900243" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="466f3d4b-18c1-2ee8-90bd-f4e9e1bf1d3c" />
+											<attribute id="Version64" type="int64" value="36028797018964257" />
+											<attribute id="MD5" type="LSString" value="cf1d8a22ea1215f9e6932944cb30cf17" />
+											<attribute id="Folder" type="LSString" value="VOIDWALKER_466f3d4b-18c1-2ee8-90bd-f4e9e1bf1d3c" />
+											<attribute id="Name" type="LSString" value="VOIDWALKER - Custom Class" />
+											<attribute id="PublishHandle" type="uint64" value="6385642" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="a2ffd0e4-c407-8642-2611-c934ea0b0a77" />
+											<attribute id="Version64" type="int64" value="72057594037927963" />
+											<attribute id="MD5" type="LSString" value="87dfb0212784985b157a4209e1ab9357" />
+											<attribute id="Folder" type="LSString" value="UnlockLevelCurve_a2ffd0e4-c407-8642-2611-c934ea0b0a77" />
+											<attribute id="Name" type="LSString" value="UnlockLevelCurve - Level 13-20 | Patch 8" />
+											<attribute id="PublishHandle" type="uint64" value="4166963" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="7f91aeca-b731-cd89-05f7-3c0b56cb6d92" />
+											<attribute id="Version64" type="int64" value="36028797018964026" />
+											<attribute id="MD5" type="LSString" value="b42bbf474a8c4fb5f42eaf37e026aebf" />
+											<attribute id="Folder" type="LSString" value="CheatersMenu_7f91aeca-b731-cd89-05f7-3c0b56cb6d92" />
+											<attribute id="Name" type="LSString" value="Cheater's Menu" />
+											<attribute id="PublishHandle" type="uint64" value="6311291" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="8083a08c-7f5f-4175-8786-376f95665fc9" />
+											<attribute id="Version64" type="int64" value="1266641690165266" />
+											<attribute id="MD5" type="LSString" value="8585a5ed15a6cd78b39a1e0b10ab2f38" />
+											<attribute id="Folder" type="LSString" value="QUILL_AST_Astarien" />
+											<attribute id="Name" type="LSString" value="Astariën - Female Tiefling Astarion" />
+											<attribute id="PublishHandle" type="uint64" value="0" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="52a43f2a-5898-4592-9322-29239455aeaf" />
+											<attribute id="Version64" type="int64" value="1266641690165266" />
+											<attribute id="MD5" type="LSString" value="0bf56ee28e1de08499925c407bd6e78c" />
+											<attribute id="Folder" type="LSString" value="QUILL_AST_FreeLook" />
+											<attribute id="Name" type="LSString" value="Astariën - Free Look Patch" />
+											<attribute id="PublishHandle" type="uint64" value="0" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="7e2b5c31-4d8a-4f6e-9b1c-2a7d3e5f8c90" />
+											<attribute id="Version64" type="int64" value="36028797018963968" />
+											<attribute id="MD5" type="LSString" value="c9719f96e42f07f36ecd7cb974830ce0" />
+											<attribute id="Folder" type="LSString" value="TIF_F_BCB_Body" />
+											<attribute id="Name" type="LSString" value="TIF_F_BCB_Body" />
+											<attribute id="PublishHandle" type="uint64" value="0" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="946579ce-040f-4d6e-a5c1-f86883207d57" />
+											<attribute id="Version64" type="int64" value="180143985094819840" />
+											<attribute id="MD5" type="LSString" value="25f0d420df4eb3fd7c726c3b6176d8bc" />
+											<attribute id="Folder" type="LSString" value="Astarion_Serana" />
+											<attribute id="Name" type="LSString" value="Astarion - Serana Female Voice" />
+											<attribute id="PublishHandle" type="uint64" value="0" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="ef0fb0e3-a4e1-4672-84b3-bc63260e12af" />
+											<attribute id="Version64" type="int64" value="36028797018963971" />
+											<attribute id="MD5" type="LSString" value="d41d8cd98f00b204e9800998ecf8427e" />
+											<attribute id="Folder" type="LSString" value="vemperens_heads" />
+											<attribute id="Name" type="LSString" value="Vemperen's Other Heads" />
+											<attribute id="PublishHandle" type="uint64" value="0" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="af7f742c-c484-441e-8d06-eda735233068" />
+											<attribute id="Version64" type="int64" value="72057594037927936" />
+											<attribute id="MD5" type="LSString" value="aa15b6d3371fbd7b7a4f5541dde0575a" />
+											<attribute id="Folder" type="LSString" value="ASTRLnaturalskintones" />
+											<attribute id="Name" type="LSString" value="ASTRL Natural Skintones" />
+											<attribute id="PublishHandle" type="uint64" value="0" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="57b22f40-4886-91a0-7f70-8fec6275e773" />
+											<attribute id="Version64" type="int64" value="36028797018963980" />
+											<attribute id="MD5" type="LSString" value="c0a8f3412870277331306e0719fc6f77" />
+											<attribute id="Folder" type="LSString" value="HairCollection_57b22f40-4886-91a0-7f70-8fec6275e773" />
+											<attribute id="Name" type="LSString" value="Tepkunset Hair Collection" />
+											<attribute id="PublishHandle" type="uint64" value="4560615" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="525600ac-ca07-4745-a5bc-0a620975e2f3" />
+											<attribute id="Version64" type="int64" value="108086391056891904" />
+											<attribute id="MD5" type="LSString" value="38370c1c5572a0d02bfe2abb7e635c50" />
+											<attribute id="Folder" type="LSString" value="ASTRLhaircolors" />
+											<attribute id="Name" type="LSString" value="ASTRL Hair Color Supplement" />
+											<attribute id="PublishHandle" type="uint64" value="0" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="da0b99ca-4406-49c1-bef9-3a08621280a2" />
+											<attribute id="Version64" type="int64" value="108086391056891912" />
+											<attribute id="MD5" type="LSString" value="067c17f448308ead21abc597a32e604d" />
+											<attribute id="Folder" type="LSString" value="DFHairPack" />
+											<attribute id="Name" type="LSString" value="Tav's Hair Salon" />
+											<attribute id="PublishHandle" type="uint64" value="5013674" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="1af5bb45-412a-1f20-8bcb-6d5b6094a98c" />
+											<attribute id="Version64" type="int64" value="36028797018963969" />
+											<attribute id="MD5" type="LSString" value="92ae5c2df98777c464300fb9c7a5e6d2" />
+											<attribute id="Folder" type="LSString" value="TashasCauldronHairstyles_1af5bb45-412a-1f20-8bcb-6d5b6094a98c" />
+											<attribute id="Name" type="LSString" value="Tasha's Cauldron of Hairstyles" />
+											<attribute id="PublishHandle" type="uint64" value="4859295" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="06ba1746-2bcf-774d-3589-6b2f58c6c2ce" />
+											<attribute id="Version64" type="int64" value="36028797018963983" />
+											<attribute id="MD5" type="LSString" value="c0a8f3412870277331306e0719fc6f77" />
+											<attribute id="Folder" type="LSString" value="PL_Fantastical_Hairstyles_06ba1746-2bcf-774d-3589-6b2f58c6c2ce" />
+											<attribute id="Name" type="LSString" value="PL_Fantastical_Hairstyles" />
+											<attribute id="PublishHandle" type="uint64" value="5357079" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="6af9a409-c4de-4c21-902d-c574b5bf9fc5" />
+											<attribute id="Version64" type="int64" value="36169534507319297" />
+											<attribute id="MD5" type="LSString" value="37b96058984e75d6245aa0182223c669" />
+											<attribute id="Folder" type="LSString" value="SLHairPack" />
+											<attribute id="Name" type="LSString" value="SGT_Sweet Little Hair Pack" />
+											<attribute id="PublishHandle" type="uint64" value="6205376" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="470714b1-7b5b-1866-4730-056ba9d258e8" />
+											<attribute id="Version64" type="int64" value="36028797018963970" />
+											<attribute id="MD5" type="LSString" value="92ae5c2df98777c464300fb9c7a5e6d2" />
+											<attribute id="Folder" type="LSString" value="Vanilla_Colours_For_All_470714b1-7b5b-1866-4730-056ba9d258e8" />
+											<attribute id="Name" type="LSString" value="Vanilla CC Colours For All Sections" />
+											<attribute id="PublishHandle" type="uint64" value="4316681" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="9b4ebeae-112c-dccf-ca35-b7c1197aee01" />
+											<attribute id="Version64" type="int64" value="36451009484029953" />
+											<attribute id="MD5" type="LSString" value="92ae5c2df98777c464300fb9c7a5e6d2" />
+											<attribute id="Folder" type="LSString" value="KayHairMod_9b4ebeae-112c-dccf-ca35-b7c1197aee01" />
+											<attribute id="Name" type="LSString" value="Kay's Hair Mod" />
+											<attribute id="PublishHandle" type="uint64" value="4320145" />
+										</node>
+										<node id="ModuleShortDesc">
+											<attribute id="UUID" type="guid" value="f01989fc-8bb1-4ff0-a040-e1caab9f1291" />
+											<attribute id="Version64" type="int64" value="36028797018963969" />
+											<attribute id="MD5" type="LSString" value="37b96058984e75d6245aa0182223c669" />
+											<attribute id="Folder" type="LSString" value="HairCatalogPt3" />
+											<attribute id="Name" type="LSString" value="SGT_Hair catalog Vol.3" />
+											<attribute id="PublishHandle" type="uint64" value="6136664" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="GameVersions">
+							<children>
+								<node id="GameVersion">
+									<attribute id="Object" type="LSString" value="4.1.1.7631656" />
+								</node>
+							</children>
+						</node>
+						<node id="PartyMetaData">
+							<children>
+								<node id="CharacterMetaData">
+									<attribute id="CharacterIconID" type="FixedString" value="CustomIconSet" />
+									<attribute id="CharacterName" type="TranslatedString" handle="ResStr_669727657" version="0" />
+								</node>
+							</children>
+						</node>
+						<node id="ClientDatas">
+							<children>
+								<node id="ClientData">
+									<attribute id="Slot" type="int16" value="1" />
+									<attribute id="GameCameraRotation" type="float" value="197.68854" />
+									<attribute id="GameCameraDistance" type="float" value="6.8781705" />
+									<attribute id="HotbarLocked" type="bool" value="True" />
+									<attribute id="Modded" type="int32" value="1" />
+									<attribute id="TutorialFinished" type="int32" value="6" />
+								</node>
+							</children>
+						</node>
+						<node id="Rulesets">
+							<attribute id="Object" type="guid" value="d6522dc4-1d76-462e-9959-e8a0fd76f4ed" />
+						</node>
+						<node id="Rulesets">
+							<attribute id="Object" type="guid" value="3f1cb183-ef6e-4db6-b2ed-a703cb217264" />
+						</node>
+						<node id="CustomRulesetValues" />
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>
